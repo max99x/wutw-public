@@ -22,6 +22,7 @@ scale = 1.864
 
 [resource]
 atlas_rect = Rect2i(1462, 60, 60, 30)
+can_freeze = false
 map_rect = Rect2(0.165, 0.248, 6, 3)
 footprint_radius = 2.734
 must_be_fully_within_clip = true

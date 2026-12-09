@@ -18,6 +18,7 @@ blocking = true
 
 [resource]
 atlas_rect = Rect2i(1132, 80, 95, 20)
+can_freeze = false
 map_rect = Rect2(0.035, -1.862, 9.5, 2)
 footprint_radius = 6.619
 default_scale = 0.6

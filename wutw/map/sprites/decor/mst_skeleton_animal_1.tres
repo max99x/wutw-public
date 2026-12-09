@@ -6,7 +6,7 @@ blocking = true
 
 [resource]
 atlas_type = 1
-atlas_rect = Rect2i(1005, 250, 135, 70)
+atlas_rect = Rect2i(1000, 250, 145, 70)
 use_line_noise = true
 daubs = Array[Rect2]([Rect2(0, 0, 20, 14.275)])
 daub_color = Color(0.697, 0.8092, 0.85, 0.521569)

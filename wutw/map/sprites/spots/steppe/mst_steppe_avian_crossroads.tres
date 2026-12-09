@@ -16,13 +16,13 @@ p2 = Vector2(4.41, -1.5)
 p3 = Vector2(1.8, 1.925)
 blocking = true
 
-[sub_resource type="MapSpriteComponent" id="MapSpriteComponent_gnkn2"]
-sprite_type = ExtResource("1_1dnsg")
-offset = Vector2(0.105, -0.155)
-
 [sub_resource type="MapSpriteComponent" id="MapSpriteComponent_hmnbm"]
 sprite_type = ExtResource("2_1dnsg")
 offset = Vector2(0.215, -0.285)
+
+[sub_resource type="MapSpriteComponent" id="MapSpriteComponent_gnkn2"]
+sprite_type = ExtResource("1_1dnsg")
+offset = Vector2(0.105, -0.155)
 
 [sub_resource type="MapEffectAttachment" id="MapEffectAttachment_tsq64"]
 scene = ExtResource("3_1dnsg")
@@ -30,7 +30,7 @@ offset = Vector2(0.09237715, 0.31409967)
 scale = 0.03
 
 [resource]
-components = Array[MapSpriteComponent]([SubResource("MapSpriteComponent_gnkn2"), SubResource("MapSpriteComponent_hmnbm")])
+components = Array[MapSpriteComponent]([SubResource("MapSpriteComponent_hmnbm"), SubResource("MapSpriteComponent_gnkn2")])
 footprint_radius = 2.525
 must_be_fully_within_clip = true
 effects = Array[MapEffectAttachment]([SubResource("MapEffectAttachment_tsq64")])

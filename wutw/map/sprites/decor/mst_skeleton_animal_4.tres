@@ -7,10 +7,10 @@ blocking = true
 
 [resource]
 atlas_type = 1
-atlas_rect = Rect2i(1205, 210, 40, 35)
+atlas_rect = Rect2i(1205, 210, 45, 35)
 use_line_noise = true
 daub_color = Color(0.697, 0.8092, 0.85, 0.521569)
-map_rect = Rect2(0, -1.735, 4, 3.5)
+map_rect = Rect2(0, -1.735, 4.2, 3.5)
 footprint_radius = 3.05
 default_scale = 0.25
 priority_multiplier = 0.08

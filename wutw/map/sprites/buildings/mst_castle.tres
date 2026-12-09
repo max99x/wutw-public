@@ -1,4 +1,4 @@
-[gd_resource type="MapSpriteType_Generic" load_steps=4 format=3 uid="uid://bnybpv3m5rmd8"]
+[gd_resource type="MapSpriteType_Generic" format=3 uid="uid://bnybpv3m5rmd8"]
 
 [sub_resource type="MapSpriteCollision_Triangle" id="MapSpriteCollision_Triangle_fykua"]
 p1 = Vector2(-9.475, -4.435)

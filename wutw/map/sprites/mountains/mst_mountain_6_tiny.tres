@@ -10,6 +10,7 @@ blocking = true
 
 [resource]
 atlas_rect = Rect2i(848, 71, 100, 37)
+has_snowcap = true
 map_rect = Rect2(-0.82, -0.31, 25, 9)
 footprint_radius = 2.195
 default_scale = 0.15

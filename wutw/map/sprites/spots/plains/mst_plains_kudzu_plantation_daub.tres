@@ -1,0 +1,11 @@
+[gd_resource type="MapSpriteType_Generic" format=3 uid="uid://cr1u8kvsscktj"]
+
+[resource]
+daub_instance_type = 28
+atlas_type = 1
+atlas_rect = Rect2i(0, 0, 1, 1)
+use_line_noise = true
+daubs = Array[Rect2]([Rect2(0, 0, 7.38, 2.7)])
+daub_color = Color(1, 1, 1, 1)
+map_rect = Rect2(0, 0, 1, 1)
+footprint_radius = 0.01

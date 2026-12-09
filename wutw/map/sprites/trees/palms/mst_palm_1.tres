@@ -7,7 +7,7 @@ blocking = true
 [resource]
 atlas_rect = Rect2i(130, 175, 40, 53)
 daubs = Array[Rect2]([Rect2(-0.206, -1.42, 4.485, 3.23)])
-daub_instance_type = 25
+daub_instance_type = 28
 wind_multiplier = 0.2
 use_prepass = false
 map_rect = Rect2(-0.82, -2.015, 4, 5.3)

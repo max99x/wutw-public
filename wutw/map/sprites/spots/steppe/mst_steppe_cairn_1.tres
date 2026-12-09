@@ -6,7 +6,7 @@ blocking = true
 
 [resource]
 atlas_type = 1
-atlas_rect = Rect2i(35, 930, 25, 25)
+atlas_rect = Rect2i(35, 931, 25, 25)
 map_rect = Rect2(0.095, -0.345, 2.5, 2.5)
 footprint_radius = 0.895
 collision = Array[MapSpriteCollision]([SubResource("MapSpriteCollision_Circle_ba0vr")])

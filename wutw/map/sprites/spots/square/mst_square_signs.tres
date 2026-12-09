@@ -2,7 +2,7 @@
 
 [resource]
 atlas_type = 1
-atlas_rect = Rect2i(550, 783, 35, 25)
+atlas_rect = Rect2i(550, 781, 35, 26)
 map_rect = Rect2(0.095, -0.345, 3.5, 2.5)
 footprint_radius = 0.895
 default_scale = 0.5

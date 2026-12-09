@@ -9,6 +9,7 @@
 [ext_resource type="MapSpriteType_Grass" uid="uid://cceoamihqmb83" path="res://map/sprites/grass/plains/mst_grass_plains_14.tres" id="7_32n7f"]
 [ext_resource type="MapSpriteType_Grass" uid="uid://b6asccs1ai11" path="res://map/sprites/grass/plains/mst_grass_plains_17.tres" id="8_frvrj"]
 [ext_resource type="MapSpriteType_Composite" uid="uid://cdowhv53swx83" path="res://map/sprites/spots/plains/mst_plains_buckwheat_field.tres" id="9_1b5a7"]
+[ext_resource type="MapSpriteType_Generic" uid="uid://cr1u8kvsscktj" path="res://map/sprites/spots/plains/mst_plains_kudzu_plantation_daub.tres" id="10_7gjug"]
 
 [sub_resource type="MapSpriteCollision_Triangle" id="MapSpriteCollision_Triangle_ox6du"]
 p1 = Vector2(-12.975, 4.39)
@@ -40,27 +41,27 @@ offset = Vector2(-5.2, 2.735)
 
 [sub_resource type="MapSpriteComponent" id="MapSpriteComponent_pn4km"]
 sprite_type = ExtResource("2_b8qgw")
-offset = Vector2(-5.95, 2.4)
+offset = Vector2(-5.95, 2.49)
 scale = 1.1
 
 [sub_resource type="MapSpriteComponent" id="MapSpriteComponent_fhhd0"]
 sprite_type = ExtResource("3_h1b2q")
-offset = Vector2(-3.835, 1.12)
+offset = Vector2(-3.835, 1.575)
 scale = 1.05
 
 [sub_resource type="MapSpriteComponent" id="MapSpriteComponent_rmdxt"]
 sprite_type = ExtResource("4_2n5fp")
-offset = Vector2(-2.76, 0.615)
+offset = Vector2(-3.135, 1.13)
 scale = 1.1
 
 [sub_resource type="MapSpriteComponent" id="MapSpriteComponent_ddp0s"]
 sprite_type = ExtResource("5_em4wa")
-offset = Vector2(-7.935, 3.095)
+offset = Vector2(-7.7, 3.095)
 scale = 1.1
 
 [sub_resource type="MapSpriteComponent" id="MapSpriteComponent_86f4d"]
 sprite_type = ExtResource("6_t7s5k")
-offset = Vector2(-7.625, 2.43)
+offset = Vector2(-7.325, 2.52)
 scale = 1.1
 
 [sub_resource type="MapSpriteComponent" id="MapSpriteComponent_4savv"]
@@ -76,8 +77,28 @@ scale = 1.1
 [sub_resource type="MapSpriteComponent" id="MapSpriteComponent_7gjug"]
 sprite_type = ExtResource("9_1b5a7")
 
+[sub_resource type="MapSpriteComponent" id="MapSpriteComponent_1u4np"]
+sprite_type = ExtResource("10_7gjug")
+offset = Vector2(-6.315, 2.145)
+scale = 0.58
+
+[sub_resource type="MapSpriteComponent" id="MapSpriteComponent_ex84d"]
+sprite_type = ExtResource("10_7gjug")
+offset = Vector2(-3.25, 2.355)
+scale = 0.54
+
+[sub_resource type="MapSpriteComponent" id="MapSpriteComponent_pmaek"]
+sprite_type = ExtResource("10_7gjug")
+offset = Vector2(-2.915, 1.11)
+scale = 0.74
+
+[sub_resource type="MapSpriteComponent" id="MapSpriteComponent_j5mpr"]
+sprite_type = ExtResource("10_7gjug")
+offset = Vector2(-5.455, 2.89)
+scale = 0.99
+
 [resource]
-components = Array[MapSpriteComponent]([SubResource("MapSpriteComponent_wgrcm"), SubResource("MapSpriteComponent_pn4km"), SubResource("MapSpriteComponent_fhhd0"), SubResource("MapSpriteComponent_rmdxt"), SubResource("MapSpriteComponent_ddp0s"), SubResource("MapSpriteComponent_86f4d"), SubResource("MapSpriteComponent_4savv"), SubResource("MapSpriteComponent_6wval"), SubResource("MapSpriteComponent_7gjug")])
+components = Array[MapSpriteComponent]([SubResource("MapSpriteComponent_wgrcm"), SubResource("MapSpriteComponent_pn4km"), SubResource("MapSpriteComponent_fhhd0"), SubResource("MapSpriteComponent_rmdxt"), SubResource("MapSpriteComponent_ddp0s"), SubResource("MapSpriteComponent_86f4d"), SubResource("MapSpriteComponent_4savv"), SubResource("MapSpriteComponent_6wval"), SubResource("MapSpriteComponent_7gjug"), SubResource("MapSpriteComponent_1u4np"), SubResource("MapSpriteComponent_ex84d"), SubResource("MapSpriteComponent_pmaek"), SubResource("MapSpriteComponent_j5mpr")])
 footprint_radius = 3.06
 default_scale = 0.8
 must_be_fully_within_clip = true
