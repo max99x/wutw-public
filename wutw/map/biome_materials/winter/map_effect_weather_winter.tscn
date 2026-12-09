@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bp6n6ersf57rp"]
 
-[ext_resource type="Script" uid="uid://dan0184p63jos" path="res://map/biome_materials/winter/map_effect_weather_winter.gd" id="1_276al"]
+[ext_resource type="Script" uid="uid://dan0184p63jos" path="res://map/biome_materials/map_effect_precipitation.gd" id="1_276al"]
 [ext_resource type="Texture2D" uid="uid://clarv2exliced" path="res://map/biome_materials/winter/snowflake_spritesheet.png" id="2_o7jec"]
-[ext_resource type="Shader" uid="uid://l8umladmaggt" path="res://map/biome_materials/winter/weather_winter_snowing_particles.gdshader" id="3_l7yoq"]
+[ext_resource type="Shader" uid="uid://l8umladmaggt" path="res://map/biome_materials/precipitation_particles.gdshader" id="3_l7yoq"]
 [ext_resource type="Texture2D" uid="uid://bc8yvwlxbmrne" path="res://visuals/shaders/global_wind_noise.tres" id="4_o7jec"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_uxpbt"]
@@ -15,16 +15,19 @@ particles_anim_loop = false
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3flyw"]
 shader = ExtResource("3_l7yoq")
-shader_parameter/landmass_fade_size = 0.18200000864500002
+shader_parameter/landmass_fade_size = 0.182000008645
 shader_parameter/map_size = Vector2(455, 255)
 shader_parameter/base_camera_view_size = Vector2(1920, 1080)
 shader_parameter/margin = 50.0
 shader_parameter/camera_position = Vector2(0, 0)
 shader_parameter/camera_zoom = 1.0
+shader_parameter/min_zoom = Vector2(2, 4)
 shader_parameter/base_color = Color(1, 1, 1, 1)
-shader_parameter/snowflake_size = Vector2(0.2, 0.4)
+shader_parameter/particle_size = Vector2(0.2, 0.4)
 shader_parameter/fall_speed = Vector2(40, 80)
+shader_parameter/base_wind_strength = -0.15
 shader_parameter/wind_strength = Vector2(-20, -90)
+shader_parameter/orient_to_motion = false
 shader_parameter/wind_noise = ExtResource("4_o7jec")
 shader_parameter/wind_speed = 0.055
 
@@ -37,6 +40,7 @@ metadata/_custom_type_script = "uid://dan0184p63jos"
 unique_name_in_owner = true
 process_mode = 3
 z_index = 1
+texture_filter = 6
 material = SubResource("CanvasItemMaterial_uxpbt")
 position = Vector2(960, 540)
 emitting = false

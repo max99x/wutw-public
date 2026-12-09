@@ -11,12 +11,15 @@ uniform vec2 base_camera_view_size = vec2(1920.0, 1080.0);
 uniform float margin = 50.0;
 uniform vec2 camera_position = vec2(0.0);
 uniform float camera_zoom: hint_range(1.0, 8.0, 0.01) = 1.0;
+uniform vec2 min_zoom = vec2(2, 4);
 
 group_uniforms Particles;
 uniform vec3 base_color: source_color = vec3(1.0, 1.0, 1.0);
-uniform vec2 snowflake_size = vec2(0.5, 1.2);
+uniform vec2 particle_size = vec2(0.2, 0.4);
 uniform vec2 fall_speed = vec2(80.0, 120.0);
+uniform float base_wind_strength = -0.15;
 uniform vec2 wind_strength = vec2(-30.0, -70);
+uniform bool orient_to_motion = false;
 
 #include "res://visuals/shaders/utils.gdshaderinc"
 #include "res://visuals/shaders/noise.gdshaderinc"
@@ -47,7 +50,7 @@ void start() {
 	vec2 spawn_position = camera_position - wrap_size * 0.5 + position_noise * wrap_size;
 
 	// Scale.
-	float base_flake_scale = mix(snowflake_size.x, snowflake_size.y, seed_noise(seed + 3U));
+	float base_flake_scale = mix(particle_size.x, particle_size.y, seed_noise(seed + 3U));
 	float world_scale = base_flake_scale / level_zoom;
 
 	// Assemple transform.
@@ -108,9 +111,9 @@ void process() {
 		vec2 global_position = global_position_uv * map_size;
 		float wind = get_wind(global_position);
 		float particle_wind_strength = pow(seed_noise(INDEX), 2);
-		float wind_impact = -0.15 + smoothstep(0.1, 0.8, wind) * remap(particle_wind_strength, 0, 1, wind_strength.x, wind_strength.y);
+		float wind_impact = smoothstep(0.1, 0.8, wind) * remap(particle_wind_strength, 0, 1, wind_strength.x, wind_strength.y);
 		float wind_drag = remap(wind_impact, wind_strength.x, wind_strength.y, 1.0, 0.3);
-		VELOCITY.x = mix(VELOCITY.x, wind_impact / level_zoom, DELTA);
+		VELOCITY.x = mix(VELOCITY.x, (base_wind_strength + wind_impact) / level_zoom, DELTA);
 		pos.x += VELOCITY.x * DELTA;
 		pos.y += VELOCITY.y * DELTA * wind_drag;
 
@@ -119,10 +122,18 @@ void process() {
 		vec2 wrapped_pos = mod(pos - min_bound, wrap_size) + min_bound;
 		TRANSFORM[3].xy = wrapped_pos;
 
+		// Rotation.
+		if (orient_to_motion) {
+			TRANSFORM[1].xyz = normalize(VELOCITY);
+			TRANSFORM[0].xyz = normalize(cross(TRANSFORM[1].xyz, TRANSFORM[2].xyz));
+			TRANSFORM[2] = vec4(0.0, 0.0, 1.0, 0.0);
+		}
+
 		// Scale.
 		float world_scale = CUSTOM.x / level_zoom;
-		TRANSFORM[0].x = world_scale;
-		TRANSFORM[1].y = world_scale;
+		TRANSFORM[0].xyz *= world_scale;
+		TRANSFORM[1].xyz *= world_scale;
+		TRANSFORM[2].xyz *= world_scale;
 
 		// Fade at lifetime start/end.
 		float life_fade = smoothstep(0.0, 0.1, CUSTOM.y) * smoothstep(1.0, 0.9, CUSTOM.y);
@@ -133,7 +144,7 @@ void process() {
 		COLOR.a *= smoothstep(0.5 - landmass_fade_size, 0.5 + landmass_fade_size, distance_to_landmass);
 
 		// Fade out at minimum zoom.
-		COLOR.a *= smoothstep(2.0, 4.0, camera_zoom);
+		COLOR.a *= smoothstep(min_zoom.x, min_zoom.y, camera_zoom);
 
 		// Debug.
 		//COLOR.r = global_position_uv.x;

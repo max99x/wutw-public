@@ -1,5 +1,5 @@
 @tool
-class_name MapEffect_Weather_Winter
+class_name MapEffect_Precipitation
 extends MapEffect
 
 var _camera: Camera2D
@@ -21,8 +21,6 @@ func start(map: Map) -> void:
 	# No need to duplicate as long as there can only ever be one live instance.
 	_process_material = (%GPUParticles2D as GPUParticles2D).process_material
 	_process_material.set_shader_parameter('landmass_sdf', map.generated_map.distance_to_land_texture)
-
-	# TODO: Handle season switching.
 	fade_in()
 
 func animate_destroy() -> void:

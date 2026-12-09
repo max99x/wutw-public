@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://c3i078wycpbc4"]
+
+[ext_resource type="Script" uid="uid://dan0184p63jos" path="res://map/biome_materials/map_effect_precipitation.gd" id="1_o418f"]
+[ext_resource type="Texture2D" uid="uid://b6brvpfcnrqv1" path="res://map/biome_materials/autumn/raindrop_spritesheet.png" id="2_ixrjy"]
+[ext_resource type="Shader" uid="uid://l8umladmaggt" path="res://map/biome_materials/precipitation_particles.gdshader" id="3_ixrjy"]
+[ext_resource type="Texture2D" uid="uid://bc8yvwlxbmrne" path="res://visuals/shaders/global_wind_noise.tres" id="4_jmyjt"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_uxpbt"]
+light_mode = 1
+particles_animation = true
+particles_anim_h_frames = 10
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3flyw"]
+shader = ExtResource("3_ixrjy")
+shader_parameter/landmass_fade_size = 0.182000008645
+shader_parameter/map_size = Vector2(455, 255)
+shader_parameter/base_camera_view_size = Vector2(1920, 1080)
+shader_parameter/margin = 50.0
+shader_parameter/camera_position = Vector2(0, 0)
+shader_parameter/camera_zoom = 1.0
+shader_parameter/min_zoom = Vector2(4, 6)
+shader_parameter/base_color = Color(0, 0.2566667, 0.55, 1)
+shader_parameter/particle_size = Vector2(0.15, 0.3)
+shader_parameter/fall_speed = Vector2(600, 650)
+shader_parameter/base_wind_strength = -150.0
+shader_parameter/wind_strength = Vector2(0, 0)
+shader_parameter/orient_to_motion = true
+shader_parameter/wind_noise = ExtResource("4_jmyjt")
+shader_parameter/wind_speed = 0.055
+
+[node name="MapEffect_Weather_Autumn" type="Node2D" unique_id=1849554551]
+process_mode = 4
+script = ExtResource("1_o418f")
+metadata/_custom_type_script = "uid://dan0184p63jos"
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=284414092]
+unique_name_in_owner = true
+process_mode = 3
+z_index = 1
+texture_filter = 6
+material = SubResource("CanvasItemMaterial_uxpbt")
+position = Vector2(960, 540)
+amount = 3000
+texture = ExtResource("2_ixrjy")
+lifetime = 5.0
+preprocess = 5.0
+randomness = 1.0
+visibility_rect = Rect2(-6000, -2500, 12000, 5000)
+local_coords = true
+process_material = SubResource("ShaderMaterial_3flyw")
