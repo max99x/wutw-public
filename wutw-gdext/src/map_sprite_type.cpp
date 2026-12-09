@@ -138,4 +138,5 @@ void MapSpriteType::_bind_methods()
     BIND_ENUM_CONSTANT(InstanceType::TREE_DAUB_DECIDUOUS);
     BIND_ENUM_CONSTANT(InstanceType::TREE_DAUB_SAKURA);
     BIND_ENUM_CONSTANT(InstanceType::GLASS);
+    BIND_ENUM_CONSTANT(InstanceType::TREE_DAUB_PALM);
 }

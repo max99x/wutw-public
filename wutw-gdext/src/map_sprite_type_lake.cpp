@@ -7,7 +7,7 @@ int MapSpriteType_Lake::add_instances(MapInstanceData* output_buffer, const Vect
     lake_rect.size *= scale;
     output_buffer->transform = Transform2D(0.f, lake_rect.size, 0.0, lake_rect.position);
     output_buffer->vertex_color = Color(atlas_rect.position.x, atlas_rect.position.y, atlas_rect.size.x, atlas_rect.size.y);
-    output_buffer->custom_data = Color(InstanceType::LAKE, 0, 0, 0);
+    output_buffer->custom_data = Color(InstanceType::LAKE, can_freeze ? 1.0 : 0.0, 0, 0);
     return 1;
 }
 
@@ -27,4 +27,8 @@ void MapSpriteType_Lake::_bind_methods()
             String::num(Variant::OBJECT) + "/" + String::num(PROPERTY_HINT_RESOURCE_TYPE) + ":MapSpriteComponent"
         ),
         "set_slots", "get_slots");
+
+    ClassDB::bind_method(D_METHOD("set_can_freeze", "can_freeze"), &MapSpriteType_Lake::set_can_freeze);
+    ClassDB::bind_method(D_METHOD("get_can_freeze"), &MapSpriteType_Lake::get_can_freeze);
+    ADD_PROPERTY(PropertyInfo(Variant::BOOL, "can_freeze"), "set_can_freeze", "get_can_freeze");
 }

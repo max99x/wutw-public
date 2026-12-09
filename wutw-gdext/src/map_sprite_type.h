@@ -70,6 +70,8 @@ public:
         TREE_DAUB_SAKURA,
 
         GLASS,
+
+        TREE_DAUB_PALM,
     };
 
     MapSpriteType() {}
@@ -146,7 +148,7 @@ VARIANT_ENUM_CAST(MapSpriteType::InstanceType);
         &cls::get_##name                                                       \
     );                                                                          \
     ADD_PROPERTY(                                                              \
-        PropertyInfo(Variant::INT, #name, PROPERTY_HINT_ENUM, "FOOTPRINT,TREE,TREE_DAUB_FIR,MOUNTAIN,GRASS,GRASS_DAUB_DESERT,GRASS_DAUB_FLOWER_1,GRASS_DAUB_FLOWER_2,GRASS_DAUB_FLOWER_3,HILL_PLAINS,GENERIC,RIVER,SEA_WAVE,DUNE,GRASS_DAUB_STEPPE,LAKE,GRASS_DAUB_BRUSHLAND,DAUB_GENERIC,SWAMP_POND,TREE_DAUB_WILLOW,GRASS_DAUB_DRY,HILL_STEPPE,HILL_BRUSHLAND,BUILDING,WATERFALL,TREE_DAUB_DECIDUOUS,TREE_DAUB_SAKURA,GLASS"),           \
+        PropertyInfo(Variant::INT, #name, PROPERTY_HINT_ENUM, "FOOTPRINT,TREE,TREE_DAUB_FIR,MOUNTAIN,GRASS,GRASS_DAUB_DESERT,GRASS_DAUB_FLOWER_1,GRASS_DAUB_FLOWER_2,GRASS_DAUB_FLOWER_3,HILL_PLAINS,GENERIC,RIVER,SEA_WAVE,DUNE,GRASS_DAUB_STEPPE,LAKE,GRASS_DAUB_BRUSHLAND,DAUB_GENERIC,SWAMP_POND,TREE_DAUB_WILLOW,GRASS_DAUB_DRY,HILL_STEPPE,HILL_BRUSHLAND,BUILDING,WATERFALL,TREE_DAUB_DECIDUOUS,TREE_DAUB_SAKURA,GLASS,TREE_DAUB_PALM"),           \
         "set_" #name,                                                          \
         "get_" #name                                                           \
     );

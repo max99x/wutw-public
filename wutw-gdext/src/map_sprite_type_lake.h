@@ -18,6 +18,8 @@ public:
     Rect2i get_atlas_rect() const { return atlas_rect; }
     void set_slots(const TypedArray<MapSpriteComponent>& s) { slots = s; }
     TypedArray<MapSpriteComponent> get_slots() const { return slots; }
+    void set_can_freeze(bool c) { can_freeze = c; }
+    bool get_can_freeze() const { return can_freeze; }
 
     virtual int add_instances(MapInstanceData* output_buffer, const Vector2& location, const float scale) const override;
 
@@ -27,4 +29,5 @@ protected:
 private:
     Rect2i atlas_rect;
     TypedArray<MapSpriteComponent> slots;
+    bool can_freeze = true;
 };
