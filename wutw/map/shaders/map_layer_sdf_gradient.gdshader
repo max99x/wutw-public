@@ -27,8 +27,9 @@ void fragment() {
 	// Sample again with the distorted UVs.
 	float area_dist = texture(TEXTURE, uv).r;
 	float area_dist_unit = remap(area_dist, 0.5 - base_gradient_range, 0.5 + base_gradient_range, 0.0, 1.0);
-	COLOR.rgba = texture(base_gradient, vec2(area_dist_unit, 0.5));
+	vec4 color = texture(base_gradient, vec2(area_dist_unit, 0.5));
+	COLOR.rgb = color.rgb;
 	vec2 square_uv = UV;
 	square_uv.y /= TEXTURE_PIXEL_SIZE.y / TEXTURE_PIXEL_SIZE.x;
-	COLOR.a *= texture(noise, square_uv).r;
+	COLOR.a *= color.a * texture(noise, square_uv).r;
 }
