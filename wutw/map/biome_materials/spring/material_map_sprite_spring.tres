@@ -1,0 +1,140 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://otvpx1lgfpe8"]
+
+[ext_resource type="Shader" uid="uid://pfqr81l0cu2o" path="res://map/sprites/map_sprite.gdshader" id="1_t2v6t"]
+[ext_resource type="Texture2D" uid="uid://cual4uyw1rh62" path="res://map/sprites/atlases/buildings_atlas.png" id="2_f1ap4"]
+[ext_resource type="Texture2D" uid="uid://hoyrjynxrxih" path="res://map/sprites/atlases/watercolor_brush_atlas.png" id="3_terjh"]
+[ext_resource type="Texture2D" uid="uid://1cmr7xg07wfi" path="res://map/sprites/atlases/mountain_atlas.png" id="4_mxko7"]
+[ext_resource type="Texture2D" uid="uid://c16r61rps2y5j" path="res://map/sprites/water_features/river/river_bg.png" id="5_lrnji"]
+[ext_resource type="Texture2D" uid="uid://dyubob4vss00t" path="res://map/sprites/atlases/vegetation_atlas_spring.png" id="6_4rc5i"]
+[ext_resource type="Texture2D" uid="uid://bgmd1rwr3kdnp" path="res://map/sprites/atlases/water_features_atlas_spring.png" id="7_bl87e"]
+[ext_resource type="Texture2D" uid="uid://bc8yvwlxbmrne" path="res://visuals/shaders/global_wind_noise.tres" id="8_kwqbk"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_3phr5"]
+noise_type = 4
+seed = 870
+frequency = 0.518
+domain_warp_enabled = true
+domain_warp_amplitude = 33.875
+domain_warp_frequency = 0.0045
+domain_warp_fractal_octaves = 10
+domain_warp_fractal_lacunarity = 5.385
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_166da"]
+noise = SubResource("FastNoiseLite_3phr5")
+
+[sub_resource type="Gradient" id="Gradient_fis11"]
+offsets = PackedFloat32Array(0.315574, 0.428279, 0.547131, 0.675205, 0.792008)
+colors = PackedColorArray(0, 0, 0, 1, 0.76, 0.76, 0.76, 1, 1, 1, 1, 1, 0.65, 0.65, 0.65, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_f6h02"]
+gradient = SubResource("Gradient_fis11")
+
+[sub_resource type="Gradient" id="Gradient_er0ef"]
+offsets = PackedFloat32Array(0, 0.70292044)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ftoth"]
+noise_type = 0
+frequency = 0.0127
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_f11qn"]
+noise = SubResource("FastNoiseLite_ftoth")
+color_ramp = SubResource("Gradient_er0ef")
+seamless = true
+seamless_blend_skirt = 0.2
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1_t2v6t")
+shader_parameter/wind_noise = ExtResource("8_kwqbk")
+shader_parameter/wind_speed = 0.04
+shader_parameter/global_opacity = 1.0
+shader_parameter/map_size = Vector2i(455, 256)
+shader_parameter/line_noise_scale = 3.7030001283925
+shader_parameter/line_noise_smoothness = 1.0
+shader_parameter/generic_line_noise_strength = 0.887
+shader_parameter/daub_frames_h = 3
+shader_parameter/daub_frames_v = 3
+shader_parameter/vegetation_atlas = ExtResource("6_4rc5i")
+shader_parameter/vegetation_atlas_size = Vector2i(1250, 500)
+shader_parameter/mountain_atlas = ExtResource("4_mxko7")
+shader_parameter/mountain_atlas_size = Vector2i(1536, 1024)
+shader_parameter/building_atlas = ExtResource("2_f1ap4")
+shader_parameter/building_atlas_size = Vector2i(1280, 1280)
+shader_parameter/water_features_atlas = ExtResource("7_bl87e")
+shader_parameter/water_features_atlas_size = Vector2i(1536, 512)
+shader_parameter/daub_atlas = ExtResource("3_terjh")
+shader_parameter/tree_daub_color_fir = Color(0.3025, 0.55, 0.3025, 0.6509804)
+shader_parameter/tree_daub_color_willow = Color(0.18374999, 0.42, 0.105, 0.5686275)
+shader_parameter/tree_daub_color_deciduous = Color(0.25849998, 0.5, 0.155, 0.62352943)
+shader_parameter/tree_daub_color_sakura = Color(0.92, 0.4692, 0.7471934, 0.5568628)
+shader_parameter/tree_daub_color_palm = Color(0.33599997, 0.63, 0.18900001, 0.67058825)
+shader_parameter/tree_wind_amplitude = 0.1045
+shader_parameter/tree_line_noise_strength = 0.878
+shader_parameter/grass_wind_amplitude = 6.0
+shader_parameter/flower_daub_color_1 = Color(0.99, 0.6435, 0, 0.54509807)
+shader_parameter/flower_daub_color_2 = Color(1, 0, 0.8333335, 0.42352942)
+shader_parameter/flower_daub_color_3 = Color(0, 0.4666667, 1, 0.44313726)
+shader_parameter/grass_daub_color_steppe = Color(0.37088, 0.61, 0.2684, 0.5411765)
+shader_parameter/grass_daub_color_steppe_wind = Color(0.64974004, 0.91, 0.43680003, 0.4117647)
+shader_parameter/cacti_daub_color = Color(0.21596664, 0.62, 0.09299999, 0.36862746)
+shader_parameter/bush_daub_color_1 = Color(0.36327997, 0.57, 0.18239999, 0.29411766)
+shader_parameter/bush_daub_color_2 = Color(0.228, 0.6, 0.46359995, 0.4862745)
+shader_parameter/grass_daub_color_dry = Color(0.57, 0.511005, 0.4389, 0.513726)
+shader_parameter/grass_line_noise_strength = 0.864
+shader_parameter/mountain_base_color = Color(0.72, 0.66624004, 0.5184, 1)
+shader_parameter/mountain_line_color = Color(0, 0, 0, 1)
+shader_parameter/mountain_highlight_color = Color(1, 0.86950004, 0.71000004, 0.84705883)
+shader_parameter/mountain_top_color = Color(1, 1, 1, 0)
+shader_parameter/mountain_shadow_color = Color(0.43137255, 0.37254903, 0.29411766, 0.7411765)
+shader_parameter/mountain_line_noise_strength = 0.987
+shader_parameter/hill_base_color = Color(0.92, 0.91325337, 0.7176, 1)
+shader_parameter/hill_highlight_alpha = 0.616
+shader_parameter/hill_shadow_alpha = 0.827
+shader_parameter/hill_line_color = Color(0.26, 0.26, 0.26, 1)
+shader_parameter/hill_line_noise_strength = 0.859
+shader_parameter/dune_base_color = Color(1, 0.9075, 0.63, 1)
+shader_parameter/dune_line_color = Color(0.36, 0.26766, 0.1548, 1)
+shader_parameter/dune_highlight_color = Color(1, 0.969, 0.69, 0.45490196)
+shader_parameter/dune_shadow_color = Color(0.65, 0.47666666, 0.12999998, 0.29803923)
+shader_parameter/dune_line_noise_strength = 1.062
+shader_parameter/glass_base_color = Color(0.93, 0.90985, 0.8835, 1)
+shader_parameter/glass_highlight_color = Color(0.90999997, 1, 0.985, 1)
+shader_parameter/glass_shadow_color = Color(0.7565, 0.87887496, 0.89, 1)
+shader_parameter/glass_opacity = 0.755
+shader_parameter/glass_saturation = 0.05
+shader_parameter/glass_noise_scale = Vector2(0.015, 0.01)
+shader_parameter/river_bg = ExtResource("5_lrnji")
+shader_parameter/river_modulate = Color(1.0968715, 1.1104896, 1.1422654, 1)
+shader_parameter/river_color_scale = Vector2(1, 1.5)
+shader_parameter/river_line_color = Color(0, 0, 0, 1)
+shader_parameter/river_wave_gradient = SubResource("GradientTexture1D_f6h02")
+shader_parameter/river_speed = 0.2
+shader_parameter/river_sprite_size = Vector2(10, 10)
+shader_parameter/river_line_noise_strength = 0.806
+shader_parameter/sea_wave_speed = 0.5
+shader_parameter/lake_water_noise = SubResource("NoiseTexture2D_166da")
+shader_parameter/lake_color_1 = Color(0.51000005, 0.7990001, 0.85, 1)
+shader_parameter/lake_color_2 = Color(0.4104, 0.63744, 0.72, 1)
+shader_parameter/lake_line_noise_strength = 0.983
+shader_parameter/lake_wave_speed = Vector2(0, -0.2)
+shader_parameter/lake_gradient_speed = 1.3
+shader_parameter/lake_line_color = Color(0.26, 0.26, 0.26, 1)
+shader_parameter/lake_embankment_color = Color(0.89, 0.82236, 0.6764, 0.81960785)
+shader_parameter/swamp_pond_shade_color = Color(0.41382, 0.44, 0.2156, 1)
+shader_parameter/swamp_pond_water_color_1 = Color(0.2726, 0.29, 0.203, 1)
+shader_parameter/swamp_pond_water_color_2 = Color(0.1675, 0.25, 0.193625, 1)
+shader_parameter/swamp_pond_bokashi_color = Color(0.21096, 0.24, 0.0816, 1)
+shader_parameter/swamp_pond_bokashi_power = 0.875
+shader_parameter/swamp_pond_line_color = Color(0.26, 0.26, 0.26, 0.52549)
+shader_parameter/swamp_pond_line_noise_strength = 0.961
+shader_parameter/building_base_color = Color(0.64469165, 0.65, 0.6045, 1)
+shader_parameter/building_spackle_color = Color(1, 0.955, 0.85, 1)
+shader_parameter/building_line_color = Color(0.13, 0.1014, 0.091, 1)
+shader_parameter/building_shade_color = Color(0.04, 0.0322667, 0.024, 0.392157)
+shader_parameter/building_line_noise_strength = 0.330000015675
+shader_parameter/waterfall_mask = SubResource("NoiseTexture2D_f11qn")
+shader_parameter/waterfall_top_highlight = 0.5
+shader_parameter/waterfall_top_highlight_size = Vector2(0.02, 0.06)
+shader_parameter/debug_wind = false
+shader_parameter/preview = false
+shader_parameter/invalid_highlight = false

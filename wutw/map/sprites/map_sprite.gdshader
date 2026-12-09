@@ -32,6 +32,7 @@ const int TYPE_WATERFALL = 24;
 const int TYPE_TREE_DAUB_DECIDUOUS = 25;
 const int TYPE_TREE_DAUB_SAKURA = 26;
 const int TYPE_GLASS = 27;
+const int TYPE_TREE_DAUB_PALM = 28;
 
 // Constants for the MapSpriteType_Generic::AtlasType enum (see map_sprite_type_generic.h):
 const int ATLAS_TYPE_VEGETATION = 0;
@@ -147,12 +148,15 @@ const int RIVER_DIRECTION_CORNER_AROUND_SE = 5;
 group_uniforms dynamic;
 uniform float global_opacity : hint_range(0, 1) = 1.0;
 uniform sampler2D custom_data_texture: filter_nearest, repeat_disable;
+uniform sampler2D river_sink_sdf: filter_linear, repeat_disable;
 
 group_uniforms globals;
 uniform uvec2 map_size;
 uniform float line_noise_scale : hint_range(1, 10) = 1.5;
 uniform float line_noise_smoothness : hint_range(0.01, 1.0) = 1.0;
 uniform float generic_line_noise_strength : hint_range(0.01, 2.0) = 1.0;
+uniform int daub_frames_h = 3;
+uniform int daub_frames_v = 3;
 
 group_uniforms atlases;
 uniform sampler2D vegetation_atlas: filter_linear_mipmap_anisotropic, repeat_disable;
@@ -170,6 +174,7 @@ uniform vec4 tree_daub_color_fir: source_color;
 uniform vec4 tree_daub_color_willow: source_color;
 uniform vec4 tree_daub_color_deciduous: source_color;
 uniform vec4 tree_daub_color_sakura: source_color;
+uniform vec4 tree_daub_color_palm: source_color;
 uniform float tree_wind_amplitude;
 uniform float tree_line_noise_strength : hint_range(0.0, 2.0) = .957;
 
@@ -186,14 +191,11 @@ uniform vec4 bush_daub_color_2: source_color;
 uniform vec4 grass_daub_color_dry: source_color;
 uniform float grass_line_noise_strength : hint_range(0.0, 2.0) = .957;
 
-group_uniforms daubs;
-uniform int daub_frames_h = 3;
-uniform int daub_frames_v = 3;
-
 group_uniforms mountains;
 uniform vec3 mountain_base_color: source_color;
 uniform vec4 mountain_line_color: source_color;
 uniform vec4 mountain_highlight_color: source_color;
+uniform vec4 mountain_top_color: source_color = vec4(1, 1, 1, 0);
 uniform vec4 mountain_shadow_color: source_color;
 uniform float mountain_line_noise_strength : hint_range(0.0, 2.0) = .957;
 
@@ -221,12 +223,12 @@ uniform vec2 glass_noise_scale = vec2(1);
 
 group_uniforms river;
 uniform sampler2D river_bg: filter_linear_mipmap_anisotropic, repeat_enable;
+uniform vec3 river_modulate: source_color = vec3(1);
 uniform vec2 river_color_scale;
 uniform vec3 river_line_color: source_color;
 uniform sampler2D river_wave_gradient: filter_linear_mipmap_anisotropic, repeat_enable;
 uniform float river_speed = 1.0;
 uniform vec2 river_sprite_size = vec2(10, 10);
-uniform sampler2D river_sink_sdf: filter_linear, repeat_disable;
 uniform float river_line_noise_strength : hint_range(0.0, 2.0) = .957;
 
 group_uniforms sea;
@@ -369,7 +371,7 @@ vec4 fragment_daub(vec2 full_uv, vec4 daub_color) {
 
 // Mountains
 
-vec4 fragment_mountain(vec2 full_uv, vec4 atlas_frame_rect) {
+vec4 fragment_mountain(vec2 full_uv, vec4 atlas_frame_rect, bool has_snowcap) {
 	vec4 uv_rect = vec4(atlas_frame_rect.x / float(mountain_atlas_size.x),
 					   atlas_frame_rect.y / float(mountain_atlas_size.y),
 					   atlas_frame_rect.z / float(mountain_atlas_size.x),
@@ -378,6 +380,9 @@ vec4 fragment_mountain(vec2 full_uv, vec4 atlas_frame_rect) {
 	vec4 sample = texture(mountain_atlas, uv);
 	vec3 color = mountain_base_color;
 	color = mix(color, mountain_shadow_color.rgb, sample.g * mountain_shadow_color.a);
+	if (has_snowcap) {
+		color = mix(color, mountain_top_color.rgb, mountain_top_color.a * smoothstep(-1.5, 0.9, line_noise(1.25)) * smoothstep(0.6, 0.85, 1.0 - full_uv.y));
+	}
 	color = mix(color, mountain_highlight_color.rgb, sample.b * mountain_highlight_color.a);
 	sample.r *= line_noise(mountain_line_noise_strength);
 	color = mix(color, mountain_line_color.rgb, sample.r * mountain_line_color.a);
@@ -417,7 +422,7 @@ vec4 fragment_grass(vec2 full_uv, vec4 atlas_frame_rect, vec2 global_center) {
 
 // Hill
 
-vec4 fragment_hill(vec2 full_uv, vec4 atlas_frame_rect) {
+vec4 fragment_hill(vec2 full_uv, vec4 atlas_frame_rect, bool has_snowcap) {
 	vec4 uv_rect = vec4(atlas_frame_rect.x / float(mountain_atlas_size.x),
 					   atlas_frame_rect.y / float(mountain_atlas_size.y),
 					   atlas_frame_rect.z / float(mountain_atlas_size.x),
@@ -427,6 +432,9 @@ vec4 fragment_hill(vec2 full_uv, vec4 atlas_frame_rect) {
 	vec3 color = hill_base_color;
 	color = mix(color, vec3(0), sample.g * hill_shadow_alpha);
 	color = mix(color, vec3(1), sample.b * hill_highlight_alpha);
+	if (has_snowcap) {
+		color = mix(color, mountain_top_color.rgb, mountain_top_color.a * smoothstep(-1.5, 0.9, line_noise(1.25)) * smoothstep(0.6, 0.85, 1.0 - full_uv.y));
+	}
 	float line_alpha = sample.r * line_noise(hill_line_noise_strength);
 	color = mix(color, hill_line_color.rgb, line_alpha * hill_line_color.a);
 	return vec4(color, sample.a);
@@ -529,6 +537,8 @@ vec4 fragment_river(vec2 full_uv, vec4 atlas_frame_rect, int direction_type, vec
 	wave *= smoothstep(0.53, .55, distance_to_cloud);
 	color = mix(color, river_line_color.rgb, sample.g * wave);
 #endif
+	color *= river_modulate;
+
 	// Draw the outline.
 	sample.r *= line_noise(river_line_noise_strength);
 	color = mix(color, river_line_color.rgb, sample.r);
@@ -556,7 +566,7 @@ vec4 fragment_sea_wave(vec2 full_uv, vec4 atlas_frame_rect, vec2 global_center) 
 
 // Desert Dunes
 
-vec4 fragment_dune(vec2 full_uv, vec4 atlas_frame_rect) {
+vec4 fragment_dune(vec2 full_uv, vec4 atlas_frame_rect, bool has_snowcap) {
 	vec4 uv_rect = vec4(atlas_frame_rect.x / float(mountain_atlas_size.x),
 					   atlas_frame_rect.y / float(mountain_atlas_size.y),
 					   atlas_frame_rect.z / float(mountain_atlas_size.x),
@@ -566,6 +576,9 @@ vec4 fragment_dune(vec2 full_uv, vec4 atlas_frame_rect) {
 	vec3 color = dune_base_color;
 	color = mix(color, dune_shadow_color.rgb, sample.g * dune_shadow_color.a);
 	color = mix(color, dune_highlight_color.rgb, sample.b * dune_highlight_color.a);
+	if (has_snowcap) {
+		color = mix(color, mountain_top_color.rgb, mountain_top_color.a * smoothstep(-1.5, 0.9, line_noise(1.25)) * smoothstep(0.6, 0.85, 1.0 - full_uv.y));
+	}
 	sample.r *= line_noise(dune_line_noise_strength);
 	color = mix(color, dune_line_color.rgb, sample.r * dune_line_color.a);
 	return vec4(color, sample.a);
@@ -695,6 +708,7 @@ vec4 fragment_waterfall(vec2 full_uv, vec4 atlas_frame_rect) {
 	float alpha = texture(water_features_atlas, uv).a;
 
 	vec3 color = texture(river_bg, full_uv + vec2(0, -TIME * river_speed * 4.0) * river_color_scale).rgb;
+	color *= river_modulate;
 	color += remap(full_uv.y, 0.0, waterfall_top_highlight_size.x, 0.0, waterfall_top_highlight)
 		   * remap(full_uv.y, 0.0, waterfall_top_highlight_size.y, waterfall_top_highlight, 0.0);
 	color.rg -= 0.03; // HACK: For some reason it looks lighter overall?
@@ -730,6 +744,7 @@ void vertex() {
 		case TYPE_TREE_DAUB_WILLOW:
 		case TYPE_TREE_DAUB_DECIDUOUS:
 		case TYPE_TREE_DAUB_SAKURA:
+		case TYPE_TREE_DAUB_PALM:
 			vec4 tree_atlas_frame_rect = COLOR;
 			VERTEX = vertex_tree_daub(VERTEX, global_center, COLOR.ba, custom_data.a, COLOR.r);
 			break;
@@ -799,9 +814,12 @@ void fragment() {
 			case TYPE_TREE_DAUB_SAKURA:
 				COLOR = fragment_daub(quad_corrected_uv, tree_daub_color_sakura);
 				break;
+			case TYPE_TREE_DAUB_PALM:
+				COLOR = fragment_daub(quad_corrected_uv, tree_daub_color_palm);
+				break;
 			case TYPE_MOUNTAIN:
 				vec4 atlas_frame_rect = COLOR;
-				COLOR = fragment_mountain(quad_corrected_uv, atlas_frame_rect);
+				COLOR = fragment_mountain(quad_corrected_uv, atlas_frame_rect, custom_data.g > 0.5);
 				break;
 			case TYPE_GRASS:
 				vec4 atlas_frame_rect = COLOR;
@@ -831,7 +849,7 @@ void fragment() {
 				break;
 			case TYPE_HILL_PLAINS:
 				vec4 atlas_frame_rect = COLOR;
-				COLOR = fragment_hill(quad_corrected_uv, atlas_frame_rect);
+				COLOR = fragment_hill(quad_corrected_uv, atlas_frame_rect, custom_data.g > 0.5);
 				break;
 			case TYPE_GENERIC:
 				vec4 atlas_frame_rect = COLOR;
@@ -847,7 +865,7 @@ void fragment() {
 				break;
 			case TYPE_DUNE:
 				vec4 atlas_frame_rect = COLOR;
-				COLOR = fragment_dune(quad_corrected_uv, atlas_frame_rect);
+				COLOR = fragment_dune(quad_corrected_uv, atlas_frame_rect, custom_data.g > 0.5);
 				break;
 			case TYPE_GLASS:
 				vec4 atlas_frame_rect = COLOR;

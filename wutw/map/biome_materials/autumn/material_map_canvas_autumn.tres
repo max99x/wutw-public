@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ddutebnlfmkgc"]
+
+[ext_resource type="Shader" uid="uid://cii016jn015k5" path="res://map/shaders/map_canvas.gdshader" id="1_rsdro"]
+
+[resource]
+shader = ExtResource("1_rsdro")
+shader_parameter/shading_color = Color(1, 0.8925, 0.85, 1)

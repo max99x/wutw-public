@@ -1,14 +1,19 @@
-[gd_resource type="NoiseTexture2D" load_steps=2 format=3 uid="uid://bc8yvwlxbmrne"]
+[gd_resource type="NoiseTexture2D" format=3 uid="uid://bc8yvwlxbmrne"]
 
-[sub_resource type="FastNoiseLite" id="FastNoiseLite_yc0jd"]
-frequency = 0.0048
+[sub_resource type="Gradient" id="Gradient_qx8h3"]
+offsets = PackedFloat32Array(0, 0.194672, 0.405738, 0.634221, 0.85041, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.127425, 0.127425, 0.127425, 1, 0.305415, 0.305415, 0.305415, 1, 0.594262, 0.594262, 0.594262, 1, 0.876398, 0.876398, 0.876398, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_a0ytg"]
+frequency = 0.0071
 offset = Vector3(-150.15, 7.85, 0)
 fractal_type = 2
 fractal_octaves = 10
 fractal_lacunarity = 0.96
-fractal_gain = 1.865
+fractal_gain = 1.298
 domain_warp_type = 2
 
 [resource]
+noise = SubResource("FastNoiseLite_a0ytg")
+color_ramp = SubResource("Gradient_qx8h3")
 seamless = true
-noise = SubResource("FastNoiseLite_yc0jd")

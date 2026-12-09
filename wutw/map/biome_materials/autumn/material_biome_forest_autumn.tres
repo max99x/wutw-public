@@ -1,0 +1,39 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cp2hvrep32l20"]
+
+[ext_resource type="Shader" uid="uid://c8nfjoj5qwr8p" path="res://map/shaders/map_layer_sdf_gradient.gdshader" id="1_cdyfa"]
+
+[sub_resource type="Gradient" id="Gradient_kvq1l"]
+offsets = PackedFloat32Array(0, 0.110775426, 0.184426, 0.283811, 0.326844, 0.551863, 0.617828, 1)
+colors = PackedColorArray(0.2628066, 0.31005317, 0.1950861, 0.6509804, 0.20425574, 0.24356377, 0.17268413, 0.45882353, 0.21940161, 0.27813828, 0.16908737, 0.4392157, 0.26693404, 0.2728191, 0.1745607, 0.47058824, 0.3323389, 0.4323936, 0.26631308, 0.38431373, 0.70011497, 0.74622345, 0.63821954, 0.21960784, 0.88356745, 0.91, 0.83720005, 0.15686275, 0.3213, 0.63, 0.38304, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_txoew"]
+gradient = SubResource("Gradient_kvq1l")
+
+[sub_resource type="Gradient" id="Gradient_0wmvm"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0.19838873, 0.50553876, 1)
+colors = PackedColorArray(0.47, 0.47, 0.47, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_rfnf1"]
+noise_type = 3
+seed = 360
+frequency = 0.2369
+domain_warp_amplitude = 33.875
+domain_warp_frequency = 0.04
+domain_warp_fractal_octaves = 10
+domain_warp_fractal_lacunarity = 5.385
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_5w2p0"]
+height = 1024
+noise = SubResource("FastNoiseLite_rfnf1")
+color_ramp = SubResource("Gradient_0wmvm")
+invert = true
+
+[resource]
+shader = ExtResource("1_cdyfa")
+shader_parameter/base_gradient_range = 0.16
+shader_parameter/base_gradient = SubResource("GradientTexture1D_txoew")
+shader_parameter/distortion_amplitude = 0.0061
+shader_parameter/distortion_frequency = 112.83
+shader_parameter/distortion_range = Vector2(0.48, 0.295)
+shader_parameter/noise = SubResource("NoiseTexture2D_5w2p0")

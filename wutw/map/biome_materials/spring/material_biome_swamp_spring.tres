@@ -1,0 +1,37 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://8wdmsw2x8p16"]
+
+[ext_resource type="Shader" uid="uid://c8nfjoj5qwr8p" path="res://map/shaders/map_layer_sdf_gradient.gdshader" id="1_2afy3"]
+
+[sub_resource type="Gradient" id="Gradient_shsa1"]
+offsets = PackedFloat32Array(0.3101712, 0.406762, 0.525615, 0.644467, 0.706967, 1)
+colors = PackedColorArray(0.181825, 0.35, 0.024499997, 0.77254903, 0.18929167, 0.35, 0.017500004, 0.6392157, 0.23052004, 0.34, 0.027199995, 0.44705883, 0.27786002, 0.44, 0.1452, 0.21960784, 0.4459957, 0.52, 0.36920002, 0.0627451, 0.3213, 0.63, 0.38304, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_3xrq0"]
+gradient = SubResource("Gradient_shsa1")
+
+[sub_resource type="Gradient" id="Gradient_kga6m"]
+offsets = PackedFloat32Array(0, 0.997951)
+colors = PackedColorArray(0.58775, 0.587751, 0.58775, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_2eyny"]
+noise_type = 4
+seed = 360
+frequency = 0.425
+domain_warp_enabled = true
+domain_warp_amplitude = 33.875
+domain_warp_frequency = 0.04
+domain_warp_fractal_octaves = 10
+domain_warp_fractal_lacunarity = 5.385
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_57jx1"]
+noise = SubResource("FastNoiseLite_2eyny")
+color_ramp = SubResource("Gradient_kga6m")
+
+[resource]
+shader = ExtResource("1_2afy3")
+shader_parameter/base_gradient_range = 0.16
+shader_parameter/base_gradient = SubResource("GradientTexture1D_3xrq0")
+shader_parameter/distortion_amplitude = 0.0021
+shader_parameter/distortion_frequency = 212.829
+shader_parameter/distortion_range = Vector2(0.88, 0.77)
+shader_parameter/noise = SubResource("NoiseTexture2D_57jx1")

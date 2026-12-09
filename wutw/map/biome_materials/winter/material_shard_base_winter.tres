@@ -1,0 +1,48 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://yk3tkr6sifv0"]
+
+[ext_resource type="Shader" uid="uid://c57x3j4ejas38" path="res://map/shaders/map_shard_base.gdshader" id="1_v6r8y"]
+[ext_resource type="Texture2D" uid="uid://orc4lm623mqa" path="res://map/biome_textures/shard_base.png" id="2_qf72m"]
+[ext_resource type="Texture2D" uid="uid://cp8e4wyx0l0rq" path="res://map/biome_textures/shard_base_2.png" id="3_faxpw"]
+
+[sub_resource type="Gradient" id="Gradient_7lxhq"]
+offsets = PackedFloat32Array(0, 0.9979859)
+colors = PackedColorArray(0.42, 0.34859997, 0.41048, 1, 0.36921504, 0.34790003, 0.49, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_vqg60"]
+gradient = SubResource("Gradient_7lxhq")
+
+[sub_resource type="Gradient" id="Gradient_ntaty"]
+offsets = PackedFloat32Array(0.477459, 0.851434, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.617822, 0.617822, 0.617822, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_fbqo2"]
+frequency = 0.0571
+offset = Vector3(120.12, 0, 0)
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_wfrst"]
+noise = SubResource("FastNoiseLite_fbqo2")
+color_ramp = SubResource("Gradient_ntaty")
+seamless = true
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1_v6r8y")
+shader_parameter/clip_width = 0.04
+shader_parameter/base_color = SubResource("GradientTexture1D_vqg60")
+shader_parameter/bottom_shade_extent = 17.0
+shader_parameter/light_direction = Vector2(0.095, 0.205)
+shader_parameter/lit_color = Color(0.71, 0.6992317, 0.66029996, 1)
+shader_parameter/light_intensity = 0.69
+shader_parameter/border_width = 0.52
+shader_parameter/border_color = Color(0, 0, 0, 1)
+shader_parameter/noise_scale = 1869.8
+shader_parameter/noise_strength = 0.881
+shader_parameter/noise_smoothness = 1.0
+shader_parameter/pattern = ExtResource("2_qf72m")
+shader_parameter/pattern_detail = ExtResource("3_faxpw")
+shader_parameter/pattern_noise = SubResource("NoiseTexture2D_wfrst")
+shader_parameter/pattern_scale = 2.381
+shader_parameter/pattern_detail_scale = 7.941
+shader_parameter/pattern_edge_fade = 1.13
+shader_parameter/pattern_intensity = 0.44
+shader_parameter/pattern_detail_intensity = 1.21
