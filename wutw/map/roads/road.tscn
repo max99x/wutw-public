@@ -32,6 +32,7 @@ colors = PackedColorArray(0.55, 0.43816668, 0.2145, 1, 0.82, 0.7382733, 0.6068, 
 gradient = SubResource("Gradient_vsjuk")
 
 [node name="Road" type="Line2D" unique_id=91509960]
+modulate = Color(1, 1, 1, 0.6431373)
 material = SubResource("ShaderMaterial_iewwl")
 points = PackedVector2Array(207.26501, 120.35951, 207.83224, 127.96155, 208.94174, 134.39603, 208.37592, 142.34744, 206.57735, 149.01239, 205.79898, 153.31142)
 width = 2.0
