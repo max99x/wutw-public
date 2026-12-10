@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://dkdev5eyjhcmq"]
+
+[ext_resource type="Script" uid="uid://bjercgdr4q606" path="res://map/biome_materials/spring/map_effect_weather_spring.gd" id="1_kd45a"]
+[ext_resource type="Shader" uid="uid://d30qlp5r2k2jy" path="res://map/sprites/spots/mountain/volcano_smoke.gdshader" id="2_kd45a"]
+[ext_resource type="Texture2D" uid="uid://hoyrjynxrxih" path="res://map/sprites/atlases/watercolor_brush_atlas.png" id="3_vhctf"]
+[ext_resource type="Texture2D" uid="uid://q5me1e8nedxd" path="res://visuals/clouds/white_200x200.png" id="4_nbgm3"]
+[ext_resource type="Shader" uid="uid://74s3i2pos5bj" path="res://map/biome_materials/global_fog.gdshader" id="5_1raxp"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c7lcj"]
+shader = ExtResource("2_kd45a")
+shader_parameter/spritesheet = ExtResource("3_vhctf")
+shader_parameter/daub_frames_h = 3
+shader_parameter/daub_frames_v = 3
+shader_parameter/daub_color_min = Color(0.96767145, 0.96767133, 0.96767145, 1)
+shader_parameter/daub_color_max = Color(0.6283147, 0.6283151, 0.62831503, 1)
+shader_parameter/opacity_boost = 1.0
+
+[sub_resource type="Curve" id="Curve_up53v"]
+_data = [Vector2(0, 0), 0.0, 2.802934, 0, 0, Vector2(0.20255396, 0.36673933), 0.0, 0.0, 0, 0, Vector2(0.65695846, 0.33434445), -0.29102343, -0.29102343, 0, 0, Vector2(1, 8.833408e-05), -1.7157848, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_tavp8"]
+curve = SubResource("Curve_up53v")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7vmhj"]
+shader = ExtResource("5_1raxp")
+shader_parameter/direction = Vector3(0, -1, 0)
+shader_parameter/spread = 18.59
+shader_parameter/flatness = 0.0
+shader_parameter/inherit_emitter_velocity_ratio = 0.0
+shader_parameter/initial_linear_velocity_min = 0.25
+shader_parameter/initial_linear_velocity_max = 0.35
+shader_parameter/directional_velocity_min = 1.0
+shader_parameter/directional_velocity_max = 1.0
+shader_parameter/angular_velocity_min = 0.0
+shader_parameter/angular_velocity_max = 0.0
+shader_parameter/orbit_velocity_min = 0.0
+shader_parameter/orbit_velocity_max = 0.0
+shader_parameter/radial_velocity_min = 0.0
+shader_parameter/radial_velocity_max = 0.0
+shader_parameter/linear_accel_min = 0.0
+shader_parameter/linear_accel_max = 0.0
+shader_parameter/radial_accel_min = 0.0
+shader_parameter/radial_accel_max = 0.0
+shader_parameter/tangent_accel_min = 0.0
+shader_parameter/tangent_accel_max = 0.0
+shader_parameter/damping_min = 0.0
+shader_parameter/damping_max = 0.0
+shader_parameter/initial_angle_min = 0.0
+shader_parameter/initial_angle_max = 0.0
+shader_parameter/scale_min = 0.025
+shader_parameter/scale_max = 0.035
+shader_parameter/hue_variation_min = 0.0
+shader_parameter/hue_variation_max = 0.0
+shader_parameter/anim_speed_min = 0.0
+shader_parameter/anim_speed_max = 0.0
+shader_parameter/anim_offset_min = 0.0
+shader_parameter/anim_offset_max = 0.0
+shader_parameter/lifetime_randomness = 0.0
+shader_parameter/emission_shape_offset = Vector3(0, 0, 0)
+shader_parameter/emission_shape_scale = Vector3(1, 1, 1)
+shader_parameter/velocity_pivot = Vector3(0, 0, 0)
+shader_parameter/emission_box_extents = Vector3(215, 122, 1)
+shader_parameter/color_value = Color(1.0344594, 1.0576862, 1.1118828, 1)
+shader_parameter/gravity = Vector3(0, 0.05, 0)
+shader_parameter/alpha_curve = SubResource("CurveTexture_tavp8")
+
+[node name="MapEffect_Weather_Spring" type="Node2D" unique_id=1849554551]
+script = ExtResource("1_kd45a")
+metadata/_custom_type_script = "uid://dan0184p63jos"
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=556789454]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_c7lcj")
+position = Vector2(227.5, 127.5)
+emitting = false
+amount = 8000
+texture = ExtResource("4_nbgm3")
+lifetime = 5.0
+randomness = 1.0
+visibility_rect = Rect2(-5000, -5000, 10000, 10000)
+local_coords = true
+draw_order = 2
+process_material = SubResource("ShaderMaterial_7vmhj")
