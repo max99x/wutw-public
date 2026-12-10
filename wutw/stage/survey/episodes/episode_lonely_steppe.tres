@@ -31,7 +31,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("2_hs4nh")
 label = "Keep him company."
 aspects = Array[ExtResource("3_yj6tt")]([ExtResource("4_bomnh")])
-aspects_per_season = Array[ExtResource("3_yj6tt")]([null])
+aspects_per_phase = Array[ExtResource("3_yj6tt")]([null])
 outcome = SubResource("Resource_bbps8")
 outcome_text = "One scout walks beside the gloomy teammate, offering a friendly ear.
 
@@ -65,7 +65,7 @@ script = ExtResource("13_iybng")
 bonus_type = ExtResource("12_vjmn2")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_3e2ia"]
 script = ExtResource("2_hs4nh")
@@ -89,7 +89,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_hs4nh")
 label = "Let him be."
 aspects = Array[ExtResource("3_yj6tt")]([null])
-aspects_per_season = Array[ExtResource("3_yj6tt")]([null])
+aspects_per_phase = Array[ExtResource("3_yj6tt")]([null])
 outcome = SubResource("Resource_1ktv4")
 outcome_text = "Not wanting to pry and thinking it best to leave the man in peace, the group continues on without stopping.
 

@@ -34,14 +34,14 @@ script = ExtResource("6_ei11y")
 bonus_type = ExtResource("5_l3oq8")
 min_count = 10
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_2tqcv"]
 script = ExtResource("1_l7bf6")
 label = "Dig it up."
 requirement = SubResource("Resource_l7bf6")
 aspects = Array[ExtResource("2_2tqcv")]([ExtResource("3_w4aqo"), ExtResource("3_w4aqo")])
-aspects_per_season = Array[ExtResource("2_2tqcv")]([null])
+aspects_per_phase = Array[ExtResource("2_2tqcv")]([null])
 outcome = ExtResource("4_iijom")
 outcome_text = "The scouts start digging and discover that the boulder is the tip of an ancient building. They clear enough of the earth to find several relics to carry back to the scholars, and record the site for future excavations."
 
@@ -55,14 +55,14 @@ script = ExtResource("6_ei11y")
 bonus_type = ExtResource("5_l3oq8")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_iijom"]
 script = ExtResource("1_l7bf6")
 label = "Take a rubbing of the carvings."
 requirement = SubResource("Resource_w4aqo")
 aspects = Array[ExtResource("2_2tqcv")]([ExtResource("7_awljf")])
-aspects_per_season = Array[ExtResource("2_2tqcv")]([null])
+aspects_per_phase = Array[ExtResource("2_2tqcv")]([null])
 outcome = SubResource("Resource_rtg44")
 outcome_text = "The team takes a charcoal rubbing of the inscriptions for future scholars to decipher."
 
@@ -70,7 +70,7 @@ outcome_text = "The team takes a charcoal rubbing of the inscriptions for future
 script = ExtResource("11_rogax")
 bonus_type = ExtResource("5_l3oq8")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_l3oq8"]
@@ -84,7 +84,7 @@ outcome_text = "The scouts leave a little signpost warning the rest of the exped
 script = ExtResource("1_l7bf6")
 label = "Ignore the boulder."
 aspects = Array[ExtResource("2_2tqcv")]([null])
-aspects_per_season = Array[ExtResource("2_2tqcv")]([null])
+aspects_per_phase = Array[ExtResource("2_2tqcv")]([null])
 outcome_text = "The survey team ignores the boulder and marches on, ready to stumble upon more interesting things."
 
 [resource]

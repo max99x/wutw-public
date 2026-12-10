@@ -10,7 +10,7 @@
 script = ExtResource("2_w7cym")
 skill_id = "craft_1_common"
 skill_name = "Inscribe Glyph"
-description = "Allows you to <term_lower:salvage> a <term_lower:glyph> at the end of each <term_lower:season>, and <term_lower:craft> <term_lower:glyph>s of [b]Common[/b] <term_lower:card_rarity_tier> for use as <term_lower:signature_card>s."
+description = "Allows you to <term_lower:salvage> a <term_lower:glyph> at the end of each <term_lower:phase>, and <term_lower:craft> <term_lower:glyph>s of [b]Common[/b] <term_lower:card_rarity_tier> for use as <term_lower:signature_card>s."
 icon = ExtResource("1_5g8m6")
 unlock_cost = 40
 var_type = 12

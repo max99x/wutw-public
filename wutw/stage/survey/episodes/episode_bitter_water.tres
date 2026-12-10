@@ -23,7 +23,7 @@ _is_horizontal = true
 script = ExtResource("6_agmwq")
 bonus_type = ExtResource("5_8g487")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_sdk2y"]
@@ -60,7 +60,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_tfini")
 label = "Search downstream."
 aspects = Array[ExtResource("3_pcrjt")]([null, null])
-aspects_per_season = Array[ExtResource("3_pcrjt")]([null])
+aspects_per_phase = Array[ExtResource("3_pcrjt")]([null])
 outcome = SubResource("Resource_2057y")
 outcome_text = "The scouts walk several miles downstream and try the water again.
 
@@ -72,14 +72,14 @@ They fill their vessels and drink deeply, refreshed."
 script = ExtResource("6_agmwq")
 bonus_type = ExtResource("5_8g487")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_vwxq6"]
 script = ExtResource("2_tfini")
 label = "Search upstream."
 aspects = Array[ExtResource("3_pcrjt")]([null, null])
-aspects_per_season = Array[ExtResource("3_pcrjt")]([null])
+aspects_per_phase = Array[ExtResource("3_pcrjt")]([null])
 outcome = SubResource("Resource_yl2kl")
 outcome_text = "A small party walks towards the stream's source.
 

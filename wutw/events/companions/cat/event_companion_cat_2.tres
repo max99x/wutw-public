@@ -44,7 +44,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("9_ef84h")
 bonus_type = ExtResource("8_7w82j")
 amount = -25
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_bs8v5"]
@@ -56,7 +56,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("15_barxa")
 aspect_type = ExtResource("14_a8wdc")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 metadata/_custom_type_script = "uid://cjdop1iab2efw"
 
 [sub_resource type="Resource" id="Resource_02t1p"]
@@ -87,7 +87,7 @@ script = ExtResource("18_2r6ws")
 bonus_type = ExtResource("17_n3l5r")
 min_count = 20
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dfaio0ey0wbra"
 
 [sub_resource type="Resource" id="Resource_ybpct"]
@@ -105,14 +105,14 @@ Soon the cats grow plump and lazy, and the fights gradually dwindle."
 script = ExtResource("9_ef84h")
 bonus_type = ExtResource("19_tqxgo")
 amount = 20
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_y6s55"]
 script = ExtResource("15_barxa")
 aspect_type = ExtResource("20_0aboy")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 metadata/_custom_type_script = "uid://cjdop1iab2efw"
 
 [sub_resource type="Resource" id="Resource_5wq3a"]
@@ -128,7 +128,7 @@ At first she has trouble convincing the others, but after the first merged stall
 script = ExtResource("9_ef84h")
 bonus_type = ExtResource("21_7w82j")
 amount = 20
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_wt43v"]

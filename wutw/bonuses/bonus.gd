@@ -79,13 +79,13 @@ func _make_tooltip_text(expanded: bool = false) -> String:
 	var run := Utils.get_active_run()
 	if run:
 		if bonus_type in run.get_unlocked_capital_bonuses():
-			if run.get_current_season_index() > 0:
+			if run.get_current_phase_index() > 0:
 				text += tr('\n\nThis <term_lower:bonus> is currently provided by the <term:capital>.')
 		elif Skill.get_skill_var(Skill.Var.CAPITAL_ACTIVATE_PROVISIONS):
-			var required := ((1 + run.get_current_season_index()) * run.scaling.stages_per_season *
+			var required := ((1 + run.get_current_phase_index()) * run.scaling.stages_per_phase *
 							 run.scaling.capital_bonus_req_per_settlement)
 			text += '\n\n'
-			if run.get_current_season_index() > 0:
+			if run.get_current_phase_index() > 0:
 				text += tr('This <term_lower:bonus> is NOT currently provided by the <term:capital>.')
 				text += tr(' You will need [b]%d[/b] points to be able to provide it.') % required
 			else:

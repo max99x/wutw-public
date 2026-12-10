@@ -29,14 +29,14 @@ _is_horizontal = false
 script = ExtResource("6_3x4rr")
 bonus_type = ExtResource("5_3ming")
 amount = 10
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_0xjpd"]
 script = ExtResource("2_l4pq5")
 label = "Search the gatehouse."
 aspects = Array[ExtResource("3_kigac")]([ExtResource("4_61jmq")])
-aspects_per_season = Array[ExtResource("3_kigac")]([null])
+aspects_per_phase = Array[ExtResource("3_kigac")]([null])
 outcome = SubResource("Resource_13h7a")
 outcome_text = "The group searches the gatehouse. Among the crumbling furniture they manage to find several spears. They collect their iron tips for blacksmiths to reforge later."
 
@@ -49,7 +49,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_l4pq5")
 label = "Explore the huts."
 aspects = Array[ExtResource("3_kigac")]([ExtResource("7_qqlbt")])
-aspects_per_season = Array[ExtResource("3_kigac")]([null])
+aspects_per_phase = Array[ExtResource("3_kigac")]([null])
 outcome = SubResource("Resource_0w2uk")
 outcome_text = "The scouts split up and search the huts. Some find the huts empty, save for earthen pots among the ashes in the hearths.
 
@@ -64,7 +64,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("2_l4pq5")
 label = "Investigate the shrine."
 aspects = Array[ExtResource("3_kigac")]([ExtResource("10_ldn2y")])
-aspects_per_season = Array[ExtResource("3_kigac")]([null])
+aspects_per_phase = Array[ExtResource("3_kigac")]([null])
 outcome = SubResource("Resource_7btt3")
 outcome_text = "As the scouts approach the weathered shrine, they spot rows of wooden prayer tablets hanging on the walls. The ones outside have been worn smooth by the elements, but ones hanging from the rafters inside the shrine are still legible.
 
@@ -79,7 +79,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_l4pq5")
 label = "Catalog useful resources."
 aspects = Array[ExtResource("3_kigac")]([ExtResource("13_dp2nu")])
-aspects_per_season = Array[ExtResource("3_kigac")]([null])
+aspects_per_phase = Array[ExtResource("3_kigac")]([null])
 outcome = SubResource("Resource_0x81b")
 outcome_text = "The scouts walk through the village, carefully recording the amount of timber that could be scavenged, the depth of the well, and the area of the nearby fields. These records will be of use if the expedition decides to settle in the vicinity."
 

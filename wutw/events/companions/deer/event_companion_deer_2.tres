@@ -43,7 +43,7 @@ script = ExtResource("9_enx0a")
 bonus_type = ExtResource("8_28jlt")
 min_count = 50
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_jpktp"]
 script = ExtResource("6_gvlip")
@@ -60,7 +60,7 @@ A few townspeople grumble, but most find the new neighbors charming."
 script = ExtResource("11_3bu8w")
 bonus_type = ExtResource("10_a71vl")
 amount = 10
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_u6y16"]
@@ -81,7 +81,7 @@ The deer eventually stop coming, but more importantly, the new fence keeps the m
 script = ExtResource("11_3bu8w")
 bonus_type = ExtResource("8_28jlt")
 amount = 10
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_7js2d"]
@@ -89,7 +89,7 @@ script = ExtResource("9_enx0a")
 bonus_type = ExtResource("14_v1w53")
 min_count = 50
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_qafew"]
 script = ExtResource("6_gvlip")

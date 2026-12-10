@@ -34,14 +34,14 @@ _is_horizontal = false
 script = ExtResource("8_oflr3")
 bonus_type = ExtResource("7_4jjkj")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_0d60t"]
 script = ExtResource("8_oflr3")
 bonus_type = ExtResource("9_s81dh")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_oflr3"]
@@ -61,7 +61,7 @@ When it reopens, it's less bustling, but certainly better organized."
 script = ExtResource("8_oflr3")
 bonus_type = ExtResource("9_s81dh")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_4xuhh"]
@@ -81,7 +81,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("8_oflr3")
 bonus_type = ExtResource("14_4jjkj")
 amount = -30
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ywe2y"]
@@ -94,7 +94,7 @@ script = ExtResource("15_oflr3")
 bonus_type = ExtResource("14_4jjkj")
 min_count = 30
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dfaio0ey0wbra"
 
 [sub_resource type="Resource" id="Resource_tuogj"]
@@ -112,7 +112,7 @@ The old clay teapots are sent on with the expedition to make tea on the road."
 script = ExtResource("8_oflr3")
 bonus_type = ExtResource("16_0d60t")
 amount = -10
-extra_per_season = -5
+extra_per_phase = -5
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_rx1a8"]

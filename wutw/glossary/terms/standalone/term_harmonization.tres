@@ -8,6 +8,6 @@
 script = ExtResource("1_xal4i")
 term_id = "harmonization"
 term_name = "Convergence"
-markedup_description = "A key moment at the end of each <term:season> where you make up for your <term:settlement>s' <term:lack>s."
+markedup_description = "A key moment at the end of each <term:phase> where you make up for your <term:settlement>s' <term:lack>s."
 term_categories = Array[ExtResource("2_j5fa1")]([ExtResource("3_j5fa1")])
 metadata/_custom_type_script = "uid://cwbqi1cl8ukh"

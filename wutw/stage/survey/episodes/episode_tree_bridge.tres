@@ -23,7 +23,7 @@ _is_horizontal = false
 script = ExtResource("6_63m8a")
 bonus_type = ExtResource("5_gb66p")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_oyrbr"]
@@ -39,7 +39,7 @@ Having done this, they make it across safely, but leave the tree marked and scar
 script = ExtResource("6_63m8a")
 bonus_type = ExtResource("8_fjqwc")
 amount = 10
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_76fkp"]
@@ -55,7 +55,7 @@ In the process they notice that the bark is thicker in some areas. On closer exa
 script = ExtResource("6_63m8a")
 bonus_type = ExtResource("5_gb66p")
 amount = 5
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_0mwql"]
@@ -73,7 +73,7 @@ This sight is enough to convince the group of the bridge's safety, and their tru
 script = ExtResource("2_t6lx5")
 label = "Take the long path."
 aspects = Array[ExtResource("3_3y6ya")]([null])
-aspects_per_season = Array[ExtResource("3_3y6ya")]([null])
+aspects_per_phase = Array[ExtResource("3_3y6ya")]([null])
 outcome_text = "The team decides to avoid the risk and take the long path around the ravine. It is safe, but costs them extra time."
 
 [resource]

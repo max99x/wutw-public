@@ -33,7 +33,7 @@ script = ExtResource("10_enp72")
 bonus_type = ExtResource("9_wwltu")
 min_count = 80
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_htnkq"]
 script = ExtResource("6_oigu6")
@@ -57,7 +57,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("14_0y4jv")
 aspect_type = ExtResource("13_hfieh")
 min_count = 4
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_2f1fw"]
 script = ExtResource("6_oigu6")
@@ -74,14 +74,14 @@ As they are about to rise back up, a huge turtle swims out from inside the hold,
 script = ExtResource("16_jx8uc")
 bonus_type = ExtResource("15_4cyul")
 amount = -20
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_d63ke"]
 script = ExtResource("14_0y4jv")
 aspect_type = ExtResource("17_2ctyi")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_csk7j"]
 script = ExtResource("6_oigu6")

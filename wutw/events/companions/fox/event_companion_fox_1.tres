@@ -106,7 +106,7 @@ script = ExtResource("21_magjj")
 bonus_type = ExtResource("20_q1033")
 min_count = 30
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 metadata/_custom_type_script = "uid://dfaio0ey0wbra"
 
 [sub_resource type="Resource" id="Resource_cwl7n"]

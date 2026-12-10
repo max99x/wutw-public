@@ -23,7 +23,7 @@ func _ready() -> void:
 	# Show bonuses and specialization / lack stats.
 	var sorted_bonus_types := settlement_state.get_sorted_bonus_types()
 	var show_lacks := Skill.get_skill_var(Skill.Var.CAPITAL_UNLOCKED) > 0
-	var show_double_lacks := run.get_current_season_index() >= run.scaling.first_season_with_double_lacks
+	var show_double_lacks := run.get_current_phase_index() >= run.scaling.first_phase_with_double_lacks
 	var show_specialization := Skill.get_skill_var(Skill.Var.CAPITAL_CONNECTION) > 0
 	for bonus_counter: BonusCounter in %BonusesList.get_children():
 		bonus_counter.current_value = settlement_state.bonus_amounts.get_amount(bonus_counter.bonus_type)

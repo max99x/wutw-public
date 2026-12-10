@@ -27,7 +27,7 @@ _is_horizontal = false
 script = ExtResource("5_wik20")
 bonus_type = ExtResource("4_4bday")
 amount = -10
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ncsyd"]
@@ -35,7 +35,7 @@ script = ExtResource("7_1b38o")
 bonus_type = ExtResource("6_64xom")
 min_count = 15
 max_count = -1
-extra_per_season = 35
+extra_per_phase = 35
 
 [sub_resource type="Resource" id="Resource_uffrp"]
 script = ExtResource("2_362po")
@@ -58,7 +58,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("2_362po")
 label = "Look for anything unusual."
 aspects = Array[ExtResource("3_kjoqt")]([ExtResource("8_nnom0"), null])
-aspects_per_season = Array[ExtResource("3_kjoqt")]([null])
+aspects_per_phase = Array[ExtResource("3_kjoqt")]([null])
 outcome = SubResource("Resource_0eiya")
 outcome_text = "A few brave members of the team climb the stairs to the temple's upper level, hoping to investigate the strange noises before setting up camp. Afraid to ignite the dry wood, they conduct the search in the dark.
 
@@ -87,7 +87,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("2_362po")
 label = "Post guards and camp outside."
 aspects = Array[ExtResource("3_kjoqt")]([null])
-aspects_per_season = Array[ExtResource("3_kjoqt")]([null])
+aspects_per_phase = Array[ExtResource("3_kjoqt")]([null])
 outcome = SubResource("Resource_a6ufw")
 outcome_text = "The team decides to be extra careful and camp outside the temple.
 

@@ -5,7 +5,7 @@ signal closed
 
 static var TRIP_OPTION_BUTTON_SCENE := AsyncLoadedResource.new('res://hub/trip/trip_option.tscn', true, AsyncLoadedResource.LoadPhase.SPECULATIVE)
 
-const MIN_SEASONS_SINCE_SETTLED := 2
+const MIN_PHASES_SINCE_SETTLED := 2
 const INSIGHTS_REWARD := 20
 const MAX_QUEUED_TRIPS := 5
 
@@ -139,7 +139,7 @@ func _setup_planning() -> void:
 			if progress.are_all_histories_completed():
 				past_runs.append(past_run)
 		else:
-			if GlobalSaveGame.get_current_date() - past_run.date_settled >= MIN_SEASONS_SINCE_SETTLED:
+			if GlobalSaveGame.get_current_date() - past_run.date_settled >= MIN_PHASES_SINCE_SETTLED:
 				past_runs.append(past_run)
 
 	Utils.clear_node(%ShardsList)
@@ -164,15 +164,15 @@ func _setup_planning() -> void:
 			MarkedUpLabel.LinkMode.LINK)
 		(%EmptyLabel as MarkedUpLabel).visible = false
 	else:
-		var min_seasons_explanation := tr_n(
-			'For other shards, at least %d <term_lower:season> must have passed since it was settled.',
-			'For other shards, at least %d <term_lower:season>s must have passed since it was settled.',
-			MIN_SEASONS_SINCE_SETTLED) % MIN_SEASONS_SINCE_SETTLED
+		var min_phases_explanation := tr_n(
+			'For other shards, at least %d <term_lower:phase> must have passed since it was settled.',
+			'For other shards, at least %d <term_lower:phase>s must have passed since it was settled.',
+			MIN_PHASES_SINCE_SETTLED) % MIN_PHASES_SINCE_SETTLED
 		(%EmptyLabel as MarkedUpLabel).set_markedup_text(tr('''No shards are available for exploration trips.
 
 For shards with a specific <term_lower:shard_type>, its history must have been fully discovered.
 
-''') + min_seasons_explanation, MarkedUpLabel.LinkMode.LINK)
+''') + min_phases_explanation, MarkedUpLabel.LinkMode.LINK)
 		(%EmptyLabel as MarkedUpLabel).visible = true
 		(%ActionLabel as MarkedUpLabel).set_markedup_text('', MarkedUpLabel.LinkMode.LINK)
 
@@ -184,7 +184,7 @@ For shards with a specific <term_lower:shard_type>, its history must have been f
 			label += ' (%s)' % tr(past_run.shard_type.name)
 		in_progress_text += label + '\n'
 	in_progress_text += '[/ul]\n\n'
-	in_progress_text += tr('[i]It will take one <term_lower:season> to receive the Explorer\'s report for each shard.[/i]')
+	in_progress_text += tr('[i]It will take one <term_lower:phase> to receive the Explorer\'s report for each shard.[/i]')
 	(%InProgressLabel as MarkedUpLabel).set_markedup_text(in_progress_text, MarkedUpLabel.LinkMode.LINK)
 	if queued_trip_uids.size() >= MAX_QUEUED_TRIPS:
 		(%ActionLabel as MarkedUpLabel).set_markedup_text(
@@ -209,7 +209,7 @@ func _on_run_selected(option: TripOption) -> void:
 	if GlobalSaveGame.get_queued_trip_uids().size() < MAX_QUEUED_TRIPS:
 		(%SendButton as Button).disabled = false
 		(%ActionLabel as MarkedUpLabel).set_markedup_text(
-			tr('This shard is ready for exploration. A trip will take one <term_lower:season>.'),
+			tr('This shard is ready for exploration. A trip will take one <term_lower:phase>.'),
 			MarkedUpLabel.LinkMode.LINK)
 	else:
 		(%SendButton as Button).disabled = true

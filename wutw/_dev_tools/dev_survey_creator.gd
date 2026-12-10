@@ -137,7 +137,7 @@ func _create_choice(debug_index: int, text: String, c_requirement: String, c_asp
 	choice.aspects = _parse_aspects(pieces[0])
 	assert(choice.aspects, 'Choice %d aspects parsing failed.' % debug_index)
 	if pieces.size() > 1:
-		choice.aspects_per_season = _parse_aspects(pieces[1])
+		choice.aspects_per_phase = _parse_aspects(pieces[1])
 	choice.outcome = outcome
 	choice.outcome_text = response
 	return choice

@@ -3,7 +3,7 @@ extends EventOutcomeWidget
 
 var bonus_type: BonusType
 var amount: int
-var extra_per_season: int = 0
+var extra_per_phase: int = 0
 var event: Event
 
 func _ready() -> void:
@@ -13,7 +13,7 @@ func _ready() -> void:
 		return
 
 	var run := Utils.get_active_run()
-	var effective_amount := amount + extra_per_season * run.get_current_season_index()
+	var effective_amount := amount + extra_per_phase * run.get_current_phase_index()
 	var gain_source := event if event else (run.get_current_stage().get_survey() as Object)
 	var gain := BonusGain.new(bonus_type, effective_amount, gain_source)
 	run.gain_bonus(gain)  # May modify gain.amount.

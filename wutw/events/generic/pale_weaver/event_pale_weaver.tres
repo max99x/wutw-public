@@ -30,7 +30,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("9_elucr")
 aspect_type = ExtResource("8_voud4")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_d3da3"]
 script = ExtResource("5_pida8")
@@ -47,14 +47,14 @@ At her hut, the weavers find her heavy traveling robe missing, and the rice sack
 script = ExtResource("11_j5keh")
 bonus_type = ExtResource("10_tdedd")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_x2cvc"]
 script = ExtResource("9_elucr")
 aspect_type = ExtResource("12_tngee")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_bm2ma"]
 script = ExtResource("5_pida8")
@@ -75,7 +75,7 @@ metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 script = ExtResource("9_elucr")
 aspect_type = ExtResource("14_eotty")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_ywboy"]
 script = ExtResource("5_pida8")

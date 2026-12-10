@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2i8u5wd7htt1"
-path.s3tc="res://.godot/imported/reed_case.png-4ca480355a35bc80570597b056fd6f8f.s3tc.ctex"
-path.etc2="res://.godot/imported/reed_case.png-4ca480355a35bc80570597b056fd6f8f.etc2.ctex"
+uid="uid://budmhc2n1pgwr"
+path.s3tc="res://.godot/imported/skill_settlement_spots_per_phase.png-8881858d7b16bdcd1f0c586637c10d07.s3tc.ctex"
+path.etc2="res://.godot/imported/skill_settlement_spots_per_phase.png-8881858d7b16bdcd1f0c586637c10d07.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://relics/season_reward/reed_case/reed_case.png"
-dest_files=["res://.godot/imported/reed_case.png-4ca480355a35bc80570597b056fd6f8f.s3tc.ctex", "res://.godot/imported/reed_case.png-4ca480355a35bc80570597b056fd6f8f.etc2.ctex"]
+source_file="res://skills/settlement/skill_settlement_spots_per_phase.png"
+dest_files=["res://.godot/imported/skill_settlement_spots_per_phase.png-8881858d7b16bdcd1f0c586637c10d07.s3tc.ctex", "res://.godot/imported/skill_settlement_spots_per_phase.png-8881858d7b16bdcd1f0c586637c10d07.etc2.ctex"]
 
 [params]
 

@@ -328,7 +328,7 @@ text = "No shards are available for exploration trips.
 
 For shards with a specific <term_lower:shard_type>, its history must have been fully discovered.
 
-For other shards, at least %d <term_lower:season>s must have passed since it was settled."
+For other shards, at least %d <term_lower:phase>s must have passed since it was settled."
 fit_content = true
 horizontal_alignment = 1
 
@@ -358,7 +358,7 @@ Takama ga Hara
 Takama ga Hara
 [/ul]
 
-[i]It will take one <term_lower:season> to receive the Explorer's report for each shard.[/i]"
+[i]It will take one <term_lower:phase> to receive the Explorer's report for each shard.[/i]"
 fit_content = true
 scroll_active = true
 tooltip_directions = Array[int]([5])

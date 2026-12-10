@@ -35,14 +35,14 @@ script = ExtResource("7_wm5jq")
 bonus_type = ExtResource("6_32yeh")
 min_count = 25
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_viw1w"]
 script = ExtResource("2_loa4e")
 label = "Sketch the scene."
 requirement = SubResource("Resource_q53r4")
 aspects = Array[ExtResource("3_vpa3n")]([ExtResource("4_k5ni4")])
-aspects_per_season = Array[ExtResource("3_vpa3n")]([null])
+aspects_per_phase = Array[ExtResource("3_vpa3n")]([null])
 outcome = SubResource("Resource_urk6g")
 outcome_text = "One of the surveyors, an artist, sketches the scene.
 
@@ -59,7 +59,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_loa4e")
 label = "Build a marker."
 aspects = Array[ExtResource("3_vpa3n")]([ExtResource("8_6e1jr")])
-aspects_per_season = Array[ExtResource("3_vpa3n")]([null])
+aspects_per_phase = Array[ExtResource("3_vpa3n")]([null])
 outcome = SubResource("Resource_8j6k3")
 outcome_text = "The explorers erect a stone cairn at the very edge of the shard.
 
@@ -69,14 +69,14 @@ Once they position the last stone into place, they pause to thank the Enlightene
 script = ExtResource("13_an6gq")
 bonus_type = ExtResource("12_j07w3")
 amount = 10
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_7tn2x"]
 script = ExtResource("2_loa4e")
 label = "Camp here."
 aspects = Array[ExtResource("3_vpa3n")]([ExtResource("11_kv40d")])
-aspects_per_season = Array[ExtResource("3_vpa3n")]([null])
+aspects_per_phase = Array[ExtResource("3_vpa3n")]([null])
 outcome = SubResource("Resource_g4pbm")
 outcome_text = "The group decides to camp at the edge.
 
@@ -88,7 +88,7 @@ As they lie down for the night, they are lulled to sleep by the howling wind."
 script = ExtResource("2_loa4e")
 label = "Shout into the void."
 aspects = Array[ExtResource("3_vpa3n")]([null])
-aspects_per_season = Array[ExtResource("3_vpa3n")]([null])
+aspects_per_phase = Array[ExtResource("3_vpa3n")]([null])
 outcome_text = "One of the scouts yells into the distance with all his might.
 
 Instead of the echo he expects, he hears his voice muted, swallowed by the dense clouds below."

@@ -31,7 +31,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("13_mciqf")
 aspect_type = ExtResource("12_2165o")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_fea22"]
 script = ExtResource("5_jbj2b")
@@ -53,7 +53,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("13_mciqf")
 aspect_type = ExtResource("16_3h4si")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_h2fiq"]
 script = ExtResource("5_jbj2b")
@@ -70,14 +70,14 @@ The mountain of hulls is leveled and turned into the soil. Some look on wistfull
 script = ExtResource("9_cik0n")
 bonus_type = ExtResource("14_vfrev")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_h6j88"]
 script = ExtResource("13_mciqf")
 aspect_type = ExtResource("17_xcjcc")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_8bk2h"]
 script = ExtResource("5_jbj2b")

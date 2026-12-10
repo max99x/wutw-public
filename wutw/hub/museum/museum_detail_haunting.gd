@@ -44,7 +44,7 @@ func _recreate() -> void:
 
 		description += '\n\n[b]%s[/b]' % haunting_type.get_mechanics_description(HauntingTrigger.Mode.UNIVERSAL)
 		if haunting_type.effect.scales():
-			description += tr('\nThe effect increases during later <term_lower:season>s.')
+			description += tr('\nThe effect increases during later <term_lower:phase>s.')
 
 		description += '\n\n'
 		description += tr('Pacification') if _show_haunting else tr('Mitigaton')

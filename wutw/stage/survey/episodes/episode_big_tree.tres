@@ -37,7 +37,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("2_p58a3")
 label = "Study the tree."
 aspects = Array[ExtResource("3_eneyw")]([ExtResource("4_t4ecb")])
-aspects_per_season = Array[ExtResource("3_eneyw")]([null])
+aspects_per_phase = Array[ExtResource("3_eneyw")]([null])
 outcome = SubResource("Resource_2t1hw")
 outcome_text = "The budding scholar takes a string and measures the circumference of the tree. She measures the shadow to estimate its height. Finally, she records the distance to other nearby trees and takes their measurements too. Having recorded all her findings, she signals to the group to move on."
 
@@ -50,7 +50,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("2_p58a3")
 label = "Pay respects to the spirit."
 aspects = Array[ExtResource("3_eneyw")]([ExtResource("7_smode")])
-aspects_per_season = Array[ExtResource("3_eneyw")]([null])
+aspects_per_phase = Array[ExtResource("3_eneyw")]([null])
 outcome = SubResource("Resource_o37md")
 outcome_text = "The priest draws glyphs in the dirt around the tree. He bows deeply and chants several prayers while the rest of the group stand back, respectfully. Finally, the priest is satisfied with the ritual and the group moves on from the clearing."
 
@@ -98,7 +98,7 @@ script = ExtResource("15_vwk6v")
 bonus_type = ExtResource("14_7yycy")
 min_count = 20
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_oodnd"]
 script = ExtResource("2_p58a3")
@@ -117,7 +117,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("2_p58a3")
 label = "Set up camp under the tree."
 aspects = Array[ExtResource("3_eneyw")]([ExtResource("16_cyrbn")])
-aspects_per_season = Array[ExtResource("3_eneyw")]([null])
+aspects_per_phase = Array[ExtResource("3_eneyw")]([null])
 outcome = SubResource("Resource_2rwo6")
 outcome_text = "The scouts set up camp under the giant tree. One composes a poem, proclaiming the tree a witness to the Shattering. Someone paints a sketch. The group is inspired by the wonder they encountered."
 

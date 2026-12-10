@@ -90,7 +90,7 @@
 [ext_resource type="Resource" uid="uid://cbpom5ccgsarw" path="res://skills/settlement/skill_settlement_root.tres" id="83_howgb"]
 [ext_resource type="Resource" uid="uid://0jhdkc0te0ko" path="res://skills/cards/skill_cards_mulligan_4.tres" id="84_kcak8"]
 [ext_resource type="Resource" uid="uid://bgxk5xkeddv53" path="res://skills/settlement/skill_settlement_insights_per_discovery.tres" id="84_skx60"]
-[ext_resource type="Resource" uid="uid://cnx8wr2njwnlb" path="res://skills/settlement/skill_settlement_spots_per_season.tres" id="84_x6vv7"]
+[ext_resource type="Resource" uid="uid://cnx8wr2njwnlb" path="res://skills/settlement/skill_settlement_spots_per_phase.tres" id="84_x6vv7"]
 [ext_resource type="Resource" uid="uid://ckjvfmf3jbglm" path="res://skills/settlement/skill_settlement_insights_per_yield.tres" id="85_1ir5d"]
 [ext_resource type="Resource" uid="uid://byn6ixxq66tww" path="res://skills/settlement/skill_settlement_overlap.tres" id="85_d4asv"]
 [ext_resource type="Resource" uid="uid://b7uo8tmae57q3" path="res://skills/survey/skill_survey_episodes_1.tres" id="93_d27v1"]

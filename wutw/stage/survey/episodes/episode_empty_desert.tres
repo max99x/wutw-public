@@ -38,7 +38,7 @@ By the time they reach the indicated location, the visions are gone, and they fi
 script = ExtResource("8_4u3cv")
 bonus_type = ExtResource("7_vo6sa")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_a3bkh"]

@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cvcd5wld0i4pa"
-path.s3tc="res://.godot/imported/tiny_abacus.png-b442cf66cfbbad04fd44deac6a0150d8.s3tc.ctex"
-path.etc2="res://.godot/imported/tiny_abacus.png-b442cf66cfbbad04fd44deac6a0150d8.etc2.ctex"
+uid="uid://qleekokspww4"
+path.s3tc="res://.godot/imported/threadbound_bundle.png-54055e844081a5df8066d8d94ed9d1ca.s3tc.ctex"
+path.etc2="res://.godot/imported/threadbound_bundle.png-54055e844081a5df8066d8d94ed9d1ca.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://relics/season_reward/tiny_abacus/tiny_abacus.png"
-dest_files=["res://.godot/imported/tiny_abacus.png-b442cf66cfbbad04fd44deac6a0150d8.s3tc.ctex", "res://.godot/imported/tiny_abacus.png-b442cf66cfbbad04fd44deac6a0150d8.etc2.ctex"]
+source_file="res://relics/phase_reward/threadbound_bundle/threadbound_bundle.png"
+dest_files=["res://.godot/imported/threadbound_bundle.png-54055e844081a5df8066d8d94ed9d1ca.s3tc.ctex", "res://.godot/imported/threadbound_bundle.png-54055e844081a5df8066d8d94ed9d1ca.etc2.ctex"]
 
 [params]
 

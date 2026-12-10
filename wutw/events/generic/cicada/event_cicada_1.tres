@@ -32,7 +32,7 @@ script = ExtResource("8_4r7bv")
 bonus_type = ExtResource("8_mlo2d")
 min_count = 25
 max_count = -1
-extra_per_season = 25
+extra_per_phase = 25
 metadata/_custom_type_script = "uid://dfaio0ey0wbra"
 
 [sub_resource type="Resource" id="Resource_ps5l8"]
@@ -50,7 +50,7 @@ It won't be the last cicada the settlers see on this shard."
 script = ExtResource("9_nmgxw")
 bonus_type = ExtResource("9_4r7bv")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_wgvh1"]
@@ -72,7 +72,7 @@ After methodically pulling off the cicada's legs, the sparrow enjoys its meal, e
 script = ExtResource("9_nmgxw")
 bonus_type = ExtResource("8_mlo2d")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_8mfyw"]

@@ -50,7 +50,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_s55kp")
 label = "Pray at the shrine."
 aspects = Array[ExtResource("3_2epi6")]([ExtResource("8_xj81c")])
-aspects_per_season = Array[ExtResource("3_2epi6")]([null])
+aspects_per_phase = Array[ExtResource("3_2epi6")]([null])
 outcome = SubResource("Resource_rgitb")
 outcome_text = "The scouts bow to the shrine, each saying a brief prayer, before they continue on their way."
 
@@ -63,7 +63,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("15_jvbwj")
 bonus_type = ExtResource("14_wjwe7")
 amount = -30
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_5s7yb"]
@@ -76,7 +76,7 @@ script = ExtResource("16_tfsx2")
 bonus_type = ExtResource("14_wjwe7")
 min_count = -1
 max_count = 30
-extra_per_season = 60
+extra_per_phase = 60
 
 [sub_resource type="Resource" id="Resource_8skht"]
 script = ExtResource("2_s55kp")
@@ -99,7 +99,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_s55kp")
 label = "Rest by the stream."
 aspects = Array[ExtResource("3_2epi6")]([null])
-aspects_per_season = Array[ExtResource("3_2epi6")]([null])
+aspects_per_phase = Array[ExtResource("3_2epi6")]([null])
 outcome = SubResource("Resource_ycsfn")
 outcome_text = "The team ignores the shrine, instead spending an hour basking in the cool spray.
 

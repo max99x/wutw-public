@@ -123,7 +123,7 @@ text = "[img color=#0a0 width=1em height=1em]res://quests/list/checkmark.png[/im
 [img color=#000 width=1em height=1em]res://quests/list/dashmark.png[/img] Takama ga Hara (A Tight-Knit Community)
 [img color=#000 width=1em height=1em]res://quests/list/dashmark.png[/img] Takama ga Hara
 [img color=#000 width=1em height=1em]res://quests/list/dashmark.png[/img] Takama ga Hara
-[i]It takes one <term_lower:season> to finished each trip.[/i]"
+[i]It takes one <term_lower:phase> to finished each trip.[/i]"
 fit_content = true
 scroll_active = true
 tooltip_directions = Array[int]([5])

@@ -219,7 +219,7 @@ func _update() -> void:
 		else:
 			(recipe as Control).visible = _has_provisions_skill
 	var capital_bonuses := run.get_unlocked_capital_bonuses()
-	var min_bonus_required := run.scaling.get_capital_bonus_req(run.get_current_season_index())
+	var min_bonus_required := run.scaling.get_capital_bonus_req(run.get_current_phase_index())
 	for recipe in get_recipes():
 		if recipe == %ConnectionRecipe:
 			if run.get_capital_craft_recipe_state().size() < 3:  # Old saves might have broken state.

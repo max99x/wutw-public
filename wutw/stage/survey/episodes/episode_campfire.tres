@@ -28,7 +28,7 @@ metadata/_custom_type_script = "uid://foju0o4i75rv"
 script = ExtResource("2_jqjvj")
 label = "Discuss how to avoid inefficiencies."
 aspects = Array[ExtResource("3_igv2q")]([ExtResource("4_ic0lq")])
-aspects_per_season = Array[ExtResource("3_igv2q")]([null])
+aspects_per_phase = Array[ExtResource("3_igv2q")]([null])
 outcome = SubResource("Resource_im02d")
 outcome_text = "The team spends the evening discussing ways to pack lighter and to find better shortcuts. They compare the weights of different foods, and the advantages of using a single tool to do multiple tasks. By the end of the discussion, they are certain that they can achieve more with less."
 
@@ -54,7 +54,7 @@ script = ExtResource("9_hvt57")
 bonus_type = ExtResource("8_k0bxo")
 min_count = 20
 max_count = -1
-extra_per_season = 15
+extra_per_phase = 15
 
 [sub_resource type="Resource" id="Resource_enujo"]
 script = ExtResource("2_jqjvj")

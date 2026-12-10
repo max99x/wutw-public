@@ -37,7 +37,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("10_hm5j3")
 aspect_type = ExtResource("9_2pfox")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_b7bul"]
 script = ExtResource("6_qijx8")
@@ -64,7 +64,7 @@ metadata/_custom_type_script = "uid://cgvcpdtoqk4ff"
 script = ExtResource("10_hm5j3")
 aspect_type = ExtResource("12_xhtnd")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_br0a8"]
 script = ExtResource("6_qijx8")
@@ -81,7 +81,7 @@ A chaotic water fight breaks out, leaving everyone soaked and laughing."
 script = ExtResource("10_hm5j3")
 aspect_type = ExtResource("13_fet67")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_lbfhb"]
 script = ExtResource("6_qijx8")

@@ -85,7 +85,7 @@
 [ext_resource type="Resource" uid="uid://cbpom5ccgsarw" path="res://skills/settlement/skill_settlement_root.tres" id="69_h8n1q"]
 [ext_resource type="Resource" uid="uid://b7ar8xo8jkkqb" path="res://skills/settlement/skill_settlement_preview_bonuses.tres" id="70_7wadr"]
 [ext_resource type="Resource" uid="uid://cpg335kk84if2" path="res://skills/survey/skill_survey_root.tres" id="71_colqy"]
-[ext_resource type="Resource" uid="uid://cnx8wr2njwnlb" path="res://skills/settlement/skill_settlement_spots_per_season.tres" id="71_xiwne"]
+[ext_resource type="Resource" uid="uid://cnx8wr2njwnlb" path="res://skills/settlement/skill_settlement_spots_per_phase.tres" id="71_xiwne"]
 [ext_resource type="Resource" uid="uid://b7uo8tmae57q3" path="res://skills/survey/skill_survey_episodes_1.tres" id="72_24cw7"]
 [ext_resource type="Resource" uid="uid://djyt3pjytmyew" path="res://skills/settlement/skill_settlement_create_spot_small_building.tres" id="72_eunu8"]
 [ext_resource type="Resource" uid="uid://bridi2srl0y7g" path="res://skills/relics/skill_relics_shop_remove.tres" id="73_a8v6r"]

@@ -5,7 +5,7 @@ extends EventRequirement
 @export var aspect_type: AspectType
 @export var min_count: int = -1
 @export var max_count: int = -1
-@export var extra_per_season: int = 0
+@export var extra_per_phase: int = 0
 
 func is_satisfied(run: Run, _event: Event) -> bool:
 	if not Utils.ensure(min_count >= 0 or max_count >= 0):
@@ -22,7 +22,7 @@ func is_satisfied(run: Run, _event: Event) -> bool:
 	return true
 
 func to_expression() -> String:
-	return 'aspects(%s, %d, %d, %d)' % [aspect_type.aspect_type_id, min_count, max_count, extra_per_season]
+	return 'aspects(%s, %d, %d, %d)' % [aspect_type.aspect_type_id, min_count, max_count, extra_per_phase]
 
 func describe(run: Run, detailed: bool) -> String:
 	var bounds := _get_effective_bounds(run)
@@ -56,11 +56,11 @@ func _get_effective_bounds(run: Run) -> Array[int]:
 	var effective_min_count := min_count
 	var effective_max_count := max_count
 	if run:  # Not in museum/editor.
-		var season_index := run.get_current_season_index() if run else 0
-		var season_factor := maxi(0, season_index * 2 - 1)
+		var phase_index := run.get_current_phase_index() if run else 0
+		var phase_factor := maxi(0, phase_index * 2 - 1)
 		if min_count >= 0:
-			effective_min_count += extra_per_season * season_factor
+			effective_min_count += extra_per_phase * phase_factor
 			effective_min_count += run.get_var(RunVars.Var.EXTRA_EVENT_ASPECT_REQS)
 		if max_count >= 0:
-			effective_max_count += extra_per_season * season_factor
+			effective_max_count += extra_per_phase * phase_factor
 	return [effective_min_count, effective_max_count]

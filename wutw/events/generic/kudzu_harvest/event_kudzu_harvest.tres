@@ -32,7 +32,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("9_ap3fy")
 aspect_type = ExtResource("8_jqois")
 min_count = 3
-extra_per_season = 2
+extra_per_phase = 2
 
 [sub_resource type="Resource" id="Resource_nliq7"]
 script = ExtResource("5_ryhf4")
@@ -49,14 +49,14 @@ The starch is pressed into nuggets, steamed, and dusted with soybean flour, resu
 script = ExtResource("11_0pc16")
 bonus_type = ExtResource("10_07vke")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_xxrg4"]
 script = ExtResource("9_ap3fy")
 aspect_type = ExtResource("12_4ug0g")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_nr4mk"]
 script = ExtResource("5_ryhf4")
@@ -79,7 +79,7 @@ script = ExtResource("15_xridk")
 bonus_type = ExtResource("10_07vke")
 min_count = 15
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_x0wto"]
 script = ExtResource("5_ryhf4")
@@ -96,7 +96,7 @@ This paper will be used to make painted screens and sliding doors, perfect to ke
 script = ExtResource("11_0pc16")
 bonus_type = ExtResource("16_knwn6")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_u5csk"]

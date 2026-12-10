@@ -34,7 +34,7 @@ script = ExtResource("8_2jhtx")
 bonus_type = ExtResource("7_lft0y")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_aogak"]
 script = ExtResource("2_rdu6e")
@@ -53,7 +53,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("2_rdu6e")
 label = "Hammer handholds into the rock."
 aspects = Array[ExtResource("3_3sl0g")]([ExtResource("9_kawr2")])
-aspects_per_season = Array[ExtResource("3_3sl0g")]([ExtResource("10_yc6mv")])
+aspects_per_phase = Array[ExtResource("3_3sl0g")]([ExtResource("10_yc6mv")])
 outcome = SubResource("Resource_qnbnq")
 outcome_text = "One scout leads the way, hammering stakes into cracks in the rock for others to use as handholds. It is slow work, but eventually everyone makes it across safely."
 
@@ -73,7 +73,7 @@ outcome_text = "The scouts attach themselves to one long rope and shuffle across
 script = ExtResource("2_rdu6e")
 label = "Hike up to the top of the cliff."
 aspects = Array[ExtResource("3_3sl0g")]([null, null])
-aspects_per_season = Array[ExtResource("3_3sl0g")]([null])
+aspects_per_phase = Array[ExtResource("3_3sl0g")]([null])
 outcome_text = "The safe hike up to the top takes a whole day, but completely avoids the treacherous ledges, ensuring that no one gets hurt."
 
 [resource]

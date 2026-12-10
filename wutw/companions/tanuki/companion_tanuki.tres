@@ -12,7 +12,7 @@ companion_id = "tanuki"
 companion_name = "Tanuki"
 description = "This schemer is always rummaging around."
 image = ExtResource("1_13baq")
-markedup_ability_description = "Gain 10 points of a <term:bonus> of your choice. Amount increases by 5 every <term_lower:season>.
+markedup_ability_description = "Gain 10 points of a <term:bonus> of your choice. Amount increases by 5 every <term_lower:phase>.
 
 Cost: [img width=1.5em height=1.5em]res://aspects/types/craft/craft.png[/img] [img width=1.5em height=1.5em]res://aspects/types/spirit/spirit.png[/img] (up to 5 times per <term_lower:stage>, +[img width=1.5em height=1.5em]res://aspects/types/universal_slot.png[/img] per use)"
 scene = ExtResource("1_m32cu")

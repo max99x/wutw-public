@@ -32,7 +32,7 @@ metadata/_custom_type_script = "uid://c7u2t141hgkj5"
 script = ExtResource("6_or350")
 bonus_type = ExtResource("5_jt45v")
 amount = -15
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_tljcf"]
@@ -44,7 +44,7 @@ metadata/_custom_type_script = "uid://yxgaymbbt8tk"
 script = ExtResource("6_or350")
 bonus_type = ExtResource("9_0xtqu")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_v8beq"]
@@ -66,14 +66,14 @@ script = ExtResource("11_js4rn")
 bonus_type = ExtResource("10_h0wbv")
 min_count = 10
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_1ld54"]
 script = ExtResource("1_2r1cx")
 label = "Try the fruit raw."
 requirement = SubResource("Resource_hu0sv")
 aspects = Array[ExtResource("2_xe782")]([null])
-aspects_per_season = Array[ExtResource("2_xe782")]([null])
+aspects_per_phase = Array[ExtResource("2_xe782")]([null])
 outcome = SubResource("Resource_c6jrb")
 outcome_text = "One of the scouts takes a tiny bite of the fruit, and the team waits to see the effects. Not half an hour later, the scout is bent over with a stomach ache. It's bad enough that the team has to stop and rest for the night to wait it out."
 
@@ -81,14 +81,14 @@ outcome_text = "One of the scouts takes a tiny bite of the fruit, and the team w
 script = ExtResource("6_or350")
 bonus_type = ExtResource("9_0xtqu")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_vcr2v"]
 script = ExtResource("1_2r1cx")
 label = "Cook the fruit."
 aspects = Array[ExtResource("2_xe782")]([ExtResource("12_jtthi")])
-aspects_per_season = Array[ExtResource("2_xe782")]([ExtResource("13_0dscv")])
+aspects_per_phase = Array[ExtResource("2_xe782")]([ExtResource("13_0dscv")])
 outcome = SubResource("Resource_fm03l")
 outcome_text = "The team sets up a campfire and boils the fruit into a sweet, nutritious paste. They leave with their bellies full and their rations replenished."
 
@@ -108,7 +108,7 @@ outcome_text = "The scouts search the area and find several gnawed-upon roots. T
 script = ExtResource("1_2r1cx")
 label = "Leave the fruit alone."
 aspects = Array[ExtResource("2_xe782")]([null])
-aspects_per_season = Array[ExtResource("2_xe782")]([null])
+aspects_per_phase = Array[ExtResource("2_xe782")]([null])
 outcome_text = "The team moves on, their hunger unsatisfied, unwilling to take a risk."
 
 [resource]

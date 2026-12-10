@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Event_Stage" format=3 uid="uid://bkiivrvgqedjv"]
 
 [ext_resource type="Resource" uid="uid://by3ikcdc6h5j4" path="res://stage/spots/plains/upgrade_plains_2_road.tres" id="1_5crys"]
-[ext_resource type="Script" uid="uid://b87xjo1pfiqcm" path="res://events/system/requirements/event_requirement_season.gd" id="2_3bxsm"]
+[ext_resource type="Script" uid="uid://b87xjo1pfiqcm" path="res://events/system/requirements/event_requirement_phase.gd" id="2_3bxsm"]
 [ext_resource type="Script" uid="uid://pyad6w22lri1" path="res://events/system/requirements/event_requirement.gd" id="2_c85cf"]
 [ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_p6nsy"]
 [ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_3bxsm"]
@@ -81,7 +81,7 @@ script = ExtResource("13_f6yki")
 bonus_type = ExtResource("8_anxfv")
 min_count = 40
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_yqh1a"]
 script = ExtResource("5_c85cf")
@@ -125,7 +125,7 @@ script = ExtResource("13_f6yki")
 bonus_type = ExtResource("19_03m1t")
 min_count = 25
 max_count = -1
-extra_per_season = 25
+extra_per_phase = 25
 
 [sub_resource type="Resource" id="Resource_7lpxr"]
 script = ExtResource("5_c85cf")

@@ -27,7 +27,7 @@ func _ready() -> void:
 	MuseumBrowser.open_museum_entry(load('res://relics/common/weavers_comb/relic_weavers_comb.tres'), UI.Layer.GAME)
 
 	await get_tree().create_timer(1).timeout
-	MuseumBrowser.open_museum_entry(load('res://relics/season_reward/tiny_abacus/relic_tiny_abacus.tres'), UI.Layer.GAME)
+	MuseumBrowser.open_museum_entry(load('res://relics/phase_reward/tiny_abacus/relic_tiny_abacus.tres'), UI.Layer.GAME)
 
 	await get_tree().create_timer(1.2).timeout
 	MuseumBrowser.open_museum_entry(load('res://relics/uncommon/glowing_ember/relic_glowing_ember.tres'), UI.Layer.GAME)

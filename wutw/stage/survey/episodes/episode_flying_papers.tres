@@ -30,7 +30,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_dhstj")
 label = "Chase the papers."
 aspects = Array[ExtResource("3_8keyg")]([ExtResource("4_drfrk")])
-aspects_per_season = Array[ExtResource("3_8keyg")]([null])
+aspects_per_phase = Array[ExtResource("3_8keyg")]([null])
 outcome = SubResource("Resource_ex82j")
 outcome_text = "The scouts drop their packs and break into a run, dodging trees and vaulting over ditches, their eyes never leaving the flying sheets.
 
@@ -40,14 +40,14 @@ They would surely have recovered their collection, if it weren't for the nest of
 script = ExtResource("9_7100y")
 bonus_type = ExtResource("8_6xb4w")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_7kagh"]
 script = ExtResource("2_dhstj")
 label = "Follow the wind."
 aspects = Array[ExtResource("3_8keyg")]([ExtResource("7_domf0")])
-aspects_per_season = Array[ExtResource("3_8keyg")]([null])
+aspects_per_phase = Array[ExtResource("3_8keyg")]([null])
 outcome = SubResource("Resource_m0wug")
 outcome_text = "The group decides not to chase each paper individually, but to follow the direction the wind is blowing.
 
@@ -57,14 +57,14 @@ Their restraint is rewarded when they reach a line of bushes whose branches have
 script = ExtResource("9_7100y")
 bonus_type = ExtResource("11_3id1o")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_wl03k"]
 script = ExtResource("2_dhstj")
 label = "Follow the hat."
 aspects = Array[ExtResource("3_8keyg")]([ExtResource("10_kexhg")])
-aspects_per_season = Array[ExtResource("3_8keyg")]([null])
+aspects_per_phase = Array[ExtResource("3_8keyg")]([null])
 outcome = SubResource("Resource_i2640")
 outcome_text = "The surveyors give up on the papers, but chase the straw hat as it vanishes over a hill.
 
@@ -78,7 +78,7 @@ metadata/_custom_type_script = "uid://foju0o4i75rv"
 script = ExtResource("2_dhstj")
 label = "Let the papers go."
 aspects = Array[ExtResource("3_8keyg")]([null])
-aspects_per_season = Array[ExtResource("3_8keyg")]([null])
+aspects_per_phase = Array[ExtResource("3_8keyg")]([null])
 outcome = SubResource("Resource_q50qq")
 outcome_text = "The surveyors accept that the wind has taken their records.
 

@@ -9,6 +9,6 @@ script = ExtResource("1_s87cg")
 term_id = "stroke"
 term_name = "Stroke"
 long_term_name = "Glyph Stroke"
-markedup_description = "Pieces of a <term_lower:glyph> that can be used to <term_lower:craft> new <term_lower:glyph>s in the <term:hub>, to use as <term:signature_card>s at the start of an <term_lower:run>. Strokes are acquired when you <term_lower:salvage> <term_lower:glyph>s at the end of a completed <term_lower:season>."
+markedup_description = "Pieces of a <term_lower:glyph> that can be used to <term_lower:craft> new <term_lower:glyph>s in the <term:hub>, to use as <term:signature_card>s at the start of an <term_lower:run>. Strokes are acquired when you <term_lower:salvage> <term_lower:glyph>s at the end of a completed <term_lower:phase>."
 term_categories = Array[ExtResource("2_pvcf8")]([ExtResource("3_s87cg")])
 metadata/_custom_type_script = "uid://cwbqi1cl8ukh"

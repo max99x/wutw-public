@@ -34,7 +34,7 @@ script = ExtResource("9_ggfsd")
 bonus_type = ExtResource("8_hsdru")
 min_count = 50
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_egt2j"]
 script = ExtResource("5_e7ixb")
@@ -80,7 +80,7 @@ script = ExtResource("9_ggfsd")
 bonus_type = ExtResource("15_jdco3")
 min_count = 50
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_rx1a8"]
 script = ExtResource("5_e7ixb")
@@ -99,7 +99,7 @@ One of these stands out in particular: a peculiarly accurate heart carved from a
 script = ExtResource("17_ploc3")
 bonus_type = ExtResource("16_lqjnm")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_dpp3j"]

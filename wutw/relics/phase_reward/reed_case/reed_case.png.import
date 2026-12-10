@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtafxtd1khqts"
-path.s3tc="res://.godot/imported/commemorative_tapestry.png-b6bcd8d15e6f11f5ef42bcfaaa65209b.s3tc.ctex"
-path.etc2="res://.godot/imported/commemorative_tapestry.png-b6bcd8d15e6f11f5ef42bcfaaa65209b.etc2.ctex"
+uid="uid://d2i8u5wd7htt1"
+path.s3tc="res://.godot/imported/reed_case.png-704f65b7a3a4372cc1a8423cc997843c.s3tc.ctex"
+path.etc2="res://.godot/imported/reed_case.png-704f65b7a3a4372cc1a8423cc997843c.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://relics/season_reward/commemorative_tapestry/commemorative_tapestry.png"
-dest_files=["res://.godot/imported/commemorative_tapestry.png-b6bcd8d15e6f11f5ef42bcfaaa65209b.s3tc.ctex", "res://.godot/imported/commemorative_tapestry.png-b6bcd8d15e6f11f5ef42bcfaaa65209b.etc2.ctex"]
+source_file="res://relics/phase_reward/reed_case/reed_case.png"
+dest_files=["res://.godot/imported/reed_case.png-704f65b7a3a4372cc1a8423cc997843c.s3tc.ctex", "res://.godot/imported/reed_case.png-704f65b7a3a4372cc1a8423cc997843c.etc2.ctex"]
 
 [params]
 

@@ -36,7 +36,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_xod50")
 label = "Walk on the stones."
 aspects = Array[ExtResource("3_3s22n")]([ExtResource("4_xda7v")])
-aspects_per_season = Array[ExtResource("3_3s22n")]([null])
+aspects_per_phase = Array[ExtResource("3_3s22n")]([null])
 outcome = SubResource("Resource_jiikm")
 outcome_text = "Several scouts attempt to approach the waterfall, stepping carefully onto the stones.
 
@@ -72,7 +72,7 @@ metadata/_custom_type_script = "uid://cbnw4a13y5x8c"
 script = ExtResource("2_xod50")
 label = "Look for another entrance."
 aspects = Array[ExtResource("3_3s22n")]([ExtResource("7_xax7u"), null])
-aspects_per_season = Array[ExtResource("3_3s22n")]([null])
+aspects_per_phase = Array[ExtResource("3_3s22n")]([null])
 outcome = SubResource("Resource_qywm5")
 outcome_text = "The scouts climb the cliffs looking for another entrance to the cave. 
 
@@ -92,14 +92,14 @@ script = ExtResource("15_ihpj2")
 bonus_type = ExtResource("14_eaemv")
 min_count = 25
 max_count = -1
-extra_per_season = 25
+extra_per_phase = 25
 
 [sub_resource type="Resource" id="Resource_fdj48"]
 script = ExtResource("2_xod50")
 label = "Swing in."
 requirement = SubResource("Resource_g4g8o")
 aspects = Array[ExtResource("3_3s22n")]([ExtResource("13_defwx")])
-aspects_per_season = Array[ExtResource("3_3s22n")]([null])
+aspects_per_phase = Array[ExtResource("3_3s22n")]([null])
 outcome = SubResource("Resource_fyc7s")
 outcome_text = "The scouts tie a rope to tree branches hanging over the fall, and send a surveyor swinging through the curtain of rushing water.
 
@@ -112,14 +112,14 @@ Unsure whether the others will believe him, the scout lures one of the insects i
 script = ExtResource("16_4u13x")
 bonus_type = ExtResource("14_eaemv")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_85w7m"]
 script = ExtResource("2_xod50")
 label = "Leave it unexplored."
 aspects = Array[ExtResource("3_3s22n")]([null])
-aspects_per_season = Array[ExtResource("3_3s22n")]([null])
+aspects_per_phase = Array[ExtResource("3_3s22n")]([null])
 outcome = SubResource("Resource_jusr7")
 outcome_text = "The group, tired from hiking all day, decides to move on.
 

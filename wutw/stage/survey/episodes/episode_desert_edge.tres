@@ -30,7 +30,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_kdr0i")
 label = "Carry them."
 aspects = Array[ExtResource("3_wnfoi")]([ExtResource("4_ocukw")])
-aspects_per_season = Array[ExtResource("3_wnfoi")]([null])
+aspects_per_phase = Array[ExtResource("3_wnfoi")]([null])
 outcome = SubResource("Resource_m88ho")
 outcome_text = "Eager to leave the desert behind, the scouts haul their sick companions onto their backs and trudge onward.
 
@@ -40,14 +40,14 @@ By the time they reach the edge of the desert, most of the team collapses from e
 script = ExtResource("9_3ku11")
 bonus_type = ExtResource("8_do423")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_2lb7x"]
 script = ExtResource("2_kdr0i")
 label = "Construct shelter."
 aspects = Array[ExtResource("3_wnfoi")]([ExtResource("7_0mt1t")])
-aspects_per_season = Array[ExtResource("3_wnfoi")]([null])
+aspects_per_phase = Array[ExtResource("3_wnfoi")]([null])
 outcome = SubResource("Resource_m7d2d")
 outcome_text = "The scouts set up the tents and let the two who are sick lie down inside.
 
@@ -57,14 +57,14 @@ The recovery is slow, and the group is forced to spend the night in the desert, 
 script = ExtResource("9_3ku11")
 bonus_type = ExtResource("11_qqs51")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_jxt7k"]
 script = ExtResource("2_kdr0i")
 label = "Use up the water."
 aspects = Array[ExtResource("3_wnfoi")]([ExtResource("10_k4242")])
-aspects_per_season = Array[ExtResource("3_wnfoi")]([null])
+aspects_per_phase = Array[ExtResource("3_wnfoi")]([null])
 outcome = SubResource("Resource_m6yhk")
 outcome_text = "The sick explorers are given the rest of the group's water, which keeps them well enough for the team to reach the edge of the desert safely.
 

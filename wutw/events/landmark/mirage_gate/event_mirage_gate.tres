@@ -171,7 +171,7 @@ script = ExtResource("14_s3bd8")
 bonus_type = ExtResource("10_guyds")
 min_count = 40
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_ciwob"]
 script = ExtResource("5_xrgei")
@@ -216,7 +216,7 @@ script = ExtResource("14_s3bd8")
 bonus_type = ExtResource("10_guyds")
 min_count = 30
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_2myy3"]
 script = ExtResource("5_xrgei")
@@ -229,14 +229,14 @@ markedup_result_text = "<overridden>"
 script = ExtResource("11_tt23y")
 bonus_type = ExtResource("16_sw3se")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_w2hpu"]
 script = ExtResource("18_l2mjb")
 aspect_type = ExtResource("17_ipob6")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_3sdrw"]
 script = ExtResource("5_xrgei")

@@ -1,4 +1,4 @@
-class_name SeasonEnd
+class_name PhaseEnd
 extends Node2D
 
 signal finished
@@ -10,7 +10,7 @@ static var SALVAGE_SCENE := AsyncLoadedResource.new('res://cards/salvage/salvage
 func _ready() -> void:
 	var run := Utils.get_active_run()
 	var insights_gained := run.scaling.get_rewarded_insights_for_harmonization(
-		run.get_current_season_index())
+		run.get_current_phase_index())
 	(%InsightsCountLabel as Label).text = '%+d' % insights_gained
 	run.grant_insights(insights_gained)
 
@@ -30,7 +30,7 @@ func _ready() -> void:
 func _on_relic_button_pressed() -> void:
 	var run := Utils.get_active_run()
 	var relic_selector := RELIC_SELECTOR_SCENE.instantiate_loaded_scene() as RelicSelector
-	relic_selector.relic_reward_pool = run.scaling.season_relic_reward_pool
+	relic_selector.relic_reward_pool = run.scaling.phase_relic_reward_pool
 	relic_selector.manual_select = false
 	relic_selector.finished.connect(func() -> void:
 		(%RelicButton as Button).disabled = true

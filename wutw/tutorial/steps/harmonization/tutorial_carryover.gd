@@ -19,7 +19,7 @@ func _on_run_state_changed() -> void:
 
 func trigger() -> void:
 	var text := tr('''
-The state of all your <term_lower:settlement>s and the <term:capital> carries over to the next <term_lower:season>.
+The state of all your <term_lower:settlement>s and the <term:capital> carries over to the next <term_lower:phase>.
 ''').strip_edges()
 
 	_outline_controls([])

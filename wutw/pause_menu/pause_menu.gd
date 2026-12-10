@@ -15,7 +15,7 @@ const SURVEY_STATES := [
 const HARMONIZATION_STATES := [
 	RunData.State.HARMONIZATION,
 	RunData.State.HARMONIZATION_END,
-	RunData.State.SEASON_END,
+	RunData.State.PHASE_END,
 ]
 const END_STATES := [
 	RunData.State.RUN_WON,
@@ -177,38 +177,38 @@ func _on_quit_button_pressed() -> void:
 
 func _get_stage_title() -> String:
 	var run := Utils.get_active_run()
-	var season_number := run.get_current_season_index() + 1
-	var season_stage_index := (run.get_current_stage_index() % run.scaling.stages_per_season) + 1
-	var season_prefix := '' if run.scaling.stages_per_season >= 100 else (tr('Phase %d - ') % season_number)
+	var phase_number := run.get_current_phase_index() + 1
+	var phase_stage_index := (run.get_current_stage_index() % run.scaling.stages_per_phase) + 1
+	var phase_prefix := '' if run.scaling.stages_per_phase >= 100 else (tr('Phase %d - ') % phase_number)
 	match run.get_state():
-		RunData.State.SEASON_START:
-			return season_prefix + tr('Start')
+		RunData.State.PHASE_START:
+			return phase_prefix + tr('Start')
 		RunData.State.STAGE_SELECTOR:
-			return season_prefix + tr('Foray %d Location Choice') % season_stage_index
+			return phase_prefix + tr('Foray %d Location Choice') % phase_stage_index
 		RunData.State.STAGE:
-			return season_prefix + tr('Foray %d') % season_stage_index
+			return phase_prefix + tr('Foray %d') % phase_stage_index
 		RunData.State.STAGE_END, RunData.State.STAGE_CARD_REWARD:
-			return season_prefix + tr('Foray %d Results') % season_stage_index
+			return phase_prefix + tr('Foray %d Results') % phase_stage_index
 		RunData.State.CAPITAL_PLACEMENT:
 			return tr('Capital Planning')
 		RunData.State.HARMONIZATION:
-			return season_prefix + tr('Convergence')
+			return phase_prefix + tr('Convergence')
 		RunData.State.HARMONIZATION_END:
-			return season_prefix + tr('Convergence Results')
-		RunData.State.SEASON_END:
-			return season_prefix + tr('End')
+			return phase_prefix + tr('Convergence Results')
+		RunData.State.PHASE_END:
+			return phase_prefix + tr('End')
 		RunData.State.RUN_LOST:
 			return tr('Expedition End (Premature)')
 		RunData.State.RUN_WON:
 			return tr('Expedition End')
 		RunData.State.STARTER_TUTORIAL:
-			return season_prefix + tr('Tutorial')
+			return phase_prefix + tr('Tutorial')
 		RunData.State.SURVEY_SELECTOR:
-			return season_prefix + tr('Survey Planning')
+			return phase_prefix + tr('Survey Planning')
 		RunData.State.SURVEY:
-			return season_prefix + tr('Survey')
+			return phase_prefix + tr('Survey')
 		RunData.State.SURVEY_END:
-			return season_prefix + tr('Survey Results')
+			return phase_prefix + tr('Survey Results')
 		_:
 			push_error('Unrecognized run state in pause menu: ' + str(run.get_state()))
 			return ''

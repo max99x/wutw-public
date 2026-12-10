@@ -1897,8 +1897,8 @@
 # res://events/system/requirements/event_requirement_num_aspects.gd
 # res://events/system/requirements/event_requirement_num_settlements.gd
 # res://events/system/requirements/event_requirement_parser.gd
+# res://events/system/requirements/event_requirement_phase.gd
 # res://events/system/requirements/event_requirement_run_bonus.gd
-# res://events/system/requirements/event_requirement_season.gd
 # res://events/system/requirements/event_requirement_seen_relic.gd
 # res://events/system/scenes/event_choice_scene.gd
 # res://events/system/scenes/event_choice_scene.tscn
@@ -1961,6 +1961,7 @@
 # res://glossary/terms/standalone/term_location.tres
 # res://glossary/terms/standalone/term_negative_glyph.tres
 # res://glossary/terms/standalone/term_pacify.tres
+# res://glossary/terms/standalone/term_phase.tres
 # res://glossary/terms/standalone/term_play_card.tres
 # res://glossary/terms/standalone/term_redraw.tres
 # res://glossary/terms/standalone/term_refugee.tres
@@ -1971,7 +1972,6 @@
 # res://glossary/terms/standalone/term_run.tres
 # res://glossary/terms/standalone/term_salvage.tres
 # res://glossary/terms/standalone/term_satisfy_lack.tres
-# res://glossary/terms/standalone/term_season.tres
 # res://glossary/terms/standalone/term_settlement.tres
 # res://glossary/terms/standalone/term_settler_quest.tres
 # res://glossary/terms/standalone/term_shard_type.tres
@@ -2204,6 +2204,21 @@
 # res://main_menu/save_slots_menu.tscn
 # res://main_menu/save_slot_choice.gd
 # res://main_menu/save_slot_choice.tscn
+# res://map/biome_materials/autumn/map_effect_weather_autumn.tscn
+# res://map/biome_materials/autumn/material_biome_brushland_autumn.tres
+# res://map/biome_materials/autumn/material_biome_desert_autumn.tres
+# res://map/biome_materials/autumn/material_biome_forest_autumn.tres
+# res://map/biome_materials/autumn/material_biome_mountains_autumn.tres
+# res://map/biome_materials/autumn/material_biome_plains_autumn.tres
+# res://map/biome_materials/autumn/material_biome_seashore_autumn.tres
+# res://map/biome_materials/autumn/material_biome_sea_autumn.tres
+# res://map/biome_materials/autumn/material_biome_steppe_autumn.tres
+# res://map/biome_materials/autumn/material_biome_swamp_autumn.tres
+# res://map/biome_materials/autumn/material_biome_wasteland_autumn.tres
+# res://map/biome_materials/autumn/material_map_canvas_autumn.tres
+# res://map/biome_materials/autumn/material_map_sprite_autumn.tres
+# res://map/biome_materials/autumn/material_shard_base_autumn.tres
+# res://map/biome_materials/map_effect_precipitation.gd
 # res://map/biome_materials/material_biome_brushland.tres
 # res://map/biome_materials/material_biome_desert.tres
 # res://map/biome_materials/material_biome_forest.tres
@@ -2214,7 +2229,37 @@
 # res://map/biome_materials/material_biome_steppe.tres
 # res://map/biome_materials/material_biome_swamp.tres
 # res://map/biome_materials/material_biome_wasteland.tres
+# res://map/biome_materials/material_map_canvas.tres
 # res://map/biome_materials/material_shard_base.tres
+# res://map/biome_materials/spring/map_effect_weather_spring.gd
+# res://map/biome_materials/spring/map_effect_weather_spring.tscn
+# res://map/biome_materials/spring/material_biome_brushland_spring.tres
+# res://map/biome_materials/spring/material_biome_desert_spring.tres
+# res://map/biome_materials/spring/material_biome_forest_spring.tres
+# res://map/biome_materials/spring/material_biome_mountains_spring.tres
+# res://map/biome_materials/spring/material_biome_plains_spring.tres
+# res://map/biome_materials/spring/material_biome_seashore_spring.tres
+# res://map/biome_materials/spring/material_biome_sea_spring.tres
+# res://map/biome_materials/spring/material_biome_steppe_spring.tres
+# res://map/biome_materials/spring/material_biome_swamp_spring.tres
+# res://map/biome_materials/spring/material_biome_wasteland_spring.tres
+# res://map/biome_materials/spring/material_map_canvas_spring.tres
+# res://map/biome_materials/spring/material_map_sprite_spring.tres
+# res://map/biome_materials/spring/material_shard_base_spring.tres
+# res://map/biome_materials/winter/map_effect_weather_winter.tscn
+# res://map/biome_materials/winter/material_biome_brushland_winter.tres
+# res://map/biome_materials/winter/material_biome_desert_winter.tres
+# res://map/biome_materials/winter/material_biome_forest_winter.tres
+# res://map/biome_materials/winter/material_biome_mountains_winter.tres
+# res://map/biome_materials/winter/material_biome_plains_winter.tres
+# res://map/biome_materials/winter/material_biome_seashore_winter.tres
+# res://map/biome_materials/winter/material_biome_sea_winter.tres
+# res://map/biome_materials/winter/material_biome_steppe_winter.tres
+# res://map/biome_materials/winter/material_biome_swamp_winter.tres
+# res://map/biome_materials/winter/material_biome_wasteland_winter.tres
+# res://map/biome_materials/winter/material_map_canvas_winter.tres
+# res://map/biome_materials/winter/material_map_sprite_winter.tres
+# res://map/biome_materials/winter/material_shard_base_winter.tres
 # res://map/capital.gd
 # res://map/capital.tscn
 # res://map/map.gd
@@ -2634,6 +2679,7 @@
 # res://map/sprites/spots/plains/mst_plains_kite_field.tres
 # res://map/sprites/spots/plains/mst_plains_kudzu_plantation.tres
 # res://map/sprites/spots/plains/mst_plains_kudzu_plantation_base.tres
+# res://map/sprites/spots/plains/mst_plains_kudzu_plantation_daub.tres
 # res://map/sprites/spots/plains/mst_plains_post_road.tres
 # res://map/sprites/spots/plains/mst_plains_rest_stop.tres
 # res://map/sprites/spots/plains/mst_plains_rest_stop_bench.tres
@@ -2944,6 +2990,8 @@
 # res://pause_menu/stats_dialog.tscn
 # res://pause_menu/stat_label.gd
 # res://pause_menu/stat_label.tscn
+# res://phases/phase_end.gd
+# res://phases/phase_end.tscn
 # res://quests/announcement/quest_announcement.gd
 # res://quests/announcement/quest_announcement.tscn
 # res://quests/companion/quest_companion.gd
@@ -3313,6 +3361,11 @@
 # res://relics/common/wicker_gear/relic_wicker_gear.tres
 # res://relics/common/yuzu/relic_yuzu.gd
 # res://relics/common/yuzu/relic_yuzu.tres
+# res://relics/phase_reward/commemorative_tapestry/relic_commemorative_tapestry.tres
+# res://relics/phase_reward/field_scroll/relic_field_scroll.tres
+# res://relics/phase_reward/reed_case/relic_reed_case.tres
+# res://relics/phase_reward/threadbound_bundle/relic_threadbound_bundle.tres
+# res://relics/phase_reward/tiny_abacus/relic_tiny_abacus.tres
 # res://relics/rare/crystal_blossom/relic_crystal_blossom.tres
 # res://relics/rare/delicious_mushroom/relic_delicious_mushroom.tres
 # res://relics/rare/divination_plate/relic_divination_plate.tres
@@ -3320,11 +3373,6 @@
 # res://relics/rare/last_thread/relic_last_thread.tres
 # res://relics/relic.gd
 # res://relics/resourcegroup_relics.tres
-# res://relics/season_reward/commemorative_tapestry/relic_commemorative_tapestry.tres
-# res://relics/season_reward/field_scroll/relic_field_scroll.tres
-# res://relics/season_reward/reed_case/relic_reed_case.tres
-# res://relics/season_reward/threadbound_bundle/relic_threadbound_bundle.tres
-# res://relics/season_reward/tiny_abacus/relic_tiny_abacus.tres
 # res://relics/selector/relic_choice.gd
 # res://relics/selector/relic_choice.tscn
 # res://relics/selector/relic_icon.gd
@@ -3419,8 +3467,6 @@
 # res://run/types/run_type.gd
 # res://run/types/run_type_standard.tres
 # res://run/types/run_type_tutorial.tres
-# res://seasons/season_end.gd
-# res://seasons/season_end.tscn
 # res://settings/control_binding_setting.gd
 # res://settings/control_binding_setting.tscn
 # res://settings/game_settings.gd
@@ -3618,7 +3664,7 @@
 # res://skills/settlement/skill_settlement_reroll_2.tres
 # res://skills/settlement/skill_settlement_reroll_3.tres
 # res://skills/settlement/skill_settlement_root.tres
-# res://skills/settlement/skill_settlement_spots_per_season.tres
+# res://skills/settlement/skill_settlement_spots_per_phase.tres
 # res://skills/skill.gd
 # res://skills/survey/skill_survey_episodes_1.tres
 # res://skills/survey/skill_survey_episodes_2.tres
@@ -4144,10 +4190,10 @@
 # res://tutorial/steps/misc/tutorial_landmark.gd
 # res://tutorial/steps/misc/tutorial_legacy_event.gd
 # res://tutorial/steps/misc/tutorial_negative_bonuses.gd
+# res://tutorial/steps/misc/tutorial_phase.gd
 # res://tutorial/steps/misc/tutorial_retry.gd
 # res://tutorial/steps/misc/tutorial_salvage.gd
 # res://tutorial/steps/misc/tutorial_survey.gd
-# res://tutorial/steps/season/tutorial_season.gd
 # res://tutorial/steps/stage/tutorial_companion.gd
 # res://tutorial/steps/stage/tutorial_companion_events.gd
 # res://tutorial/steps/stage/tutorial_events.gd
@@ -4509,15 +4555,15 @@ msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: name
 #: art/artists/artist_hokuju.tres
-msgid "Shotei Hokuju"
+msgid "Shōtei Hokujū"
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/artists/artist_hokuju.tres
 msgid ""
-"Shotei Hokuju was an ukiyo-e designer active roughly between 1790 and 1820. His birth and death dates are unknown.\n"
+"Shōtei Hokujū was an ukiyo-e designer active roughly between 1790 and 1820. His birth and death dates are unknown.\n"
 "\n"
-"Hokuju was a student of [url=artist:Katsushika Hokusai]Hokusai[/url], and focused mainly on landscapes. Some of his works show an unconventional style likely inspired by Western techniques."
+"Hokujū was a student of [url=artist:Katsushika Hokusai]Hokusai[/url], and focused mainly on landscapes. Some of his works show an unconventional style likely inspired by Western techniques."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: custom_date
@@ -14129,7 +14175,7 @@ msgstr ""
 #: events/system/scenes/event_step_scene.gd:95
 #: harmonization/end/harmonization_end.tscn
 #: main_menu/main_menu.tscn
-#: seasons/season_end.tscn
+#: phases/phase_end.tscn
 #: stage/stage_end.tscn
 #: stage/survey/survey.tscn
 #: tutorial/tutorial_tooltip.tscn
@@ -15050,7 +15096,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
 #: cards/salvage/salvage.tscn
-#: seasons/season_end.tscn
+#: phases/phase_end.tscn
 msgid "Salvage Glyph"
 msgstr ""
 
@@ -188658,7 +188704,7 @@ msgstr ""
 msgid ""
 "If activated, protects you from losing all <term:inspiration> until the next <term:stage>, leaving you at 1 <term:inspiration> instead.\n"
 "\n"
-"Cost: [img width=1.5em height=1.5em]res://aspects/types/stability/stability_accessible.png[/img] [img width=1.5em height=1.5em]res://aspects/types/stability/stability_accessible.png[/img] (once per <term_lower:season>)"
+"Cost: [img width=1.5em height=1.5em]res://aspects/types/stability/stability_accessible.png[/img] [img width=1.5em height=1.5em]res://aspects/types/stability/stability_accessible.png[/img] (once per <term_lower:phase>)"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_ability_description
@@ -188666,7 +188712,7 @@ msgstr ""
 msgid ""
 "If activated, protects you from losing all <term:inspiration> until the next <term:stage>, leaving you at 1 <term:inspiration> instead.\n"
 "\n"
-"Cost: [img width=1.5em height=1.5em]res://aspects/types/stability/stability.png[/img] [img width=1.5em height=1.5em]res://aspects/types/stability/stability.png[/img] (once per <term_lower:season>)"
+"Cost: [img width=1.5em height=1.5em]res://aspects/types/stability/stability.png[/img] [img width=1.5em height=1.5em]res://aspects/types/stability/stability.png[/img] (once per <term_lower:phase>)"
 msgstr ""
 
 #: companions/dog/companion_recipe_dog.gd:31
@@ -188674,7 +188720,7 @@ msgid "[b]Already active.[/b]"
 msgstr ""
 
 #: companions/dog/companion_recipe_dog.gd:33
-msgid "[b]Already used this <term_lower:season>.[/b]"
+msgid "[b]Already used this <term_lower:phase>.[/b]"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -188908,7 +188954,7 @@ msgstr ""
 #. Category: GAMEPLAY; Property: markedup_ability_description
 #: companions/tai/companion_tai.tres
 msgid ""
-"Satisfy 5 points of a random <term_lower:stage_goal>. Amount increases by 5 every <term_lower:season>.\n"
+"Satisfy 5 points of a random <term_lower:stage_goal>. Amount increases by 5 every <term_lower:phase>.\n"
 "\n"
 "Cost: [img width=1.5em height=1.5em]res://aspects/types/universal_slot.png[/img] [img width=1.5em height=1.5em]res://aspects/types/universal_slot.png[/img] (up to 5 times per <term_lower:stage>, +[img width=1.5em height=1.5em4]res://aspects/types/universal_slot.png[/img] per use)"
 msgstr ""
@@ -188940,7 +188986,7 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: ability_description
 #: companions/tanuki/companion_tanuki.tres
 msgid ""
-"Gain 10 points of a <term:bonus> of your choice. Amount increases by 5 every <term_lower:season>.\n"
+"Gain 10 points of a <term:bonus> of your choice. Amount increases by 5 every <term_lower:phase>.\n"
 "\n"
 "Cost: [img width=1.5em height=1.5em]res://aspects/types/craft/craft_accessible.png[/img] [img width=1.5em height=1.5em]res://aspects/types/spirit/spirit_accessible.png[/img] (up to 5 times per <term_lower:stage>, +[img width=1.5em height=1.5em]res://aspects/types/universal_slot.png[/img] per use)"
 msgstr ""
@@ -188948,7 +188994,7 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_ability_description
 #: companions/tanuki/companion_tanuki.tres
 msgid ""
-"Gain 10 points of a <term:bonus> of your choice. Amount increases by 5 every <term_lower:season>.\n"
+"Gain 10 points of a <term:bonus> of your choice. Amount increases by 5 every <term_lower:phase>.\n"
 "\n"
 "Cost: [img width=1.5em height=1.5em]res://aspects/types/craft/craft.png[/img] [img width=1.5em height=1.5em]res://aspects/types/spirit/spirit.png[/img] (up to 5 times per <term_lower:stage>, +[img width=1.5em height=1.5em]res://aspects/types/universal_slot.png[/img] per use)"
 msgstr ""
@@ -205296,6 +205342,18 @@ msgstr ""
 msgid "%d-%d settlements"
 msgstr ""
 
+#: events/system/requirements/event_requirement_phase.gd:22
+msgid "No later than <term:phase> %d"
+msgstr ""
+
+#: events/system/requirements/event_requirement_phase.gd:24
+msgid "No sooner than <term:phase> %d"
+msgstr ""
+
+#: events/system/requirements/event_requirement_phase.gd:26
+msgid "Between <term:phase> %d and <term:phase> %d"
+msgstr ""
+
 #: events/system/requirements/event_requirement_run_bonus.gd:31
 msgid "No more than %d %s"
 msgstr ""
@@ -205318,18 +205376,6 @@ msgstr ""
 
 #: events/system/requirements/event_requirement_run_bonus.gd:42
 msgid "%d-%d %s"
-msgstr ""
-
-#: events/system/requirements/event_requirement_season.gd:22
-msgid "No later than <term:season> %d"
-msgstr ""
-
-#: events/system/requirements/event_requirement_season.gd:24
-msgid "No sooner than <term:season> %d"
-msgstr ""
-
-#: events/system/requirements/event_requirement_season.gd:26
-msgid "Between <term:season> %d and <term:season> %d"
 msgstr ""
 
 #: events/system/requirements/event_requirement_seen_relic.gd:15
@@ -205554,7 +205600,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_capital.tres
-msgid "A central hub that shares <term_lower:bonus>s with <term_lower:connect_settlement>ed <term_lower:settlement>s, growing stronger as more are linked. Its state carries over between <term_lower:season>s."
+msgid "A central hub that shares <term_lower:bonus>s with <term_lower:connect_settlement>ed <term_lower:settlement>s, growing stronger as more are linked. Its state carries over between <term_lower:phase>s."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
@@ -205708,7 +205754,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_explorer_trip.tres
-msgid "A trip which the Explorer takes to a previously settled shard. Such trips take one <term_lower:season> and may reveal new <term_lower:skill>s or <term_lower:relic>s."
+msgid "A trip which the Explorer takes to a previously settled shard. Such trips take one <term_lower:phase> and may reveal new <term_lower:skill>s or <term_lower:relic>s."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: long_term_name
@@ -205756,7 +205802,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_harmonization.tres
-msgid "A key moment at the end of each <term:season> where you make up for your <term:settlement>s' <term:lack>s."
+msgid "A key moment at the end of each <term:phase> where you make up for your <term:settlement>s' <term:lack>s."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: term_name
@@ -205920,6 +205966,16 @@ msgstr ""
 msgid "Laying a <term_lower:haunting> spirit to rest, usually by <term_lower:fill>ing their associated <term_lower:aspect_slot>s."
 msgstr ""
 
+#. TRANSLATORS: Category: GAMEPLAY; Property: term_name
+#: glossary/terms/standalone/term_phase.tres
+msgid "Phase"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
+#: glossary/terms/standalone/term_phase.tres
+msgid "One part of an <term:run>, where you establish several <term:settlement>s then <term_lower:connect_settlement> them to the <term:capital>."
+msgstr ""
+
 #. TRANSLATORS: Category: GAMEPLAY; Property: long_term_name
 #: glossary/terms/standalone/term_play_card.tres
 msgid "Playing Glyphs"
@@ -205959,7 +206015,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_relic.tres
-msgid "A symbolic item that grants a special effect during an <term:run>, usually acquired from <term:event>s or at the end of a <term:season>."
+msgid "A symbolic item that grants a special effect during an <term:run>, usually acquired from <term:event>s or at the end of a <term:phase>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: term_name
@@ -206021,7 +206077,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_run.tres
-msgid "A full journey to restore a <term:world_shard>, made up of multiple <term:season>s."
+msgid "A full journey to restore a <term:world_shard>, made up of multiple <term:phase>s."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: long_term_name
@@ -206049,16 +206105,6 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_satisfy_lack.tres
 msgid "Fulfilling a <term:settlement>'s <term:lack> by completing a <term:harmonization_recipe> during <term:harmonization>."
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: term_name
-#: glossary/terms/standalone/term_season.tres
-msgid "Phase"
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
-#: glossary/terms/standalone/term_season.tres
-msgid "One part of an <term:run>, where you establish several <term:settlement>s then <term_lower:connect_settlement> them to the <term:capital>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: term_name
@@ -206224,7 +206270,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_stroke.tres
-msgid "Pieces of a <term_lower:glyph> that can be used to <term_lower:craft> new <term_lower:glyph>s in the <term:hub>, to use as <term:signature_card>s at the start of an <term_lower:run>. Strokes are acquired when you <term_lower:salvage> <term_lower:glyph>s at the end of a completed <term_lower:season>."
+msgid "Pieces of a <term_lower:glyph> that can be used to <term_lower:craft> new <term_lower:glyph>s in the <term:hub>, to use as <term:signature_card>s at the start of an <term_lower:run>. Strokes are acquired when you <term_lower:salvage> <term_lower:glyph>s at the end of a completed <term_lower:phase>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: term_name
@@ -206996,7 +207042,7 @@ msgstr ""
 #: hub/museum/museum_detail_haunting.gd:47
 msgid ""
 "\n"
-"The effect increases during later <term_lower:season>s."
+"The effect increases during later <term_lower:phase>s."
 msgstr ""
 
 #: hub/museum/museum_detail_haunting.gd:50
@@ -207822,8 +207868,8 @@ msgid "Select a shard for the Explorer to visit and bring back news and lessons.
 msgstr ""
 
 #: hub/trip/trip_menu.gd:167
-msgid "For other shards, at least %d <term_lower:season> must have passed since it was settled."
-msgid_plural "For other shards, at least %d <term_lower:season>s must have passed since it was settled."
+msgid "For other shards, at least %d <term_lower:phase> must have passed since it was settled."
+msgid_plural "For other shards, at least %d <term_lower:phase>s must have passed since it was settled."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -207840,7 +207886,7 @@ msgid "The following shards are scheduled to be visited:"
 msgstr ""
 
 #: hub/trip/trip_menu.gd:187
-msgid "[i]It will take one <term_lower:season> to receive the Explorer's report for each shard.[/i]"
+msgid "[i]It will take one <term_lower:phase> to receive the Explorer's report for each shard.[/i]"
 msgstr ""
 
 #: hub/trip/trip_menu.gd:191
@@ -207855,7 +207901,7 @@ msgid "Queue Trip"
 msgstr ""
 
 #: hub/trip/trip_menu.gd:212
-msgid "This shard is ready for exploration. A trip will take one <term_lower:season>."
+msgid "This shard is ready for exploration. A trip will take one <term_lower:phase>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -207870,7 +207916,7 @@ msgid ""
 "\n"
 "For shards with a specific <term_lower:shard_type>, its history must have been fully discovered.\n"
 "\n"
-"For other shards, at least %d <term_lower:season>s must have passed since it was settled."
+"For other shards, at least %d <term_lower:phase>s must have passed since it was settled."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -207884,7 +207930,7 @@ msgid ""
 "Takama ga Hara\n"
 "[/ul]\n"
 "\n"
-"[i]It will take one <term_lower:season> to receive the Explorer's report for each shard.[/i]"
+"[i]It will take one <term_lower:phase> to receive the Explorer's report for each shard.[/i]"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -209213,7 +209259,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
 #: pause_menu/pause_menu.tscn
-msgid "Season 2 - Foray 5"
+msgid "Phase 2 - Foray 5"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -209254,7 +209300,7 @@ msgid "View Potential Shard Cultures"
 msgstr ""
 
 #: pause_menu/pending_trips_list.gd:23
-msgid "[i]It takes one <term_lower:season> to finish each trip.[/i]"
+msgid "[i]It takes one <term_lower:phase> to finish each trip.[/i]"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -209270,7 +209316,7 @@ msgid ""
 "[img color=#000 width=1em height=1em]res://quests/list/dashmark.png[/img] Takama ga Hara (A Tight-Knit Community)\n"
 "[img color=#000 width=1em height=1em]res://quests/list/dashmark.png[/img] Takama ga Hara\n"
 "[img color=#000 width=1em height=1em]res://quests/list/dashmark.png[/img] Takama ga Hara\n"
-"[i]It takes one <term_lower:season> to finished each trip.[/i]"
+"[i]It takes one <term_lower:phase> to finished each trip.[/i]"
 msgstr ""
 
 #: pause_menu/stats_dialog.gd:9
@@ -209491,6 +209537,27 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
 #: pause_menu/stat_label.tscn
 msgid "120%"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: text[]
+#: phases/phase_end.tscn
+msgid "Phase Completed"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: text[]
+#: phases/phase_end.tscn
+msgid "Insights Gained:     "
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: text[]
+#: phases/phase_end.tscn
+msgid "+10"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: text[]
+#: phases/phase_end.tscn
+#: relics/selector/relic_selector.tscn
+msgid "Select a Relic"
 msgstr ""
 
 #: quests/announcement/quest_announcement.gd:56
@@ -210435,7 +210502,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: goals[]
 #: quests/main/phase2/2_30_consecration/quest_main_2_30_consecration.tres
-msgid "Survive 2 <term_lower:season>s on the same shard to prepare the Reunification ritual."
+msgid "Survive 2 <term_lower:phase>s on the same shard to prepare the Reunification ritual."
 msgstr ""
 
 #. TRANSLATORS: Category: NARRATIVE; Property: record_title
@@ -213347,6 +213414,83 @@ msgid "The bumpy skin is scarred by the tree's thorns."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/phase_reward/commemorative_tapestry/relic_commemorative_tapestry.tres
+msgid "Commemorative Tapestry"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/phase_reward/commemorative_tapestry/relic_commemorative_tapestry.tres
+msgid "Increase current and maximum <term:inspiration> by 30."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/phase_reward/commemorative_tapestry/relic_commemorative_tapestry.tres
+msgid "Woven with every color the settlers could find."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/phase_reward/field_scroll/relic_field_scroll.tres
+msgid "Field Scroll"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#. Category: GAMEPLAY; Property: outcome_label[]
+#: relics/phase_reward/field_scroll/relic_field_scroll.tres
+#: stage/survey/survey.tscn
+msgid "Increase <term_lower:hand_size> by 1."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/phase_reward/field_scroll/relic_field_scroll.tres
+msgid "A rolled note with a few tried-and-true techniques. Found tucked into someone's sleeve."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/phase_reward/reed_case/relic_reed_case.tres
+msgid "Reed Case"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/phase_reward/reed_case/relic_reed_case.tres
+msgid "Increase the average <term_lower:card_rarity_tier> of <term_lower:glyph>s you are offered when selecting a reward by 50%."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/phase_reward/reed_case/relic_reed_case.tres
+msgid "Each scroll inside was chosen with care. If we're building the world again, let's build it well."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/phase_reward/threadbound_bundle/relic_threadbound_bundle.tres
+msgid "Threadbound Bundle"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/phase_reward/threadbound_bundle/relic_threadbound_bundle.tres
+msgid "Increase the number of <term_lower:glyph>s you can choose among when selecting a reward by 1."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/phase_reward/threadbound_bundle/relic_threadbound_bundle.tres
+msgid "Papers tied with red twine and passed between hands. Take the one that speaks to you."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/phase_reward/tiny_abacus/relic_tiny_abacus.tres
+msgid "Traveler's Abacus"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/phase_reward/tiny_abacus/relic_tiny_abacus.tres
+msgid "Reduce <term_lower:hand_size> by 2, but increase the number of times you can <term_lower:redraw> by 1."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/phase_reward/tiny_abacus/relic_tiny_abacus.tres
+msgid "Light and worn smooth by use. Perfect for tallying many small tasks."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
 #: relics/rare/crystal_blossom/relic_crystal_blossom.tres
 msgid "Crystal Blossom"
 msgstr ""
@@ -213406,83 +213550,6 @@ msgstr ""
 msgid "It may be frayed, but it can still pull a decent weight."
 msgstr ""
 
-#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
-#: relics/season_reward/commemorative_tapestry/relic_commemorative_tapestry.tres
-msgid "Commemorative Tapestry"
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
-#: relics/season_reward/commemorative_tapestry/relic_commemorative_tapestry.tres
-msgid "Increase current and maximum <term:inspiration> by 30."
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
-#: relics/season_reward/commemorative_tapestry/relic_commemorative_tapestry.tres
-msgid "Woven with every color the settlers could find."
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
-#: relics/season_reward/field_scroll/relic_field_scroll.tres
-msgid "Field Scroll"
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
-#. Category: GAMEPLAY; Property: outcome_label[]
-#: relics/season_reward/field_scroll/relic_field_scroll.tres
-#: stage/survey/survey.tscn
-msgid "Increase <term_lower:hand_size> by 1."
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
-#: relics/season_reward/field_scroll/relic_field_scroll.tres
-msgid "A rolled note with a few tried-and-true techniques. Found tucked into someone's sleeve."
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
-#: relics/season_reward/reed_case/relic_reed_case.tres
-msgid "Reed Case"
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
-#: relics/season_reward/reed_case/relic_reed_case.tres
-msgid "Increase the average <term_lower:card_rarity_tier> of <term_lower:glyph>s you are offered when selecting a reward by 50%."
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
-#: relics/season_reward/reed_case/relic_reed_case.tres
-msgid "Each scroll inside was chosen with care. If we're building the world again, let's build it well."
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
-#: relics/season_reward/threadbound_bundle/relic_threadbound_bundle.tres
-msgid "Threadbound Bundle"
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
-#: relics/season_reward/threadbound_bundle/relic_threadbound_bundle.tres
-msgid "Increase the number of <term_lower:glyph>s you can choose among when selecting a reward by 1."
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
-#: relics/season_reward/threadbound_bundle/relic_threadbound_bundle.tres
-msgid "Papers tied with red twine and passed between hands. Take the one that speaks to you."
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
-#: relics/season_reward/tiny_abacus/relic_tiny_abacus.tres
-msgid "Traveler's Abacus"
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
-#: relics/season_reward/tiny_abacus/relic_tiny_abacus.tres
-msgid "Reduce <term_lower:hand_size> by 2, but increase the number of times you can <term_lower:redraw> by 1."
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
-#: relics/season_reward/tiny_abacus/relic_tiny_abacus.tres
-msgid "Light and worn smooth by use. Perfect for tallying many small tasks."
-msgstr ""
-
 #: relics/selector/relic_choice.gd:75
 msgid "[b]This relic hasn't been seen before.[/b]"
 msgstr ""
@@ -213501,12 +213568,6 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
 #: relics/selector/relic_icon.tscn
 msgid "1/4 "
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: text[]
-#: relics/selector/relic_selector.tscn
-#: seasons/season_end.tscn
-msgid "Select a Relic"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -214125,7 +214186,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
 #: run/run_end/run_end.tscn
-msgid "Season 2 - Convergence"
+msgid "Phase 2 - Convergence"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -214161,21 +214222,6 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
 #: run/run_end/run_end.tscn
 msgid "Select Kept Glyph"
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: text[]
-#: seasons/season_end.tscn
-msgid "Phase Completed"
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: text[]
-#: seasons/season_end.tscn
-msgid "Insights Gained:     "
-msgstr ""
-
-#. TRANSLATORS: Category: GAMEPLAY; Property: text[]
-#: seasons/season_end.tscn
-msgid "+10"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -218185,7 +218231,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: description
 #: skills/craft/skill_craft_1_common.tres
-msgid "Allows you to <term_lower:salvage> a <term_lower:glyph> at the end of each <term_lower:season>, and <term_lower:craft> <term_lower:glyph>s of [b]Common[/b] <term_lower:card_rarity_tier> for use as <term_lower:signature_card>s."
+msgid "Allows you to <term_lower:salvage> a <term_lower:glyph> at the end of each <term_lower:phase>, and <term_lower:craft> <term_lower:glyph>s of [b]Common[/b] <term_lower:card_rarity_tier> for use as <term_lower:signature_card>s."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: skill_name
@@ -218801,12 +218847,12 @@ msgid "Skills that provide new ways to manage the <term:spot>s and <term:spot_up
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: skill_name
-#: skills/settlement/skill_settlement_spots_per_season.tres
+#: skills/settlement/skill_settlement_spots_per_phase.tres
 msgid "Sites Per Phase +1"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: description
-#: skills/settlement/skill_settlement_spots_per_season.tres
+#: skills/settlement/skill_settlement_spots_per_phase.tres
 msgid "Adds one extra <term_lower:spot> in each <term_lower:foray> after every <term:harmonization>."
 msgstr ""
 
@@ -220524,7 +220570,7 @@ msgstr[1] ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
 #: stage/selector/stage_selector.tscn
-msgid "Season 1 - Foray 3"
+msgid "Phase 1 - Foray 3"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -230643,7 +230689,7 @@ msgstr ""
 #: tutorial/steps/harmonization/tutorial_carryover.gd:21
 msgid ""
 "\n"
-"The state of all your <term_lower:settlement>s and the <term:capital> carries over to the next <term_lower:season>.\n"
+"The state of all your <term_lower:settlement>s and the <term:capital> carries over to the next <term_lower:phase>.\n"
 msgstr ""
 
 #: tutorial/steps/harmonization/tutorial_connection.gd:32
@@ -230673,7 +230719,7 @@ msgstr ""
 #: tutorial/steps/harmonization/tutorial_harmonization_start.gd:26
 msgid ""
 "\n"
-"Now, at the end of the <term_lower:season>, it's time to establish the <term:capital>.\n"
+"Now, at the end of the <term_lower:phase>, it's time to establish the <term:capital>.\n"
 "\n"
 "This final step is called the <term:harmonization>.\n"
 msgstr ""
@@ -230715,7 +230761,7 @@ msgid ""
 "\n"
 "<term:glyph>s require <term_lower:stroke>s to be <term_lower:craft>d.\n"
 "\n"
-"These are acquired when you <term_lower:salvage> <term_lower:glyph>s at the end of each completed <term_lower:season>.\n"
+"These are acquired when you <term_lower:salvage> <term_lower:glyph>s at the end of each completed <term_lower:phase>.\n"
 msgstr ""
 
 #: tutorial/steps/hub/tutorial_debate.gd:26
@@ -230759,7 +230805,7 @@ msgid ""
 "\n"
 "Such trips may discover historical developments, reveal new <term_lower:skill>s, or advance the story.\n"
 "\n"
-"It will take one <term_lower:season> of an <term_lower:run> to visit one shard.\n"
+"It will take one <term_lower:phase> of an <term_lower:run> to visit one shard.\n"
 msgstr ""
 
 #: tutorial/steps/hub/tutorial_hub_gate.gd:19
@@ -230955,6 +231001,12 @@ msgid ""
 "below zero at the end of a <term_lower:foray>, the expedition will lose %d <term:inspiration>.\n"
 msgstr ""
 
+#: tutorial/steps/misc/tutorial_phase.gd:27
+msgid ""
+"\n"
+"After 6 <term_lower:foray>s, the <term:phase> will end and you will establish the <term:capital> starting a <term:harmonization>.\n"
+msgstr ""
+
 #: tutorial/steps/misc/tutorial_retry.gd:23
 msgid ""
 "\n"
@@ -230966,7 +231018,7 @@ msgstr ""
 #: tutorial/steps/misc/tutorial_salvage.gd:27
 msgid ""
 "\n"
-"At the end of each <term_lower:season>, you can select a <term_lower:glyph> to <term_lower:salvage>. This will remove it from your <term_lower:card_deck> and add its <term_lower:stroke>s to your inventory for <term_lower:craft>ing new <term_lower:glyph>.\n"
+"At the end of each <term_lower:phase>, you can select a <term_lower:glyph> to <term_lower:salvage>. This will remove it from your <term_lower:card_deck> and add its <term_lower:stroke>s to your inventory for <term_lower:craft>ing new <term_lower:glyph>.\n"
 msgstr ""
 
 #: tutorial/steps/misc/tutorial_survey.gd:23
@@ -230977,12 +231029,6 @@ msgid ""
 "They will have to deal with a variety of <term_lower:encounter>s, both challenges and opportunities.\n"
 "\n"
 "You can choose to end their trip at any time, but the further you advance, the more of the map you will reveal.\n"
-msgstr ""
-
-#: tutorial/steps/season/tutorial_season.gd:27
-msgid ""
-"\n"
-"After 6 <term_lower:foray>s, the <term:season> will end and you will establish the <term:capital> starting a <term:harmonization>.\n"
 msgstr ""
 
 #: tutorial/steps/stage/tutorial_companion.gd:22
@@ -231026,7 +231072,7 @@ msgstr ""
 #: tutorial/steps/stage/tutorial_haunting_harmonization.gd:27
 msgid ""
 "\n"
-"Starting from <term:season> %d, <term_lower:settlement>s can have <term_lower:haunting>s during <term:harmonization>.\n"
+"Starting from <term:phase> %d, <term_lower:settlement>s can have <term_lower:haunting>s during <term:harmonization>.\n"
 "\n"
 "Most of these will trigger even on actions unrelated to the <term_lower:settlement> they appear in.\n"
 "\n"

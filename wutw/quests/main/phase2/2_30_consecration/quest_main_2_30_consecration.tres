@@ -9,7 +9,7 @@
 
 [resource]
 script = ExtResource("5_nsjdt")
-num_seasons_required = 2
+num_phases_required = 2
 end_dialogue = ExtResource("1_5d5fw")
 field_event = ExtResource("2_rq0oy")
 lanterns_event = ExtResource("4_m8lwf")
@@ -17,5 +17,5 @@ glade_event = ExtResource("3_ya8rf")
 no_sea_texture = ExtResource("5_rq0oy")
 quest_id = "main_2_30_consecration"
 name = "The Reunification Ritual"
-goals = Array[String](["Consecrate 3 places of power on the same shard.", "Consecrate the <spot_upgrade:plains_endless_blossoms> in the <spot:plains>.", "Consecrate the <spot_upgrade:seashore_lanterns> at the <spot:seashore>.", "Consecrate the <spot_upgrade:forest_eternal_glade> in the <spot:forest>.", "Survive 2 <term_lower:season>s on the same shard to prepare the Reunification ritual."])
+goals = Array[String](["Consecrate 3 places of power on the same shard.", "Consecrate the <spot_upgrade:plains_endless_blossoms> in the <spot:plains>.", "Consecrate the <spot_upgrade:seashore_lanterns> at the <spot:seashore>.", "Consecrate the <spot_upgrade:forest_eternal_glade> in the <spot:forest>.", "Survive 2 <term_lower:phase>s on the same shard to prepare the Reunification ritual."])
 metadata/_custom_type_script = "uid://bum50u2l0duv6"

@@ -54,7 +54,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("14_8v3ju")
 aspect_type = ExtResource("13_gfna4")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_02t1p"]
 script = ExtResource("10_d4c3j")
@@ -69,7 +69,7 @@ Before he can get a few words out, the cat makes a half-hearted swipe at the toa
 script = ExtResource("16_neavi")
 bonus_type = ExtResource("15_3e3hs")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ybpct"]
@@ -86,7 +86,7 @@ The cat, once recovered from a momentary panic, shoots the settlers a profound l
 script = ExtResource("16_neavi")
 bonus_type = ExtResource("15_3e3hs")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_5wq3a"]

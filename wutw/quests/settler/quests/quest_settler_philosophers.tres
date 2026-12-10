@@ -6,8 +6,8 @@
 [ext_resource type="Resource" uid="uid://bcyiqb6aoy7gy" path="res://characters/jobs/job_scholar.tres" id="4_3r4h5"]
 [ext_resource type="Resource" uid="uid://o1gy1yhuff3v" path="res://characters/jobs/job_teacher.tres" id="5_ho412"]
 [ext_resource type="Resource" uid="uid://gkwrrdvc7850" path="res://characters/jobs/job_storyteller.tres" id="6_hfpq8"]
+[ext_resource type="Resource" uid="uid://blf4pbxl5dj72" path="res://relics/phase_reward/field_scroll/relic_field_scroll.tres" id="8_3r4h5"]
 [ext_resource type="Script" uid="uid://cd4swbq3t72je" path="res://quests/settler/settler_quest_reward.gd" id="17_1nkdx"]
-[ext_resource type="Resource" uid="uid://blf4pbxl5dj72" path="res://relics/season_reward/field_scroll/relic_field_scroll.tres" id="18_x4rpr"]
 [ext_resource type="Script" uid="uid://0k12wwnmq50h" path="res://quests/settler/rewards/settler_quest_reward_add_relic.gd" id="19_74l3s"]
 [ext_resource type="Script" uid="uid://1na7ymvvvbby" path="res://quests/settler/quest_settler.gd" id="20_00nsm"]
 [ext_resource type="Script" uid="uid://ddq33u80psjgf" path="res://quests/settler/rewards/settler_quest_reward_choose_card.gd" id="20_nsos1"]
@@ -24,7 +24,7 @@ metadata/_custom_type_script = "uid://4wq52c05i2oa"
 
 [sub_resource type="Resource" id="Resource_foxht"]
 script = ExtResource("19_74l3s")
-relic = ExtResource("18_x4rpr")
+relic = ExtResource("8_3r4h5")
 metadata/_custom_type_script = "uid://0k12wwnmq50h"
 
 [sub_resource type="Resource" id="Resource_okxsm"]

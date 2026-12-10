@@ -36,7 +36,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("9_hbqac")
 aspect_type = ExtResource("8_e4v6s")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_xxhwh"]
 script = ExtResource("5_2rw46")
@@ -58,7 +58,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("9_hbqac")
 aspect_type = ExtResource("11_x0k4q")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_df5af"]
 script = ExtResource("5_2rw46")

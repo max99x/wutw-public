@@ -42,7 +42,7 @@ metadata/_custom_type_script = "uid://yxgaymbbt8tk"
 script = ExtResource("11_tw6vn")
 bonus_type = ExtResource("10_deh3m")
 amount = -10
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_e5kyd"]
@@ -70,7 +70,7 @@ outcome_text = "<overridden>"
 script = ExtResource("11_tw6vn")
 bonus_type = ExtResource("10_deh3m")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ytr5i"]
@@ -86,7 +86,7 @@ Within minutes, the swarm thins as the insects flee the potent smell, and the te
 script = ExtResource("11_tw6vn")
 bonus_type = ExtResource("14_isn3x")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_m28nf"]
@@ -107,7 +107,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("2_jnkcl")
 label = "Ward insects off with torches."
 aspects = Array[ExtResource("3_qbtgn")]([null])
-aspects_per_season = Array[ExtResource("3_qbtgn")]([null])
+aspects_per_phase = Array[ExtResource("3_qbtgn")]([null])
 outcome = SubResource("Resource_4st7x")
 outcome_text = "The scouts light torches, hoping to fend off the swarm.
 

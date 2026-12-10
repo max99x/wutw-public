@@ -29,7 +29,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_gevk7")
 label = "Search for treasure."
 aspects = Array[ExtResource("3_qpgsw")]([ExtResource("4_n24sx")])
-aspects_per_season = Array[ExtResource("3_qpgsw")]([null])
+aspects_per_phase = Array[ExtResource("3_qpgsw")]([null])
 outcome = SubResource("Resource_wctm8")
 outcome_text = "With torches lit, the scouts stumble through the halls and storerooms, but it appears that the castle had been looted long ago. All they find are empty chests, shattered remnants of pottery, and a few crows that scatter off into the darkness."
 
@@ -42,7 +42,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("2_gevk7")
 label = "Investigate the inner rooms."
 aspects = Array[ExtResource("3_qpgsw")]([ExtResource("7_gq4mc")])
-aspects_per_season = Array[ExtResource("3_qpgsw")]([null])
+aspects_per_phase = Array[ExtResource("3_qpgsw")]([null])
 outcome = SubResource("Resource_hbbax")
 outcome_text = "The scouts explore deep into the fort until they reach a cellar that must have served as a workshop. Minute metal tools are stored on marble shelves, and metal boxes are stacked in the corner, not rusted despite the passage of centuries.
 
@@ -57,7 +57,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_gevk7")
 label = "Climb the keep."
 aspects = Array[ExtResource("3_qpgsw")]([ExtResource("10_w2dtj")])
-aspects_per_season = Array[ExtResource("3_qpgsw")]([null])
+aspects_per_phase = Array[ExtResource("3_qpgsw")]([null])
 outcome = SubResource("Resource_vsxj6")
 outcome_text = "The explorers climb the worn stone stairs to the top of the fort. From the roof, they watch the storm passing through the barren wasteland. As the lightning flashes, they catch glimpses of iron wrecks littering the horizon."
 
@@ -65,7 +65,7 @@ outcome_text = "The explorers climb the worn stone stairs to the top of the fort
 script = ExtResource("2_gevk7")
 label = "Take shelter in the entryway."
 aspects = Array[ExtResource("3_qpgsw")]([null])
-aspects_per_season = Array[ExtResource("3_qpgsw")]([null])
+aspects_per_phase = Array[ExtResource("3_qpgsw")]([null])
 outcome_text = "The team decides to spend the night by the entrance, afraid to explore deeper. The place has an odd, eerie feeling in the darkness, with the approaching storm."
 
 [resource]

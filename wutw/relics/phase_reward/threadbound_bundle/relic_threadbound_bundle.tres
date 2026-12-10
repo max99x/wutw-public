@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Relic" format=3 uid="uid://osq5evwru38y"]
 
-[ext_resource type="Texture2D" uid="uid://qleekokspww4" path="res://relics/season_reward/threadbound_bundle/threadbound_bundle.png" id="1_3nndg"]
+[ext_resource type="Texture2D" uid="uid://qleekokspww4" path="res://relics/phase_reward/threadbound_bundle/threadbound_bundle.png" id="1_3nndg"]
 [ext_resource type="Script" uid="uid://cocdm5ulvrs8m" path="res://relics/relic.gd" id="2_aw7vx"]
 [ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="3_aw7vx"]
 [ext_resource type="Resource" uid="uid://5q63svcbmx37" path="res://glossary/categories/termcategory_relic.tres" id="4_or8yc"]

@@ -35,7 +35,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("2_wwp4b")
 label = "Climb the valley wall."
 aspects = Array[ExtResource("3_canpa")]([ExtResource("4_oysoo")])
-aspects_per_season = Array[ExtResource("3_canpa")]([null])
+aspects_per_phase = Array[ExtResource("3_canpa")]([null])
 outcome = SubResource("Resource_5fdqq")
 outcome_text = "A scout scales the steep valley wall to get a better view of the landscape.
 
@@ -51,7 +51,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_wwp4b")
 label = "Follow the sound of water."
 aspects = Array[ExtResource("3_canpa")]([ExtResource("7_v1y2k")])
-aspects_per_season = Array[ExtResource("3_canpa")]([null])
+aspects_per_phase = Array[ExtResource("3_canpa")]([null])
 outcome = SubResource("Resource_gr2j6")
 outcome_text = "The scouts notice the smell of damp earth and hear the sound of moving water echoing off the walls of the narrowest path.
 
@@ -67,14 +67,14 @@ script = ExtResource("13_p20ke")
 bonus_type = ExtResource("12_15r8n")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_naust"]
 script = ExtResource("2_wwp4b")
 label = "Explore separate paths."
 requirement = SubResource("Resource_mo1r5")
 aspects = Array[ExtResource("3_canpa")]([ExtResource("10_dp2qu")])
-aspects_per_season = Array[ExtResource("3_canpa")]([null])
+aspects_per_phase = Array[ExtResource("3_canpa")]([null])
 outcome = SubResource("Resource_gpo22")
 outcome_text = "The team sends several scouts down two different paths. 
 
@@ -94,7 +94,7 @@ metadata/_custom_type_script = "uid://dadces6knf8fj"
 script = ExtResource("2_wwp4b")
 label = "Choose the widest path."
 aspects = Array[ExtResource("3_canpa")]([null, null])
-aspects_per_season = Array[ExtResource("3_canpa")]([null])
+aspects_per_phase = Array[ExtResource("3_canpa")]([null])
 outcome = SubResource("Resource_cnx8y")
 outcome_text = "The explorers decide to follow the widest path. The trail gradually becomes narrower while the walls on either side become steeper.
 

@@ -29,7 +29,7 @@ The Explorer can now visit previously settled shards.
 
 Such trips may discover historical developments, reveal new <term_lower:skill>s, or advance the story.
 
-It will take one <term_lower:season> of an <term_lower:run> to visit one shard.
+It will take one <term_lower:phase> of an <term_lower:run> to visit one shard.
 ''').strip_edges()
 
 	_outline_controls([portal_network])

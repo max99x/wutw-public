@@ -30,7 +30,7 @@ script = ExtResource("5_tvg86")
 bonus_type = ExtResource("4_tqyxw")
 min_count = 30
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 metadata/_custom_type_script = "uid://dfaio0ey0wbra"
 
 [sub_resource type="Resource" id="Resource_qpf3j"]
@@ -51,7 +51,7 @@ script = ExtResource("5_tvg86")
 bonus_type = ExtResource("8_h1kel")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 metadata/_custom_type_script = "uid://dfaio0ey0wbra"
 
 [sub_resource type="Resource" id="Resource_w5g06"]
@@ -59,7 +59,7 @@ script = ExtResource("1_0iu5d")
 label = "Resolve it over a meal."
 requirement = SubResource("Resource_xmgs8")
 aspects = Array[ExtResource("2_781ap")]([ExtResource("6_drefl")])
-aspects_per_season = Array[ExtResource("2_781ap")]([null])
+aspects_per_phase = Array[ExtResource("2_781ap")]([null])
 outcome = SubResource("Resource_0ljig")
 outcome_text = "The team decides that arguments are best resolved over a meal and a drink. With their bellies full, the three scouts are a lot less prone to arguments."
 metadata/_custom_type_script = "uid://dlmpygdk2j680"
@@ -73,7 +73,7 @@ metadata/_custom_type_script = "uid://ccdhemnw1w5pf"
 script = ExtResource("1_0iu5d")
 label = "Resolve it with logic."
 aspects = Array[ExtResource("2_781ap")]([ExtResource("9_uhdrf")])
-aspects_per_season = Array[ExtResource("2_781ap")]([null])
+aspects_per_phase = Array[ExtResource("2_781ap")]([null])
 outcome = SubResource("Resource_b66rm")
 outcome_text = "The team asks each of the scouts to outline their reasons, and after a brief debate, they end up finding a new choice that they all agree on."
 metadata/_custom_type_script = "uid://dlmpygdk2j680"
@@ -87,7 +87,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("1_0iu5d")
 label = "Leave it up to chance."
 aspects = Array[ExtResource("2_781ap")]([null])
-aspects_per_season = Array[ExtResource("2_781ap")]([null])
+aspects_per_phase = Array[ExtResource("2_781ap")]([null])
 outcome = SubResource("Resource_yyvn4")
 outcome_text = "The team convinces the scouts to draw lots. They follow the path of the one who drew the 正 glyph."
 metadata/_custom_type_script = "uid://dlmpygdk2j680"

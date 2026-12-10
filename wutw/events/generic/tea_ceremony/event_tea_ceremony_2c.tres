@@ -31,7 +31,7 @@ _is_horizontal = false
 script = ExtResource("7_17gcy")
 bonus_type = ExtResource("14_qhfta")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_06ahh"]
@@ -89,7 +89,7 @@ When the expedition departs, there is a basket of packed lunches prepared for th
 script = ExtResource("7_17gcy")
 bonus_type = ExtResource("14_qhfta")
 amount = -10
-extra_per_season = -5
+extra_per_phase = -5
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_3sdrw"]

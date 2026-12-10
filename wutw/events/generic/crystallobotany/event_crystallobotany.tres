@@ -49,7 +49,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("13_xpr30")
 bonus_type = ExtResource("12_6dfxd")
 amount = -20
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_4xuhh"]
@@ -153,7 +153,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("13_xpr30")
 bonus_type = ExtResource("12_6dfxd")
 amount = -40
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_1stri"]

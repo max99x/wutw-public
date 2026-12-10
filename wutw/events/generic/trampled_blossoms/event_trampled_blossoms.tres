@@ -35,14 +35,14 @@ _is_horizontal = false
 script = ExtResource("9_gpxb6")
 bonus_type = ExtResource("8_6t077")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_3e2wx"]
 script = ExtResource("9_gpxb6")
 bonus_type = ExtResource("10_rjkui")
 amount = -20
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_6cu08"]
@@ -54,7 +54,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("12_fsrrr")
 aspect_type = ExtResource("11_00ya1")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_rksgb"]
 script = ExtResource("5_34fwk")
@@ -71,7 +71,7 @@ The herd disappears into the distance, leaving only hoofprints and resentment be
 script = ExtResource("9_gpxb6")
 bonus_type = ExtResource("10_rjkui")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_f6hh7"]
@@ -89,7 +89,7 @@ script = ExtResource("16_kmcu5")
 bonus_type = ExtResource("15_3hcds")
 min_count = 20
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_xl33w"]
 script = ExtResource("5_34fwk")
@@ -106,14 +106,14 @@ They do not stay, but before they leave, they rub against the trees, leaving tuf
 script = ExtResource("9_gpxb6")
 bonus_type = ExtResource("17_encaw")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_w4avr"]
 script = ExtResource("9_gpxb6")
 bonus_type = ExtResource("10_rjkui")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_0kiy2"]
@@ -125,7 +125,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("12_fsrrr")
 aspect_type = ExtResource("18_1656u")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_ionoq"]
 script = ExtResource("5_34fwk")
@@ -180,7 +180,7 @@ metadata/_custom_type_script = "uid://ch6bcu3nqxr1j"
 script = ExtResource("9_gpxb6")
 bonus_type = ExtResource("17_encaw")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_6b87q"]

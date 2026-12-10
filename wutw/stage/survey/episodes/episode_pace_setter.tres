@@ -33,7 +33,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_hq2mv")
 label = "Enforce a slower pace."
 aspects = Array[ExtResource("3_7e7p7")]([ExtResource("4_ipwfa")])
-aspects_per_season = Array[ExtResource("3_7e7p7")]([null])
+aspects_per_phase = Array[ExtResource("3_7e7p7")]([null])
 outcome = SubResource("Resource_gtbix")
 outcome_text = "The team convinces the fast walker to slow down and stay with the group. He reluctantly complies, but keeps accusing his teammates of being weak and unfit for the mission."
 
@@ -47,7 +47,7 @@ script = ExtResource("11_cm1w7")
 bonus_type = ExtResource("10_j2gjw")
 min_count = 30
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_wt0kj"]
 script = ExtResource("2_hq2mv")
@@ -66,7 +66,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_hq2mv")
 label = "Let him carry a heavier load."
 aspects = Array[ExtResource("3_7e7p7")]([null])
-aspects_per_season = Array[ExtResource("3_7e7p7")]([null])
+aspects_per_phase = Array[ExtResource("3_7e7p7")]([null])
 outcome = SubResource("Resource_sbaqf")
 outcome_text = "The athletic scout refuses, complaining that such an arrangement wouldn't be fair. The other scouts try to convince him for a while, but eventually grow tired of the argument and let it go."
 
@@ -74,14 +74,14 @@ outcome_text = "The athletic scout refuses, complaining that such an arrangement
 script = ExtResource("14_2s60g")
 bonus_type = ExtResource("13_aqurr")
 amount = -15
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_c8k8f"]
 script = ExtResource("2_hq2mv")
 label = "Keep the faster pace."
 aspects = Array[ExtResource("3_7e7p7")]([null])
-aspects_per_season = Array[ExtResource("3_7e7p7")]([null])
+aspects_per_phase = Array[ExtResource("3_7e7p7")]([null])
 outcome = SubResource("Resource_gowjx")
 outcome_text = "The fast walker convinces the rest of the group to keep pace. The result is a tired, unhappy team prone to making mistakes."
 

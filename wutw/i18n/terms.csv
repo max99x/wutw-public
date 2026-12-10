@@ -7,7 +7,7 @@ aspect,Essence,Essence,"The elemental force used to create Developments in Sites
 hand,Hand,Hand,The current set of Glyphs available to play in a Stage.
 run,Expedition,Expedition,"A full journey to restore a World Shard, made up of multiple Phases."
 companion,Companion,Animal Companions,Animal spirits which can join you during your expeditions and provide unique abilities.
-season,Phase,Phase,"One part of an Expedition, where you establish several Settlements then connect them to the Shard Capital."
+phase,Phase,Phase,"One part of an Expedition, where you establish several Settlements then connect them to the Shard Capital."
 slot_card,Slot,Slotting Glyphs,Using a glyph for its Essence to fill an Essence Slot.
 settler_quest,Settler Quest,Settler Quest,A task offered by a settler that lasts a single expedition and adds a difficulty modifier.
 relic,Relic,Relic,"A symbolic item that grants a special effect during an Expedition, usually acquired from Events or at the end of a Phase."

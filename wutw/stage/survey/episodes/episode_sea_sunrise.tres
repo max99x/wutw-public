@@ -31,7 +31,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("2_83645")
 label = "Admire the view."
 aspects = Array[ExtResource("3_uogi3")]([ExtResource("4_8gllq")])
-aspects_per_season = Array[ExtResource("3_uogi3")]([null])
+aspects_per_phase = Array[ExtResource("3_uogi3")]([null])
 outcome = SubResource("Resource_xv5ry")
 outcome_text = "The surveyors stay for a while to breathe in the briny scent of seaweed and marvel at the divine beauty of the landscape.
 
@@ -46,7 +46,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("2_83645")
 label = "Gather seashells."
 aspects = Array[ExtResource("3_uogi3")]([ExtResource("6_gl1hv"), ExtResource("7_0lvvq")])
-aspects_per_season = Array[ExtResource("3_uogi3")]([null])
+aspects_per_phase = Array[ExtResource("3_uogi3")]([null])
 outcome = SubResource("Resource_3qwgp")
 outcome_text = "The scouts walk along the shoreline as the sun rises.
 
@@ -58,14 +58,14 @@ They take a colorful scallop shell with them as a memento."
 script = ExtResource("12_obnqa")
 bonus_type = ExtResource("11_a6aim")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_kksl2"]
 script = ExtResource("2_83645")
 label = "Climb the rocks."
 aspects = Array[ExtResource("3_uogi3")]([ExtResource("10_r05vt")])
-aspects_per_season = Array[ExtResource("3_uogi3")]([null])
+aspects_per_phase = Array[ExtResource("3_uogi3")]([null])
 outcome = SubResource("Resource_uq2rn")
 outcome_text = "A few of the scouts venture out onto the rocks. It is a dangerous climb, but the view from above is magnificent, revealing a honeycomb of tide pools, teeming with sea life."
 
@@ -73,7 +73,7 @@ outcome_text = "A few of the scouts venture out onto the rocks. It is a dangerou
 script = ExtResource("2_83645")
 label = "Move on."
 aspects = Array[ExtResource("3_uogi3")]([null])
-aspects_per_season = Array[ExtResource("3_uogi3")]([null])
+aspects_per_phase = Array[ExtResource("3_uogi3")]([null])
 outcome_text = "The group decides to continue along their route without stopping."
 
 [sub_resource type="Resource" id="Resource_trtbi"]

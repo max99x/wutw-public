@@ -50,7 +50,7 @@ outcome_text = "Soon after the team takes shelter, several wolves show up. The s
 script = ExtResource("1_fmvhx")
 label = "Construct lean-tos."
 aspects = Array[ExtResource("2_kxd5k")]([ExtResource("7_oc4rf")])
-aspects_per_season = Array[ExtResource("2_kxd5k")]([null])
+aspects_per_phase = Array[ExtResource("2_kxd5k")]([null])
 outcome_text = "Instead of sheltering in what are clearly animal dens, the scouts construct simple lean-tos. Enough to shelter from the rain, even if they won't last much longer."
 
 [sub_resource type="Resource" id="Resource_rvtxy"]
@@ -62,7 +62,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("1_fmvhx")
 label = "Brave the rain."
 aspects = Array[ExtResource("2_kxd5k")]([null])
-aspects_per_season = Array[ExtResource("2_kxd5k")]([null])
+aspects_per_phase = Array[ExtResource("2_kxd5k")]([null])
 outcome = SubResource("Resource_rvtxy")
 outcome_text = "The scouts press on through the miserable weather. At least they are safe from the wildlife."
 

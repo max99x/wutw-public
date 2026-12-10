@@ -50,7 +50,7 @@ script = ExtResource("12_05t41")
 bonus_type = ExtResource("11_b0y82")
 min_count = 30
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_ptldf"]
 script = ExtResource("5_dmlww")
@@ -72,7 +72,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("16_6i2os")
 aspect_type = ExtResource("15_d1kp1")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_nra34"]
 script = ExtResource("5_dmlww")
@@ -89,7 +89,7 @@ They offer a small piece of thread. \"It's strong. Even if it's soft.\""
 script = ExtResource("18_f44cu")
 bonus_type = ExtResource("11_b0y82")
 amount = -20
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ptcwf"]

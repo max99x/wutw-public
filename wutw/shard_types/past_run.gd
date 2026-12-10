@@ -54,9 +54,9 @@ func get_native_shard_display_name() -> String:
 			return tr(shard_name)
 
 func get_population(current_date: int) -> int:
-	const MAX_SEASONS := 50
+	const MAX_PHASES := 50
 
-	var seasons_since_settled := current_date - date_settled
+	var phases_since_settled := current_date - date_settled
 	var total := 0
 
 	# Randomize start.
@@ -64,19 +64,19 @@ func get_population(current_date: int) -> int:
 
 	# Small towns: 300 to 10,000
 	var num_small_towns := mini(run_data.current_stage_index, 6)
-	total += num_small_towns * lerp(100, 6_000, clampf(seasons_since_settled / float(MAX_SEASONS), 0, 1))
+	total += num_small_towns * lerp(100, 6_000, clampf(phases_since_settled / float(MAX_PHASES), 0, 1))
 
 	# Large cities: 500 to 30,000
 	var num_large_cities := maxi(0, run_data.current_stage_index - 6)
-	total += num_large_cities * lerp(300, 10_000, clampf(seasons_since_settled / float(MAX_SEASONS), 0, 1))
+	total += num_large_cities * lerp(300, 10_000, clampf(phases_since_settled / float(MAX_PHASES), 0, 1))
 
 	# Capital
 	if run_data.capital_location.x >= 0:
-		total += lerp(400, 50_000, clampf(seasons_since_settled / float(MAX_SEASONS), 0, 1))
+		total += lerp(400, 50_000, clampf(phases_since_settled / float(MAX_PHASES), 0, 1))
 
 	# Passive decaying increase forever.
-	if seasons_since_settled > MAX_SEASONS:
-		total += ceili(3_251 / pow(1.1, seasons_since_settled - MAX_SEASONS))
+	if phases_since_settled > MAX_PHASES:
+		total += ceili(3_251 / pow(1.1, phases_since_settled - MAX_PHASES))
 
 	# Remove noise.
 	if total > 50_000:

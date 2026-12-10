@@ -35,7 +35,7 @@ script = ExtResource("6_c7ebe")
 bonus_type = ExtResource("5_afu03")
 min_count = 20
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_wwjba"]
 script = ExtResource("2_u0sbo")
@@ -56,7 +56,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_u0sbo")
 label = "Count the birds."
 aspects = Array[ExtResource("3_rfb12")]([ExtResource("7_rs2vb")])
-aspects_per_season = Array[ExtResource("3_rfb12")]([null])
+aspects_per_phase = Array[ExtResource("3_rfb12")]([null])
 outcome = SubResource("Resource_wbt5a")
 outcome_text = "The scouts try to count the birds surrounding them.
 
@@ -73,7 +73,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_u0sbo")
 label = "Listen to their calls."
 aspects = Array[ExtResource("3_rfb12")]([ExtResource("10_7rwri")])
-aspects_per_season = Array[ExtResource("3_rfb12")]([null])
+aspects_per_phase = Array[ExtResource("3_rfb12")]([null])
 outcome = SubResource("Resource_ew2v8")
 outcome_text = "The scouts stay silent, listening to the birds crying over the water.
 
@@ -83,7 +83,7 @@ Their voices seem chaotic at first, but in time they merge into a strangely soot
 script = ExtResource("2_u0sbo")
 label = "Flee."
 aspects = Array[ExtResource("3_rfb12")]([null])
-aspects_per_season = Array[ExtResource("3_rfb12")]([null])
+aspects_per_phase = Array[ExtResource("3_rfb12")]([null])
 outcome_text = "The scouts run away, disoriented by the seemingly endless number of birds erupting from their surroundings."
 
 [resource]

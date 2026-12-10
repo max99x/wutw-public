@@ -12,7 +12,7 @@ var shard_type_affecting_map: ShardType
 # WARNING: These are stored in savegames as int values.
 enum State {
 	INITIAL,
-	SEASON_START,
+	PHASE_START,
 	STAGE_SELECTOR,
 	STAGE,
 	STAGE_END,
@@ -20,7 +20,7 @@ enum State {
 	CAPITAL_PLACEMENT,
 	HARMONIZATION,
 	HARMONIZATION_END,
-	SEASON_END,
+	PHASE_END,
 	RUN_LOST,
 	RUN_WON,
 	STARTER_TUTORIAL,
@@ -30,7 +30,7 @@ enum State {
 }
 var state: State = State.INITIAL
 
-var current_season_index: int = -1
+var current_phase_index: int = -1
 var current_stage_index: int = -1
 var current_settlement_state: SettlementState
 
@@ -118,7 +118,7 @@ static func create(run_config: RunConfig) -> RunData:
 	result.vars.modify_base_value(RunVars.Var.REVEAL_RADIUS_PERCENT, Skill.get_skill_var(Skill.Var.REVEAL_SIZE_BONUS))
 	result.vars.modify_base_value(RunVars.Var.EXTRA_SPOTS, Skill.get_skill_var(Skill.Var.EXTRA_SPOTS))
 	result.deck_cards = run_config.starting_cards.duplicate()
-	result.current_season_index = 0
+	result.current_phase_index = 0
 	result.current_stage_index = 0
 
 	return result
@@ -138,7 +138,7 @@ func encode() -> Dictionary:
 		result['shard_type_affecting_map'] = shard_type_affecting_map.shard_type_id
 
 	result['state'] = state as int
-	result['current_season_index'] = current_season_index
+	result['current_season_index'] = current_phase_index
 	result['current_stage_index'] = current_stage_index
 	if current_settlement_state:
 		result['current_settlement'] = current_settlement_state.encode()
@@ -276,7 +276,7 @@ static func decode(encoded_data: Dictionary) -> RunData:
 		result.shard_type_affecting_map = ShardType.get_shard_type_by_id(shard_type_affecting_map_id)
 
 	result.state = encoded_data['state'] as State
-	result.current_season_index = encoded_data['current_season_index'] as int
+	result.current_phase_index = encoded_data['current_season_index'] as int
 	result.current_stage_index = encoded_data['current_stage_index'] as int
 	if encoded_data.has('current_settlement'):
 		result.current_settlement_state = SettlementState.new()

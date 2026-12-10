@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Skill" format=3 uid="uid://cnx8wr2njwnlb"]
 
-[ext_resource type="Texture2D" uid="uid://budmhc2n1pgwr" path="res://skills/settlement/skill_settlement_spots_per_season.png" id="1_am2jy"]
+[ext_resource type="Texture2D" uid="uid://budmhc2n1pgwr" path="res://skills/settlement/skill_settlement_spots_per_phase.png" id="1_am2jy"]
 [ext_resource type="Resource" uid="uid://cbpom5ccgsarw" path="res://skills/settlement/skill_settlement_root.tres" id="1_l8ext"]
 [ext_resource type="Script" uid="uid://bbk0qffsme200" path="res://skills/skill.gd" id="2_am2jy"]
 [ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="3_3nm4p"]

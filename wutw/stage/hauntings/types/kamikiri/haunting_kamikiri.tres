@@ -15,7 +15,7 @@
 [sub_resource type="Resource" id="Resource_aq72k"]
 script = ExtResource("3_kxvq6")
 base_amount = 3
-extra_amount_per_season = 0
+extra_amount_per_phase = 0
 metadata/_custom_type_script = "uid://c8r1lojo6hfkm"
 
 [sub_resource type="Resource" id="Resource_1rvp7"]

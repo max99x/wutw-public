@@ -31,7 +31,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("9_tqh8e")
 aspect_type = ExtResource("8_o2duw")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_egt2j"]
 script = ExtResource("5_63bxa")
@@ -53,7 +53,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("9_tqh8e")
 aspect_type = ExtResource("12_udmc1")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_4xuhh"]
 script = ExtResource("5_63bxa")
@@ -70,7 +70,7 @@ The old, empty hive is retired."
 script = ExtResource("14_ubto0")
 bonus_type = ExtResource("13_qrvnx")
 amount = 25
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_tuogj"]

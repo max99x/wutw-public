@@ -24,7 +24,7 @@ metadata/_custom_type_script = "uid://c7u2t141hgkj5"
 script = ExtResource("5_7ph2s")
 bonus_type = ExtResource("4_mnkpn")
 amount = 20
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_pa6fy"]
@@ -32,14 +32,14 @@ script = ExtResource("7_66uts")
 bonus_type = ExtResource("6_xom6t")
 min_count = 10
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_ju28k"]
 script = ExtResource("1_bf8tp")
 label = "Cut a straight path."
 requirement = SubResource("Resource_pa6fy")
 aspects = Array[ExtResource("2_a5yqn")]([ExtResource("3_4qsgp")])
-aspects_per_season = Array[ExtResource("2_a5yqn")]([null])
+aspects_per_phase = Array[ExtResource("2_a5yqn")]([null])
 outcome = SubResource("Resource_javtj")
 outcome_text = "The team decides to use brute force. They spend the day cutting a path through the bamboo, leaving ready building materials for the rest of the expedition."
 
@@ -47,14 +47,14 @@ outcome_text = "The team decides to use brute force. They spend the day cutting 
 script = ExtResource("1_bf8tp")
 label = "Navigate by the canopy."
 aspects = Array[ExtResource("2_a5yqn")]([ExtResource("8_12u3x")])
-aspects_per_season = Array[ExtResource("2_a5yqn")]([null])
+aspects_per_phase = Array[ExtResource("2_a5yqn")]([null])
 outcome_text = "By carefully observing which way the stalks lean, the scouts figure out the sunniest direction and manage to find their way out."
 
 [sub_resource type="Resource" id="Resource_ytgis"]
 script = ExtResource("1_bf8tp")
 label = "Backtrack to the edge."
 aspects = Array[ExtResource("2_a5yqn")]([null, null])
-aspects_per_season = Array[ExtResource("2_a5yqn")]([null])
+aspects_per_phase = Array[ExtResource("2_a5yqn")]([null])
 outcome_text = "The team decides to turn back before they get completely lost. It takes a while to find the way out, and they emerge long after the sun has set."
 
 [resource]

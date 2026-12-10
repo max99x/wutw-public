@@ -26,7 +26,7 @@ _is_horizontal = false
 script = ExtResource("7_e1puc")
 bonus_type = ExtResource("6_f83v2")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_hrod0"]
@@ -34,7 +34,7 @@ script = ExtResource("9_mfk5w")
 bonus_type = ExtResource("8_llnj0")
 min_count = 10
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_tt0g2"]
 script = ExtResource("5_t3uxx")
@@ -57,7 +57,7 @@ script = ExtResource("9_mfk5w")
 bonus_type = ExtResource("6_f83v2")
 min_count = 20
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_tr52n"]
 script = ExtResource("5_t3uxx")
@@ -77,7 +77,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("14_dfmc0")
 aspect_type = ExtResource("13_60u4w")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_ua32x"]
 script = ExtResource("5_t3uxx")
@@ -93,7 +93,7 @@ At first the children complain about the responsibility. But soon, they begin co
 script = ExtResource("7_e1puc")
 bonus_type = ExtResource("15_c56uo")
 amount = -15
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_8t6fe"]

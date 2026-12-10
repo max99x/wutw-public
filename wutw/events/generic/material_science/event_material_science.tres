@@ -65,7 +65,7 @@ The scholars quickly find a use for the new alloy: a much more durable replaceme
 script = ExtResource("17_kmc6b")
 bonus_type = ExtResource("16_n7igt")
 amount = 25
-extra_per_season = 25
+extra_per_phase = 25
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_mfxkf"]

@@ -32,7 +32,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_vmpkk")
 label = "Make a palisade."
 aspects = Array[ExtResource("3_j5utr")]([ExtResource("9_f1ydn")])
-aspects_per_season = Array[ExtResource("3_j5utr")]([null])
+aspects_per_phase = Array[ExtResource("3_j5utr")]([null])
 outcome = SubResource("Resource_rtars")
 outcome_text = "The scouts work together to tie driftwood into a makeshift palisade and take shelter behind it.
 
@@ -49,7 +49,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_vmpkk")
 label = "Rush inland."
 aspects = Array[ExtResource("3_j5utr")]([ExtResource("4_y4unl")])
-aspects_per_season = Array[ExtResource("3_j5utr")]([null])
+aspects_per_phase = Array[ExtResource("3_j5utr")]([null])
 outcome = SubResource("Resource_61j28")
 outcome_text = "The scouts abandon their campsite and rush away from the shore.
 
@@ -66,7 +66,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_vmpkk")
 label = "Hide behind a rock."
 aspects = Array[ExtResource("3_j5utr")]([ExtResource("7_4q157")])
-aspects_per_season = Array[ExtResource("3_j5utr")]([null])
+aspects_per_phase = Array[ExtResource("3_j5utr")]([null])
 outcome = SubResource("Resource_8lsgb")
 outcome_text = "The scouts head to the large boulders strewn across the beach and shelter behind the largest one they can find. 
 

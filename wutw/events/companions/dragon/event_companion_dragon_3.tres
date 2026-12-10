@@ -73,7 +73,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("14_h1qxu")
 aspect_type = ExtResource("13_74bv8")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_fhxjv"]
 script = ExtResource("7_rtwii")
@@ -95,7 +95,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("14_h1qxu")
 aspect_type = ExtResource("17_6lqfp")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_w1xlo"]
 script = ExtResource("7_rtwii")
@@ -112,7 +112,7 @@ After a day of attempts, they give up and decide to leave the cave unexplored."
 script = ExtResource("19_l0uj2")
 bonus_type = ExtResource("18_ycv7f")
 amount = -15
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_qrom4"]

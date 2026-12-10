@@ -8,6 +8,6 @@
 script = ExtResource("1_gkq4g")
 term_id = "capital"
 term_name = "Shard Capital"
-markedup_description = "A central hub that shares <term_lower:bonus>s with <term_lower:connect_settlement>ed <term_lower:settlement>s, growing stronger as more are linked. Its state carries over between <term_lower:season>s."
+markedup_description = "A central hub that shares <term_lower:bonus>s with <term_lower:connect_settlement>ed <term_lower:settlement>s, growing stronger as more are linked. Its state carries over between <term_lower:phase>s."
 term_categories = Array[ExtResource("2_lwqrd")]([ExtResource("3_gkq4g")])
 metadata/_custom_type_script = "uid://cwbqi1cl8ukh"

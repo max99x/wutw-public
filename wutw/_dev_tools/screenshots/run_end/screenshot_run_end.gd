@@ -58,7 +58,7 @@ func _ready() -> void:
 	_run.get_map().set_map_object_location(_run._current_capital, _run._current_capital.map_location)
 	await _run._current_capital.reveal()
 	_run.get_map().clear_all_fow()
-	_run._data.current_season_index = 1
+	_run._data.current_phase_index = 1
 	_run._data.current_stage_index = 9
 	_run._data.newly_seen_cards.append_array(custom_cards)
 	_run._data.newly_seen_event_outcomes.append(load('res://events/generic/tea_ceremony/event_tea_ceremony_1.tres'))

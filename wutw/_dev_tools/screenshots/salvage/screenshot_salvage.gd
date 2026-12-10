@@ -39,7 +39,7 @@ func _ready() -> void:
 	add_bonus('knowledge', 80)
 	add_bonus('beauty', 80)
 	_run.get_map().clear_all_fow()
-	_run.set_state(RunData.State.SEASON_END)
+	_run.set_state(RunData.State.PHASE_END)
 
 	await get_tree().create_timer(2).timeout
 

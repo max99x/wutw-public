@@ -25,14 +25,14 @@ _is_horizontal = true
 script = ExtResource("6_v53mj")
 bonus_type = ExtResource("5_3w21n")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_e0awx"]
 script = ExtResource("2_ub7bw")
 label = "Dive in after her."
 aspects = Array[ExtResource("3_kpvou")]([ExtResource("4_wpoju")])
-aspects_per_season = Array[ExtResource("3_kpvou")]([null])
+aspects_per_phase = Array[ExtResource("3_kpvou")]([null])
 outcome = SubResource("Resource_7fqu2")
 outcome_text = "The strongest swimmer jumps into the lake and helps guide her to shore.
 
@@ -42,14 +42,14 @@ As they wade through the mud, they discover a large cluster of edible lotus root
 script = ExtResource("6_v53mj")
 bonus_type = ExtResource("8_3p7a5")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_11shq"]
 script = ExtResource("2_ub7bw")
 label = "Offer her a bamboo pole."
 aspects = Array[ExtResource("3_kpvou")]([ExtResource("7_s3ilw")])
-aspects_per_season = Array[ExtResource("3_kpvou")]([null])
+aspects_per_phase = Array[ExtResource("3_kpvou")]([null])
 outcome = SubResource("Resource_e8sa8")
 outcome_text = "One of the surveyors extends her pole to the struggling woman.
 
@@ -64,7 +64,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_ub7bw")
 label = "Try to calm her."
 aspects = Array[ExtResource("3_kpvou")]([ExtResource("9_ntqf7")])
-aspects_per_season = Array[ExtResource("3_kpvou")]([null])
+aspects_per_phase = Array[ExtResource("3_kpvou")]([null])
 outcome = SubResource("Resource_e48wx")
 outcome_text = "One of the group members speaks calmly to the drowning woman.
 
@@ -76,7 +76,7 @@ They are able to rescue her, and she learns a valuable new skill."
 script = ExtResource("6_v53mj")
 bonus_type = ExtResource("5_3w21n")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_t36ua"]

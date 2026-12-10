@@ -81,7 +81,7 @@ metadata/_custom_type_script = "uid://cbnw4a13y5x8c"
 script = ExtResource("2_a1k6a")
 label = "Examine the main chamber."
 aspects = Array[ExtResource("3_eepx8")]([ExtResource("4_vjbfp"), null])
-aspects_per_season = Array[ExtResource("3_eepx8")]([null])
+aspects_per_phase = Array[ExtResource("3_eepx8")]([null])
 outcome = SubResource("Resource_fe1tt")
 outcome_text = "The scouts spread out, searching the main chamber.
 
@@ -123,14 +123,14 @@ script = ExtResource("21_ewfb4")
 bonus_type = ExtResource("20_xwqsy")
 min_count = 20
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_ra1er"]
 script = ExtResource("2_a1k6a")
 label = "Delve deep into the cave."
 requirement = SubResource("Resource_se7l4")
 aspects = Array[ExtResource("3_eepx8")]([ExtResource("14_k53br"), ExtResource("15_h3xrp")])
-aspects_per_season = Array[ExtResource("3_eepx8")]([null])
+aspects_per_phase = Array[ExtResource("3_eepx8")]([null])
 outcome = SubResource("Resource_pc2tf")
 outcome_text = "The survey team ties a rope to a nearby rock and slowly descends into the depths.
 

@@ -33,7 +33,7 @@ script = ExtResource("9_b1p0l")
 bonus_type = ExtResource("8_i4prx")
 min_count = 25
 max_count = -1
-extra_per_season = 15
+extra_per_phase = 15
 
 [sub_resource type="Resource" id="Resource_2myy3"]
 script = ExtResource("5_psq4f")
@@ -55,7 +55,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("12_5xpuw")
 aspect_type = ExtResource("11_n1pn6")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_3sdrw"]
 script = ExtResource("5_psq4f")
@@ -77,7 +77,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("12_5xpuw")
 aspect_type = ExtResource("14_i3ksn")
 min_count = 4
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_kojkx"]
 script = ExtResource("5_psq4f")
@@ -94,7 +94,7 @@ The town council gives the millers small wooden tokens to cover the lost grain, 
 script = ExtResource("16_8m2b8")
 bonus_type = ExtResource("15_jl6ni")
 amount = -20
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_xh6l0"]

@@ -24,14 +24,14 @@ _is_horizontal = false
 script = ExtResource("6_h8be5")
 bonus_type = ExtResource("5_0q77i")
 amount = 20
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_1ut1l"]
 script = ExtResource("2_im846")
 label = "Follow the pessimist."
 aspects = Array[ExtResource("3_msq25")]([ExtResource("4_af3mt")])
-aspects_per_season = Array[ExtResource("3_msq25")]([null])
+aspects_per_phase = Array[ExtResource("3_msq25")]([null])
 outcome = SubResource("Resource_g4awi")
 outcome_text = "\"I don't expect we'll all arrive in one piece,\" the scout says glumly. Still, he traces the tree's roots and finds a narrow ridge of solid ground beneath the water.
 
@@ -41,14 +41,14 @@ He predicts lost sandals, unfriendly wildlife, and death, but the group follows 
 script = ExtResource("6_h8be5")
 bonus_type = ExtResource("8_b0ooa")
 amount = -20
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_5myv4"]
 script = ExtResource("2_im846")
 label = "Challenge the pessimist."
 aspects = Array[ExtResource("3_msq25")]([ExtResource("7_y7170")])
-aspects_per_season = Array[ExtResource("3_msq25")]([null])
+aspects_per_phase = Array[ExtResource("3_msq25")]([null])
 outcome = SubResource("Resource_aaood")
 outcome_text = "Exhausted by the gloomy surveyor's constant predictions of disaster, the group demands he prove he knows where he is going.
 
@@ -59,14 +59,14 @@ The resulting argument takes up the rest of the day.
 script = ExtResource("6_h8be5")
 bonus_type = ExtResource("10_6nxbm")
 amount = 15
-extra_per_season = 25
+extra_per_phase = 25
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_vhj8x"]
 script = ExtResource("2_im846")
 label = "Camp by the tree."
 aspects = Array[ExtResource("3_msq25")]([ExtResource("9_pdwl5")])
-aspects_per_season = Array[ExtResource("3_msq25")]([null])
+aspects_per_phase = Array[ExtResource("3_msq25")]([null])
 outcome = SubResource("Resource_clmkt")
 outcome_text = "The group decides that they are too tired to continue. The gloomy scout grumbles that they will probably drown in their sleep, but then digs drainage ditches around the camp and stays up all night to watch for rising water.
 
@@ -81,7 +81,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("2_im846")
 label = "Ignore the pessimist."
 aspects = Array[ExtResource("3_msq25")]([null])
-aspects_per_season = Array[ExtResource("3_msq25")]([null])
+aspects_per_phase = Array[ExtResource("3_msq25")]([null])
 outcome = SubResource("Resource_x1ga2")
 outcome_text = "The group decides to ignore the gloomy man's grumbling. They take the tree as a sign of drier land nearby. They rush ahead towards the next tree, letting their glum teammate trail behind.
 

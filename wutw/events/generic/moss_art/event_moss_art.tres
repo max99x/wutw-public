@@ -31,7 +31,7 @@ script = ExtResource("8_84vme")
 bonus_type = ExtResource("7_fb82t")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_l87xm"]
 script = ExtResource("5_acqq1")
@@ -50,14 +50,14 @@ They laugh so hard their baskets begin to sway."
 script = ExtResource("9_pfjmg")
 bonus_type = ExtResource("7_fb82t")
 amount = 20
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_l2j2w"]
 script = ExtResource("11_aspx6")
 aspect_type = ExtResource("10_4241g")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_x6rnd"]
 script = ExtResource("5_acqq1")
@@ -79,7 +79,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("11_aspx6")
 aspect_type = ExtResource("14_40lpe")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_weh2w"]
 script = ExtResource("5_acqq1")
@@ -96,7 +96,7 @@ When they consult the local priestess, she confirms their guess. The dragon repr
 script = ExtResource("9_pfjmg")
 bonus_type = ExtResource("7_fb82t")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_avonx"]

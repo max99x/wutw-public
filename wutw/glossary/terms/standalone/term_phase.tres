@@ -1,11 +1,11 @@
-[gd_resource type="Resource" script_class="StandaloneTerm" load_steps=3 format=3 uid="uid://cn1my1mtnsuno"]
+[gd_resource type="Resource" script_class="StandaloneTerm" format=3 uid="uid://cn1my1mtnsuno"]
 
 [ext_resource type="Script" uid="uid://cwbqi1cl8ukh" path="res://glossary/terms/standalone_term.gd" id="1_6n4kd"]
 [ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="2_f70fe"]
 
 [resource]
 script = ExtResource("1_6n4kd")
-term_id = "season"
+term_id = "phase"
 term_name = "Phase"
 markedup_description = "One part of an <term:run>, where you establish several <term:settlement>s then <term_lower:connect_settlement> them to the <term:capital>."
 priority = -3

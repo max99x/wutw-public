@@ -16,7 +16,7 @@ static var STAGE_END_SCENE := AsyncLoadedResource.new('res://stage/stage_end.tsc
 static var CARD_REWARD_SCENE := AsyncLoadedResource.new('res://stage/card_reward_choice.tscn', false, AsyncLoadedResource.LoadPhase.LIKELY)
 static var CAPITAL_SCENE := AsyncLoadedResource.new('res://map/capital.tscn')
 static var HARMONIZATION_END_SCENE := AsyncLoadedResource.new('res://harmonization/end/harmonization_end.tscn', false, AsyncLoadedResource.LoadPhase.LIKELY)
-static var SEASON_END_SCENE := AsyncLoadedResource.new('res://seasons/season_end.tscn', false, AsyncLoadedResource.LoadPhase.LIKELY)
+static var PHASE_END_SCENE := AsyncLoadedResource.new('res://phases/phase_end.tscn', false, AsyncLoadedResource.LoadPhase.LIKELY)
 static var RUN_END_SCENE := AsyncLoadedResource.new('res://run/run_end/run_end.tscn', false, AsyncLoadedResource.LoadPhase.LIKELY)
 static var EVENT_SCENE := AsyncLoadedResource.new('res://events/system/scenes/event_scene.tscn', false, AsyncLoadedResource.LoadPhase.LIKELY)
 static var SETTLEMENT_SCENE := AsyncLoadedResource.new('res://map/settlement.tscn')
@@ -79,8 +79,8 @@ func _exit_tree() -> void:
 
 ## Getters & Setters
 
-func get_current_season_index() -> int:
-	return _data.current_season_index
+func get_current_phase_index() -> int:
+	return _data.current_phase_index
 
 func get_current_stage() -> Stage:
 	return _current_scene as Stage
@@ -459,7 +459,7 @@ func _start_new_data() -> void:
 	if GlobalSaveGame.get_main_quest_progress() <= SaveGame.MainQuestProgress.P100_STARTED_RELIGION:
 		set_state(RunData.State.STARTER_TUTORIAL)
 	else:
-		set_state(RunData.State.SEASON_START)
+		set_state(RunData.State.PHASE_START)
 
 func _resume_from_data(resumed_data: RunData) -> void:
 	Utils.ensure(not run_config)
@@ -547,8 +547,8 @@ func _transition_to_state(new_state: RunData.State) -> void:
 			assert(false)
 		RunData.State.STARTER_TUTORIAL:
 			_transition_starter_tutorial()
-		RunData.State.SEASON_START:
-			_transition_season_start()
+		RunData.State.PHASE_START:
+			_transition_phase_start()
 		RunData.State.STAGE_SELECTOR:
 			_transition_stage_selector()
 		RunData.State.STAGE:
@@ -569,8 +569,8 @@ func _transition_to_state(new_state: RunData.State) -> void:
 			_transition_harmonization()
 		RunData.State.HARMONIZATION_END:
 			_transition_harmonization_end()
-		RunData.State.SEASON_END:
-			_transition_season_end()
+		RunData.State.PHASE_END:
+			_transition_phase_end()
 		RunData.State.RUN_LOST:
 			_transition_run_lost()
 		RunData.State.RUN_WON:
@@ -587,12 +587,12 @@ func _transition_starter_tutorial() -> void:
 	)
 	_set_current_scene(stage, UI.Layer.GAME)
 
-func _transition_season_start() -> void:
-	if _data.current_season_index == 0 and GlobalSaveGame.get_starting_relic():
+func _transition_phase_start() -> void:
+	if _data.current_phase_index == 0 and GlobalSaveGame.get_starting_relic():
 		add_relic(GlobalSaveGame.get_starting_relic())
 		_relics_gained_this_stage.clear()
 		set_state(RunData.State.STAGE_SELECTOR)
-	elif _data.current_season_index == 0 and Skill.get_skill_var(Skill.Var.RANDOM_STARTING_RELIC):
+	elif _data.current_phase_index == 0 and Skill.get_skill_var(Skill.Var.RANDOM_STARTING_RELIC):
 		var relic_selector := RELIC_SELECTOR_SCENE.instantiate_loaded_scene() as RelicSelector
 		var allow_uncommon := Skill.get_skill_var(Skill.Var.UNCOMMON_STARTING_RELIC) > 0
 		for relic in GlobalSaveGame.get_seen_relics():
@@ -700,7 +700,7 @@ func _transition_stage_card_reward() -> void:
 		else:
 			_data.current_stage_index += 1
 			_data.shops_used_this_round.clear()
-			if _data.current_stage_index == scaling.stages_per_season * (1 + _data.current_season_index):
+			if _data.current_stage_index == scaling.stages_per_phase * (1 + _data.current_phase_index):
 				set_state(RunData.State.CAPITAL_PLACEMENT)
 			elif Skill.get_skill_var(Skill.Var.SURVEYS) and _data.current_stage_index % scaling.stages_before_survey == 0:
 				set_state(RunData.State.SURVEY_SELECTOR)
@@ -779,20 +779,20 @@ func _transition_harmonization() -> void:
 
 func _transition_harmonization_end() -> void:
 	var harmonization_end: HarmonizationEnd = HARMONIZATION_END_SCENE.instantiate_loaded_scene()
-	harmonization_end.finished.connect(func() -> void: set_state(RunData.State.SEASON_END))
+	harmonization_end.finished.connect(func() -> void: set_state(RunData.State.PHASE_END))
 	_set_current_scene(harmonization_end, UI.Layer.STATE_MENU)
 	signals.harmonization_finished.emit()
 	signals.stage_finished.emit()
 
-func _transition_season_end() -> void:
-	var season_end: SeasonEnd = SEASON_END_SCENE.instantiate_loaded_scene()
-	season_end.finished.connect(func() -> void:
-		_data.current_season_index += 1
+func _transition_phase_end() -> void:
+	var phase_end: PhaseEnd = PHASE_END_SCENE.instantiate_loaded_scene()
+	phase_end.finished.connect(func() -> void:
+		_data.current_phase_index += 1
 		_relics_gained_this_stage.clear()
 		GlobalSaveGame.increment_date()
-		set_state(RunData.State.SEASON_START)
+		set_state(RunData.State.PHASE_START)
 	)
-	_set_current_scene(season_end, UI.Layer.STATE_MENU)
+	_set_current_scene(phase_end, UI.Layer.STATE_MENU)
 
 func _transition_run_lost() -> void:
 	_data.current_settlement_state = null
@@ -820,7 +820,7 @@ func _create_stage_goal() -> StageGoal:
 		# Special case: avoid 3-type requirements before the player has learned the game.
 		num_types = mini(num_types, 2)
 	var bonus_types: Array[BonusType]
-	if get_current_season_index() == 0 and stage_index == 0 and not _rerolled_goals:
+	if get_current_phase_index() == 0 and stage_index == 0 and not _rerolled_goals:
 		# Special case: guarantee that the initial goal is satisfiable.
 		var starting_spot_type := get_map().get_spot_types_at_position(
 				get_map().generated_map.starting_point,

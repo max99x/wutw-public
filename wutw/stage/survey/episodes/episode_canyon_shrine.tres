@@ -34,14 +34,14 @@ script = ExtResource("8_guukh")
 bonus_type = ExtResource("7_xq1fg")
 min_count = 15
 max_count = -1
-extra_per_season = 25
+extra_per_phase = 25
 
 [sub_resource type="Resource" id="Resource_yhywf"]
 script = ExtResource("2_7e5qk")
 label = "Search the shrine."
 requirement = SubResource("Resource_657jf")
 aspects = Array[ExtResource("3_bd3k0")]([ExtResource("4_ansb6")])
-aspects_per_season = Array[ExtResource("3_bd3k0")]([null])
+aspects_per_phase = Array[ExtResource("3_bd3k0")]([null])
 outcome = SubResource("Resource_ryrc3")
 outcome_text = "Inside the shrine the scouts find a collection of animal masks hanging on the walls. The best preserved one appears to be carved to resemble a boar's face.
 
@@ -58,7 +58,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_7e5qk")
 label = "Investigate surroundings."
 aspects = Array[ExtResource("3_bd3k0")]([ExtResource("9_8h5b3")])
-aspects_per_season = Array[ExtResource("3_bd3k0")]([null])
+aspects_per_phase = Array[ExtResource("3_bd3k0")]([null])
 outcome = SubResource("Resource_r7eoy")
 outcome_text = "Eager to explore, a scout walks beyond the shrine, his foot stepping on a pinecone with a loud crunch.
 
@@ -72,7 +72,7 @@ metadata/_custom_type_script = "uid://foju0o4i75rv"
 script = ExtResource("2_7e5qk")
 label = "Leave an offering."
 aspects = Array[ExtResource("3_bd3k0")]([ExtResource("12_87kip")])
-aspects_per_season = Array[ExtResource("3_bd3k0")]([null])
+aspects_per_phase = Array[ExtResource("3_bd3k0")]([null])
 outcome = SubResource("Resource_j4s6g")
 outcome_text = "A nun among the surveyors makes a crude altar out of the nearby pinecones.
 
@@ -90,7 +90,7 @@ metadata/_custom_type_script = "uid://dadces6knf8fj"
 script = ExtResource("2_7e5qk")
 label = "Admire the scenery."
 aspects = Array[ExtResource("3_bd3k0")]([null])
-aspects_per_season = Array[ExtResource("3_bd3k0")]([null])
+aspects_per_phase = Array[ExtResource("3_bd3k0")]([null])
 outcome = SubResource("Resource_jjak6")
 outcome_text = "Exhausted from the steep climb, the surveyors bow before the shrine.
 

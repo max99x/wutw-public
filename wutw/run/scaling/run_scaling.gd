@@ -5,9 +5,9 @@ extends Resource
 @export_group('Challenges')
 @export var stage_goal_amounts: Curve
 @export var capital_bonus_req_per_settlement: int = 10
-@export var first_season_with_double_lacks: int = 2
-@export var first_season_with_settlement_hauntings: int = 2
-@export var stages_per_season: int = 6
+@export var first_phase_with_double_lacks: int = 2
+@export var first_phase_with_settlement_hauntings: int = 2
+@export var stages_per_phase: int = 6
 @export var haunting_standalone_probability: float = 0.33
 @export var haunting_base_probability: float = 0.15
 @export var haunting_variance: float = 0.7
@@ -23,7 +23,7 @@ extends Resource
 @export var insights_harmonization_multilier: int = 10
 @export var max_insights_from_excess: int = 20
 @export var early_exit_insights_bonus: float = 0.25
-@export var season_relic_reward_pool: Array[Relic]
+@export var phase_relic_reward_pool: Array[Relic]
 
 @export_group('Size')
 @export var settlement_radius: Curve
@@ -38,9 +38,9 @@ extends Resource
 
 func get_num_stage_spots(stage_index: int) -> int:
 	@warning_ignore('integer_division')
-	var season_index := stage_index / stages_per_season
+	var phase_index := stage_index / stages_per_phase
 	var count := base_stage_spot_count
-	count += season_index * Skill.get_skill_var(Skill.Var.SPOTS_PER_SEASON)
+	count += phase_index * Skill.get_skill_var(Skill.Var.SPOTS_PER_PHASE)
 	return count
 
 func get_stage_goal_amount(stage_index: int) -> int:
@@ -60,8 +60,8 @@ func get_num_stage_goals(stage_index: int, rng: RandomState) -> int:
 		weights = [0.1, 0.4, 0.4, 0.1]
 	return rng.pick_weighted_array(weights)[0] + 1
 
-func get_capital_bonus_req(season_index: int) -> int:
-	return (1 + season_index) * stages_per_season * capital_bonus_req_per_settlement
+func get_capital_bonus_req(phase_index: int) -> int:
+	return (1 + phase_index) * stages_per_phase * capital_bonus_req_per_settlement
 
 func get_card_tier_weights(stage_index: int) -> Array[float]:
 	var result: Array[float]
@@ -72,8 +72,8 @@ func get_card_tier_weights(stage_index: int) -> Array[float]:
 func get_rewarded_insights_for_stage(stage_index: int) -> int:
 	return _sample_int(insights_per_stage, stage_index)
 
-func get_rewarded_insights_for_harmonization(season_index: int) -> int:
-	return get_rewarded_insights_for_stage((1 + season_index) * stages_per_season) * insights_harmonization_multilier
+func get_rewarded_insights_for_harmonization(phase_index: int) -> int:
+	return get_rewarded_insights_for_stage((1 + phase_index) * stages_per_phase) * insights_harmonization_multilier
 
 func get_early_exit_insights_bonus(base_insights: int) -> int:
 	return roundi(base_insights * early_exit_insights_bonus)

@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qleekokspww4"
-path.s3tc="res://.godot/imported/threadbound_bundle.png-77b63fc823ab8ab813a27036781ed2cf.s3tc.ctex"
-path.etc2="res://.godot/imported/threadbound_bundle.png-77b63fc823ab8ab813a27036781ed2cf.etc2.ctex"
+uid="uid://cec2eju4dker6"
+path.s3tc="res://.godot/imported/field_scroll.png-4c5469561d2fe19cfb5aaab3a66bd942.s3tc.ctex"
+path.etc2="res://.godot/imported/field_scroll.png-4c5469561d2fe19cfb5aaab3a66bd942.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://relics/season_reward/threadbound_bundle/threadbound_bundle.png"
-dest_files=["res://.godot/imported/threadbound_bundle.png-77b63fc823ab8ab813a27036781ed2cf.s3tc.ctex", "res://.godot/imported/threadbound_bundle.png-77b63fc823ab8ab813a27036781ed2cf.etc2.ctex"]
+source_file="res://relics/phase_reward/field_scroll/field_scroll.png"
+dest_files=["res://.godot/imported/field_scroll.png-4c5469561d2fe19cfb5aaab3a66bd942.s3tc.ctex", "res://.godot/imported/field_scroll.png-4c5469561d2fe19cfb5aaab3a66bd942.etc2.ctex"]
 
 [params]
 

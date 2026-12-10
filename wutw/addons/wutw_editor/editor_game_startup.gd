@@ -64,9 +64,9 @@ func _apply_from_file(config: EditorGameStartupConfig) -> void:
 	(%CheckBox_MainQuest as CheckBox).button_pressed = config.main_quest_state >= 0
 	if config.main_quest_state >= 0:
 		(%DropDown_MainQuest as OptionButton).selected = _main_quest_states.find(config.main_quest_state)
-	(%CheckBox_StagesPerSeason as CheckBox).button_pressed = config.stages_per_season >= 0
-	if config.stages_per_season >= 0:
-		(%Slider_StagesPerSeason as HSlider).value = config.stages_per_season
+	(%CheckBox_StagesPerPhase as CheckBox).button_pressed = config.stages_per_phase >= 0
+	if config.stages_per_phase >= 0:
+		(%Slider_StagesPerPhase as HSlider).value = config.stages_per_phase
 	(%CheckBox_StagesBeforeSurvey as CheckBox).button_pressed = config.stages_before_survey >= 0
 	if config.stages_before_survey >= 0:
 		(%Slider_StagesBeforeSurvey as HSlider).value = config.stages_before_survey
@@ -103,10 +103,10 @@ func _save_to_file() -> void:
 	else:
 		config.main_quest_state = -1
 
-	if (%CheckBox_StagesPerSeason as CheckBox).button_pressed:
-		config.stages_per_season = (%Slider_StagesPerSeason as HSlider).value
+	if (%CheckBox_StagesPerPhase as CheckBox).button_pressed:
+		config.stages_per_phase = (%Slider_StagesPerPhase as HSlider).value
 	else:
-		config.stages_per_season = -1
+		config.stages_per_phase = -1
 
 	if (%CheckBox_StagesBeforeSurvey as CheckBox).button_pressed:
 		config.stages_before_survey = (%Slider_StagesBeforeSurvey as HSlider).value
@@ -152,7 +152,7 @@ func _save_to_file() -> void:
 
 func _update_ui() -> void:
 	(%DropDown_MainQuest as OptionButton).disabled = not (%CheckBox_MainQuest as CheckBox).button_pressed
-	(%Slider_StagesPerSeason as HSlider).editable = (%CheckBox_StagesPerSeason as CheckBox).button_pressed
+	(%Slider_StagesPerPhase as HSlider).editable = (%CheckBox_StagesPerPhase as CheckBox).button_pressed
 	(%Slider_StagesBeforeSurvey as HSlider).editable = (%CheckBox_StagesBeforeSurvey as CheckBox).button_pressed
 	(%Slider_HauntingChance as HSlider).editable = (%CheckBox_HauntingChance as CheckBox).button_pressed
 	(%DropDown_Companion as OptionButton).disabled = not (%CheckBox_Companion as CheckBox).button_pressed
@@ -172,8 +172,8 @@ func _update_ui() -> void:
 		for i in range(8, get_child_count()):
 			get_child(i).visible = _states[(%DropDown_State as OptionButton).selected] != Main.State.MAIN_MENU
 		if _states[(%DropDown_State as OptionButton).selected] != Main.State.RUN:
-			%Label_StagesPerSeason.visible = false
-			%HBox_StagesPerSeason.visible = false
+			%Label_StagesPerPhase.visible = false
+			%HBox_StagesPerPhase.visible = false
 			%Label_StagesBeforeSurvey.visible = false
 			%HBox_StagesBeforeSurvey.visible = false
 			%Label_HauntingChance.visible = false
@@ -201,7 +201,7 @@ func _on_button_reset_pressed() -> void:
 	config.use_temporary_savegame = false
 	config.start_state = Main.State.MAIN_MENU
 	config.main_quest_state = -1
-	config.stages_per_season = -1
+	config.stages_per_phase = -1
 	config.haunting_probability = -1
 	config.companion = null
 	config.run_seed = -1

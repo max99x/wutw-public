@@ -30,7 +30,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_qjdoq")
 label = "Plug the hole."
 aspects = Array[ExtResource("3_ujufw")]([ExtResource("4_hqwjx")])
-aspects_per_season = Array[ExtResource("3_ujufw")]([null])
+aspects_per_phase = Array[ExtResource("3_ujufw")]([null])
 outcome = SubResource("Resource_syyab")
 outcome_text = "One of the scouts reacts quickly, shedding his robe and wedging the cloth into the hole.
 
@@ -40,14 +40,14 @@ This keeps the boat afloat long enough to reach the shore, where the rest of the
 script = ExtResource("9_5lvs5")
 bonus_type = ExtResource("8_1iibb")
 amount = -15
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_vfm8x"]
 script = ExtResource("2_qjdoq")
 label = "Get into another boat."
 aspects = Array[ExtResource("3_ujufw")]([ExtResource("7_gyu6d")])
-aspects_per_season = Array[ExtResource("3_ujufw")]([null])
+aspects_per_phase = Array[ExtResource("3_ujufw")]([null])
 outcome = SubResource("Resource_c2r7g")
 outcome_text = "The scouts call to their teammates in the nearest boat, who row over as quickly as they can. They all crowd into one boat, which becomes dangerously weighed down by the extra passengers.
 
@@ -62,7 +62,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("2_qjdoq")
 label = "Row to land."
 aspects = Array[ExtResource("3_ujufw")]([ExtResource("10_cdp5i")])
-aspects_per_season = Array[ExtResource("3_ujufw")]([null])
+aspects_per_phase = Array[ExtResource("3_ujufw")]([null])
 outcome = SubResource("Resource_0l1ne")
 outcome_text = "The scouts quickly row to a nearby clump of thickly growing reeds. They disembark just as the boat finally sinks.
 
@@ -77,7 +77,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_qjdoq")
 label = "Abandon the boat."
 aspects = Array[ExtResource("3_ujufw")]([null])
-aspects_per_season = Array[ExtResource("3_ujufw")]([null])
+aspects_per_phase = Array[ExtResource("3_ujufw")]([null])
 outcome = SubResource("Resource_6brqd")
 outcome_text = "The scouts jump overboard, scattering in all directions.
 

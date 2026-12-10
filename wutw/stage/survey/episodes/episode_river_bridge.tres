@@ -32,7 +32,7 @@ _is_horizontal = false
 script = ExtResource("8_dm0x0")
 bonus_type = ExtResource("7_pr7wr")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_j5utr"]
@@ -49,7 +49,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("2_eh2mk")
 label = "Repair the bridge."
 aspects = Array[ExtResource("3_b4ftu")]([ExtResource("4_08br5")])
-aspects_per_season = Array[ExtResource("3_b4ftu")]([null])
+aspects_per_phase = Array[ExtResource("3_b4ftu")]([null])
 outcome = SubResource("Resource_2vyxr")
 outcome_text = "The group sets out to fix the crumbling beams.
 
@@ -61,7 +61,7 @@ The scouts take pride in having helped preserve the work of the unknown builders
 script = ExtResource("8_dm0x0")
 bonus_type = ExtResource("12_vbtu7")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_4q157"]
@@ -94,7 +94,7 @@ metadata/_custom_type_script = "uid://cbnw4a13y5x8c"
 script = ExtResource("2_eh2mk")
 label = "Cross it."
 aspects = Array[ExtResource("3_b4ftu")]([ExtResource("10_6dres")])
-aspects_per_season = Array[ExtResource("3_b4ftu")]([null])
+aspects_per_phase = Array[ExtResource("3_b4ftu")]([null])
 outcome = SubResource("Resource_y4unl")
 outcome_text = "The surveyors attempt to cross the bridge, testing each board carefully before stepping down.
 
@@ -112,7 +112,7 @@ script = ExtResource("18_xq1kt")
 bonus_type = ExtResource("17_qewmg")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_csivo"]
 script = ExtResource("2_eh2mk")
@@ -130,7 +130,7 @@ Another sketches the weathered beams and moss in detail."
 script = ExtResource("2_eh2mk")
 label = "Leave it undisturbed. "
 aspects = Array[ExtResource("3_b4ftu")]([null])
-aspects_per_season = Array[ExtResource("3_b4ftu")]([null])
+aspects_per_phase = Array[ExtResource("3_b4ftu")]([null])
 outcome_text = "The group pauses by the bridge, appreciating the beautiful artisanship and unwilling to risk damaging it."
 
 [resource]

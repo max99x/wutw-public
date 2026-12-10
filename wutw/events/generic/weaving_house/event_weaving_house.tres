@@ -3,7 +3,7 @@
 [ext_resource type="Resource" uid="uid://cfb354e7i6h13" path="res://stage/spots/building_small/upgrade_building_small_3_weaver.tres" id="1_i6iik"]
 [ext_resource type="Script" uid="uid://pyad6w22lri1" path="res://events/system/requirements/event_requirement.gd" id="2_emydf"]
 [ext_resource type="Script" uid="uid://c50bhh4sr0g8o" path="res://events/system/requirements/event_requirement_main_quest_progress.gd" id="3_fxetd"]
-[ext_resource type="Script" uid="uid://b87xjo1pfiqcm" path="res://events/system/requirements/event_requirement_season.gd" id="4_8ckd3"]
+[ext_resource type="Script" uid="uid://b87xjo1pfiqcm" path="res://events/system/requirements/event_requirement_phase.gd" id="4_8ckd3"]
 [ext_resource type="Script" uid="uid://15prcev7a3ta" path="res://events/system/requirements/event_requirement_all.gd" id="5_sntp0"]
 [ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="6_ovtbf"]
 [ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="7_ocbfa"]
@@ -45,14 +45,14 @@ _is_horizontal = false
 script = ExtResource("13_iyivt")
 bonus_type = ExtResource("12_0sad8")
 amount = 25
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_yo5sm"]
 script = ExtResource("13_iyivt")
 bonus_type = ExtResource("14_bppvs")
 amount = 15
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_5syih"]
@@ -64,7 +64,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("16_55a32")
 aspect_type = ExtResource("15_s1e1l")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_ciwob"]
 script = ExtResource("9_et50i")
@@ -86,7 +86,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("16_55a32")
 aspect_type = ExtResource("19_fipn2")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_2myy3"]
 script = ExtResource("9_et50i")

@@ -1,7 +1,7 @@
 class_name CompanionRecipe_Tai
 extends CompanionRecipe
 
-const AMOUNT_PER_SEASON := 5
+const AMOUNT_PER_PHASE := 5
 
 static var ASPECT_SLOT_SCENE := AsyncLoadedResource.new('res://aspects/slot/aspect_slot.tscn')
 
@@ -34,7 +34,7 @@ func get_aspect_slots() -> Array[AspectSlot]:
 	return result
 
 func _make_tooltip_text() -> String:
-	var amount := AMOUNT_PER_SEASON * (Utils.get_active_run().get_current_season_index() + 1)
+	var amount := AMOUNT_PER_PHASE * (Utils.get_active_run().get_current_phase_index() + 1)
 	var description := tr('Satisfy %d points of a random <term_lower:stage_goal>.') % amount
 	var companion_resource := _get_companion()
 	return (tr('<header_font_size>[b]%s <term:companion> Ability[/b][/font_size]\n%s') %
@@ -60,7 +60,7 @@ func _on_all_slots_filled() -> void:
 		var bonus_types: Array[BonusType]
 		var remaining_reqs := stage.get_remaining_requirements()
 		bonus_types.append(stage.get_card_deck().get_random_state().pick(remaining_reqs.keys()))
-		var points := AMOUNT_PER_SEASON * (run.get_current_season_index() + 1)
+		var points := AMOUNT_PER_PHASE * (run.get_current_phase_index() + 1)
 
 		for bonus_type in bonus_types:
 			var clamped_points := mini(points, remaining_reqs.get(bonus_type, 0) as int)  # Auto-handles negatives.

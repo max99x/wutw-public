@@ -79,7 +79,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_mxp1c")
 label = "Clear the dust."
 aspects = Array[ExtResource("3_cgir6")]([null])
-aspects_per_season = Array[ExtResource("3_cgir6")]([null])
+aspects_per_phase = Array[ExtResource("3_cgir6")]([null])
 outcome = SubResource("Resource_pmxvo")
 outcome_text = "The scouts decide to pay their respects to the old ruins.
 

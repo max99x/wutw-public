@@ -78,7 +78,7 @@ script = ExtResource("11_v3b86")
 bonus_type = ExtResource("8_kf6pg")
 min_count = 40
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_iriya"]
 script = ExtResource("5_g852m")
@@ -111,7 +111,7 @@ script = ExtResource("11_v3b86")
 bonus_type = ExtResource("8_kf6pg")
 min_count = 50
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_roptb"]
 script = ExtResource("16_gjm3v")
@@ -137,7 +137,7 @@ The poets and scribes alike are exhausted, but the records remain."
 script = ExtResource("9_c2jmo")
 bonus_type = ExtResource("18_i1nv2")
 amount = -30
-extra_per_season = -30
+extra_per_phase = -30
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_2me52"]
@@ -155,14 +155,14 @@ script = ExtResource("11_v3b86")
 bonus_type = ExtResource("8_kf6pg")
 min_count = 50
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_7y6is"]
 script = ExtResource("11_v3b86")
 bonus_type = ExtResource("20_4ghy1")
 min_count = 50
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_iherd"]
 script = ExtResource("17_mf2x3")

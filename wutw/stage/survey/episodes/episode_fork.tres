@@ -27,7 +27,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("2_h4y18")
 label = "Take the animal trail."
 aspects = Array[ExtResource("3_ov8qh")]([ExtResource("4_q3epx")])
-aspects_per_season = Array[ExtResource("3_ov8qh")]([null])
+aspects_per_phase = Array[ExtResource("3_ov8qh")]([null])
 outcome = SubResource("Resource_hc6xv")
 outcome_text = "Following the long path takes up much of the day, but the scouts get well acquainted with the local fauna."
 
@@ -40,7 +40,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("2_h4y18")
 label = "Climb the steep path."
 aspects = Array[ExtResource("3_ov8qh")]([ExtResource("7_fwgwq")])
-aspects_per_season = Array[ExtResource("3_ov8qh")]([null])
+aspects_per_phase = Array[ExtResource("3_ov8qh")]([null])
 outcome = SubResource("Resource_xwktg")
 outcome_text = "The climb up is grueling, but that gives the surveyors time to identify many of the minerals composing the loose rocks."
 

@@ -37,7 +37,7 @@ script = ExtResource("9_4q1wm")
 bonus_type = ExtResource("8_slmkj")
 min_count = 40
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_df5af"]
 script = ExtResource("5_1h70n")
@@ -59,7 +59,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("12_6m5t1")
 aspect_type = ExtResource("11_6e61y")
 min_count = 5
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_egt2j"]
 script = ExtResource("5_1h70n")
@@ -125,7 +125,7 @@ metadata/_custom_type_script = "uid://ch6bcu3nqxr1j"
 script = ExtResource("15_wujrd")
 bonus_type = ExtResource("14_01ksu")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_06ahh"]

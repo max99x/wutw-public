@@ -31,7 +31,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("9_7k3cq")
 aspect_type = ExtResource("8_mikyf")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_u7rl7"]
 script = ExtResource("5_o10bj")
@@ -46,14 +46,14 @@ Her most exciting discovery comes when she starts noticing bits of metal embedde
 script = ExtResource("11_fobnv")
 bonus_type = ExtResource("10_tx40i")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_n8fdv"]
 script = ExtResource("9_7k3cq")
 aspect_type = ExtResource("12_vyglp")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_nvf6m"]
 script = ExtResource("5_o10bj")
@@ -75,7 +75,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("9_7k3cq")
 aspect_type = ExtResource("14_np1d2")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_arkyb"]
 script = ExtResource("5_o10bj")
@@ -92,7 +92,7 @@ She will one day hear of the great bone scholar who had discovered a treasure tr
 script = ExtResource("11_fobnv")
 bonus_type = ExtResource("15_s4w7b")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ig61n"]

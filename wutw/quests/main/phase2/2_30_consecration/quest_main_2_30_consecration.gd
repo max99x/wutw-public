@@ -2,7 +2,7 @@
 class_name Quest_Main230_Consecration
 extends Quest
 
-@export var num_seasons_required: int = 3
+@export var num_phases_required: int = 3
 @export var end_dialogue: Dialogue
 @export var field_event: Event
 @export var lanterns_event: Event
@@ -39,7 +39,7 @@ func _on_state_changed(instance: QuestInstance, run: Run) -> void:
 		return
 	if (instance.get_state() == QuestInstance.STATE_ACTIVE
 			and run.get_state() == RunData.State.STAGE_SELECTOR
-			and run.get_current_season_index() >= num_seasons_required):
+			and run.get_current_phase_index() >= num_phases_required):
 		instance.set_goal_finished(4)
 		_check_finished(instance)
 

@@ -28,14 +28,14 @@ _is_horizontal = false
 script = ExtResource("7_ouvhn")
 bonus_type = ExtResource("6_3p0pv")
 amount = -20
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_206c7"]
 script = ExtResource("9_qcniq")
 aspect_type = ExtResource("8_86luh")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_a10y6"]
 script = ExtResource("5_64d7v")
@@ -50,21 +50,21 @@ The resulting angry mob raids the worksite, confiscating all the tools and setti
 script = ExtResource("7_ouvhn")
 bonus_type = ExtResource("6_3p0pv")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_5n47g"]
 script = ExtResource("7_ouvhn")
 bonus_type = ExtResource("12_tq0y5")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_pr0wc"]
 script = ExtResource("7_ouvhn")
 bonus_type = ExtResource("13_b4vyf")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_n54ep"]
@@ -76,7 +76,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("9_qcniq")
 aspect_type = ExtResource("14_cftil")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_bmlkn"]
 script = ExtResource("5_64d7v")
@@ -96,7 +96,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("9_qcniq")
 aspect_type = ExtResource("17_mi4wj")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_x41sx"]
 script = ExtResource("5_64d7v")

@@ -23,7 +23,7 @@ func trigger() -> void:
 	var text := tr('''
 <term:glyph>s require <term_lower:stroke>s to be <term_lower:craft>d.
 
-These are acquired when you <term_lower:salvage> <term_lower:glyph>s at the end of each completed <term_lower:season>.
+These are acquired when you <term_lower:salvage> <term_lower:glyph>s at the end of each completed <term_lower:phase>.
 ''').strip_edges()
 
 	_outline_controls([strokes_list])

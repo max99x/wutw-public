@@ -75,7 +75,7 @@ script = ExtResource("13_ro3tg")
 bonus_type = ExtResource("8_elxje")
 min_count = 40
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_1stri"]
 script = ExtResource("5_obykk")
@@ -121,7 +121,7 @@ script = ExtResource("13_ro3tg")
 bonus_type = ExtResource("19_kb01w")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_jiini"]
 script = ExtResource("5_obykk")

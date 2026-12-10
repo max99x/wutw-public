@@ -119,12 +119,12 @@ static func choose_harmonization_hauntings(settlements: Array[Settlement], rng: 
 		return result
 
 	var run := Utils.get_active_run()
-	if run.get_current_season_index() < run.scaling.first_season_with_settlement_hauntings:
+	if run.get_current_phase_index() < run.scaling.first_phase_with_settlement_hauntings:
 		for _i in settlements:
 			result.hauntings.append(null)
 		return result
 
-	var max_hauntings_left := 2 * (1 + run.get_current_season_index())
+	var max_hauntings_left := 2 * (1 + run.get_current_phase_index())
 
 	var cumulative_roll := leftover_roll
 	for settlement in settlements:

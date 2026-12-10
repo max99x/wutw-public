@@ -67,7 +67,7 @@ func _update_lacks() -> void:
 	var lacks := settlement.get_unsatisfied_lacks()
 	Utils.ensure(lacks.size() <= 2)
 	var run := Utils.get_active_run()
-	if run and lacks.size() > 0 and run.scaling.stages_per_season < 100:  # Not tutorial
+	if run and lacks.size() > 0 and run.scaling.stages_per_phase < 100:  # Not tutorial
 		negative_bonus_1.bonus_type = lacks[0]
 		negative_bonus_1.visible = true
 		if lacks.size() > 1:

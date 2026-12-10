@@ -32,7 +32,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("9_1o25j")
 aspect_type = ExtResource("8_6fs4p")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_saln1"]
 script = ExtResource("5_t45cj")
@@ -52,7 +52,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("9_1o25j")
 aspect_type = ExtResource("10_qg6py")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_f0vj7"]
 script = ExtResource("5_t45cj")
@@ -73,7 +73,7 @@ script = ExtResource("14_ejhj1")
 bonus_type = ExtResource("13_b0ifd")
 min_count = 60
 max_count = -1
-extra_per_season = 60
+extra_per_phase = 60
 
 [sub_resource type="Resource" id="Resource_ct8ru"]
 script = ExtResource("5_t45cj")
@@ -88,7 +88,7 @@ Spurred by the revelation that one is free to come up with imaginary beasts, the
 script = ExtResource("16_12dsg")
 bonus_type = ExtResource("15_338nc")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_5buu7"]

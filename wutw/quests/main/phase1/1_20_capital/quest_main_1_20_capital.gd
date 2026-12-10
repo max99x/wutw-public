@@ -23,7 +23,7 @@ func _on_run_state_changed(instance: QuestInstance, run: Run) -> void:
 	elif run.get_state() == RunData.State.HARMONIZATION:
 		instance.set_goal_finished(0)
 	elif run.get_state() == RunData.State.STAGE_SELECTOR:
-		if run.get_current_season_index() > 0:
+		if run.get_current_phase_index() > 0:
 			instance.set_goal_finished(1)
 
 func on_hub_entered(instance: QuestInstance, _hub: Hub) -> void:

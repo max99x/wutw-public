@@ -25,14 +25,14 @@ _is_horizontal = false
 script = ExtResource("7_1cttl")
 bonus_type = ExtResource("6_ek7td")
 amount = -15
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_bbaej"]
 script = ExtResource("9_re5g2")
 aspect_type = ExtResource("8_a5boj")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_uuoae"]
 script = ExtResource("5_6xn7f")
@@ -47,14 +47,14 @@ When the storm strikes, the untouched crops remain undamaged, while the harveste
 script = ExtResource("7_1cttl")
 bonus_type = ExtResource("10_1fh6o")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_8tqfq"]
 script = ExtResource("9_re5g2")
 aspect_type = ExtResource("11_puk6y")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_d4eu1"]
 script = ExtResource("5_6xn7f")
@@ -71,14 +71,14 @@ As winds howl through the village, the tubers remain safe underground, and the p
 script = ExtResource("7_1cttl")
 bonus_type = ExtResource("10_1fh6o")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_bat4u"]
 script = ExtResource("9_re5g2")
 aspect_type = ExtResource("12_4sule")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_eaxoo"]
 script = ExtResource("5_6xn7f")

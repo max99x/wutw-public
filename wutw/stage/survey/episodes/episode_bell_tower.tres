@@ -64,7 +64,7 @@ metadata/_custom_type_script = "uid://cbnw4a13y5x8c"
 script = ExtResource("2_cfqu8")
 label = "Detach the bell."
 aspects = Array[ExtResource("3_88jhc")]([ExtResource("4_4ydiw"), ExtResource("5_cmf2a")])
-aspects_per_season = Array[ExtResource("3_88jhc")]([null])
+aspects_per_phase = Array[ExtResource("3_88jhc")]([null])
 outcome = SubResource("Resource_2furn")
 outcome_text = "The scouts cut through the corroded ring attaching the bell to the roof of the tower and safely detach it.
 
@@ -79,7 +79,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("2_cfqu8")
 label = "Ring the bell."
 aspects = Array[ExtResource("3_88jhc")]([ExtResource("14_f8h3x")])
-aspects_per_season = Array[ExtResource("3_88jhc")]([null])
+aspects_per_phase = Array[ExtResource("3_88jhc")]([null])
 outcome = SubResource("Resource_p84bk")
 outcome_text = "The scouts hit the bell with a staff and watch as the forest explodes with birds.
 
@@ -95,7 +95,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_cfqu8")
 label = "Study the bell."
 aspects = Array[ExtResource("3_88jhc")]([ExtResource("17_ljxc7")])
-aspects_per_season = Array[ExtResource("3_88jhc")]([null])
+aspects_per_phase = Array[ExtResource("3_88jhc")]([null])
 outcome = SubResource("Resource_x3nos")
 outcome_text = "One of the scouts sketches the bell and copies the designs decorating its surface.
   

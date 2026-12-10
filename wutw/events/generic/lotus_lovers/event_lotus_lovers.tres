@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Event_Stage" format=3 uid="uid://dk1sib1cd4gl"]
 
 [ext_resource type="Resource" uid="uid://bst3bt6wlkaic" path="res://stage/spots/lake/upgrade_lake_1_lotus_pond.tres" id="1_8cwqy"]
-[ext_resource type="Script" uid="uid://b87xjo1pfiqcm" path="res://events/system/requirements/event_requirement_season.gd" id="2_gy11a"]
+[ext_resource type="Script" uid="uid://b87xjo1pfiqcm" path="res://events/system/requirements/event_requirement_phase.gd" id="2_gy11a"]
 [ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="3_ewwmv"]
 [ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="4_tykps"]
 [ext_resource type="Resource" uid="uid://b6p4es3245gsd" path="res://art/pieces/piece_hasui_lotus.tres" id="6_gy11a"]
@@ -38,7 +38,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("10_o8nud")
 aspect_type = ExtResource("9_s280v")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_s3at4"]
 script = ExtResource("6_seua0")
@@ -60,7 +60,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("10_o8nud")
 aspect_type = ExtResource("9_s280v")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_eivrh"]
 script = ExtResource("6_seua0")
@@ -81,7 +81,7 @@ script = ExtResource("15_6gulu")
 bonus_type = ExtResource("14_s8usb")
 min_count = 15
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_ymhky"]
 script = ExtResource("6_seua0")

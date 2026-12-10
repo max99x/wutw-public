@@ -32,7 +32,7 @@ script = ExtResource("6_gdbil")
 bonus_type = ExtResource("5_yn0g7")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_ixh2g"]
 script = ExtResource("2_jw4r8")
@@ -52,7 +52,7 @@ script = ExtResource("6_gdbil")
 bonus_type = ExtResource("5_yn0g7")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_bqjio"]
 script = ExtResource("2_jw4r8")
@@ -78,7 +78,7 @@ outcome_text = "The surveyors listen carefully. They are quickly able to determi
 script = ExtResource("2_jw4r8")
 label = "Wait it out."
 aspects = Array[ExtResource("3_jcrlg")]([null])
-aspects_per_season = Array[ExtResource("3_jcrlg")]([null])
+aspects_per_phase = Array[ExtResource("3_jcrlg")]([null])
 outcome_text = "The scouts decide to wait out the fog. They spend the night in the boat, and by noon the next day find the fog has lifted, letting them row safely to the distant shore."
 
 [resource]

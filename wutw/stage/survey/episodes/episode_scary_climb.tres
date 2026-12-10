@@ -26,14 +26,14 @@ _is_horizontal = false
 script = ExtResource("6_1b7bg")
 bonus_type = ExtResource("5_085dr")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_u6fhw"]
 script = ExtResource("2_8dyke")
 label = "Calm her down."
 aspects = Array[ExtResource("3_fbqck")]([ExtResource("4_f6lre")])
-aspects_per_season = Array[ExtResource("3_fbqck")]([null])
+aspects_per_phase = Array[ExtResource("3_fbqck")]([null])
 outcome = SubResource("Resource_evwjy")
 outcome_text = "The two scouts closest to the frightened woman speak soothingly to her.
 
@@ -48,7 +48,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_8dyke")
 label = "Carry her."
 aspects = Array[ExtResource("3_fbqck")]([ExtResource("7_sspy7")])
-aspects_per_season = Array[ExtResource("3_fbqck")]([null])
+aspects_per_phase = Array[ExtResource("3_fbqck")]([null])
 outcome = SubResource("Resource_nyibn")
 outcome_text = "The two scouts closest to the frightened woman remove her pack and gently pick her up. 
 
@@ -64,7 +64,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_8dyke")
 label = "Use a blindfold."
 aspects = Array[ExtResource("3_fbqck")]([ExtResource("10_8tpl3")])
-aspects_per_season = Array[ExtResource("3_fbqck")]([null])
+aspects_per_phase = Array[ExtResource("3_fbqck")]([null])
 outcome = SubResource("Resource_whfhc")
 outcome_text = "A scout comes up with the bright idea of tying a blindfold around the woman's head, to spare her the frightening sight.
 
@@ -79,7 +79,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_8dyke")
 label = "Wait for her."
 aspects = Array[ExtResource("3_fbqck")]([ExtResource("12_2l2jq")])
-aspects_per_season = Array[ExtResource("3_fbqck")]([null])
+aspects_per_phase = Array[ExtResource("3_fbqck")]([null])
 outcome = SubResource("Resource_v81iw")
 outcome_text = "None of the scouts is willing to offer concrete help. They stand around and wait, hoping the woman will recover by herself. She does, eventually."
 

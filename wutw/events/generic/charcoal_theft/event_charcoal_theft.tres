@@ -29,7 +29,7 @@ _is_horizontal = false
 script = ExtResource("9_c8mkg")
 bonus_type = ExtResource("8_267dt")
 amount = -20
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_g4jvq"]
@@ -47,7 +47,7 @@ script = ExtResource("13_nn1hk")
 bonus_type = ExtResource("12_8vy3n")
 min_count = 25
 max_count = -1
-extra_per_season = 25
+extra_per_phase = 25
 
 [sub_resource type="Resource" id="Resource_uixcu"]
 script = ExtResource("5_2nq2x")
@@ -66,14 +66,14 @@ She drops something in her flight, though: a charcoal-stained tooth, painted bla
 script = ExtResource("9_c8mkg")
 bonus_type = ExtResource("14_7lfmf")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_vl1cc"]
 script = ExtResource("9_c8mkg")
 bonus_type = ExtResource("15_ditqv")
 amount = -15
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_nllae"]
@@ -91,7 +91,7 @@ script = ExtResource("13_nn1hk")
 bonus_type = ExtResource("8_267dt")
 min_count = 25
 max_count = -1
-extra_per_season = 25
+extra_per_phase = 25
 
 [sub_resource type="Resource" id="Resource_xru5x"]
 script = ExtResource("5_2nq2x")
@@ -114,7 +114,7 @@ script = ExtResource("13_nn1hk")
 bonus_type = ExtResource("18_jgyvt")
 min_count = 15
 max_count = -1
-extra_per_season = 10
+extra_per_phase = 10
 
 [sub_resource type="Resource" id="Resource_lu5kx"]
 script = ExtResource("5_2nq2x")
@@ -131,7 +131,7 @@ The thefts stop, and the camp returns to its rhythm."
 script = ExtResource("9_c8mkg")
 bonus_type = ExtResource("15_ditqv")
 amount = -15
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_h3ugw"]

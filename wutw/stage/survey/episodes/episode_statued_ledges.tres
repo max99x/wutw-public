@@ -50,7 +50,7 @@ metadata/_custom_type_script = "uid://cbnw4a13y5x8c"
 script = ExtResource("2_of6db")
 label = "Scramble up together."
 aspects = Array[ExtResource("3_csoou")]([ExtResource("4_edomy")])
-aspects_per_season = Array[ExtResource("3_csoou")]([null])
+aspects_per_phase = Array[ExtResource("3_csoou")]([null])
 outcome = SubResource("Resource_qrug4")
 outcome_text = "The scouts scramble up the cliff, the ledges acting as convenient hand-holds.
 
@@ -62,14 +62,14 @@ He is now wracked with guilt for not listening to his teammate."
 script = ExtResource("12_bs2el")
 bonus_type = ExtResource("11_3hi7t")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_xxtvd"]
 script = ExtResource("2_of6db")
 label = "Send a scout to secure a rope."
 aspects = Array[ExtResource("3_csoou")]([ExtResource("10_3oybk")])
-aspects_per_season = Array[ExtResource("3_csoou")]([null])
+aspects_per_phase = Array[ExtResource("3_csoou")]([null])
 outcome = SubResource("Resource_x008f")
 outcome_text = "To minimize the chance of damaging the statues, the team sends only one person up, equipped with a long rope.
 
@@ -79,14 +79,14 @@ Once at the top, she ties the rope to a boulder and dangles it down, letting the
 script = ExtResource("12_bs2el")
 bonus_type = ExtResource("13_gvhnv")
 amount = -20
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_mr1a0"]
 script = ExtResource("2_of6db")
 label = "Split the party."
 aspects = Array[ExtResource("3_csoou")]([null])
-aspects_per_season = Array[ExtResource("3_csoou")]([null])
+aspects_per_phase = Array[ExtResource("3_csoou")]([null])
 outcome = SubResource("Resource_xxqqx")
 outcome_text = "The majority refuses to budge, and suggests that the objector make his own way.
 
@@ -102,7 +102,7 @@ metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 script = ExtResource("2_of6db")
 label = "Find another route."
 aspects = Array[ExtResource("3_csoou")]([null])
-aspects_per_season = Array[ExtResource("3_csoou")]([null])
+aspects_per_phase = Array[ExtResource("3_csoou")]([null])
 outcome = SubResource("Resource_fj4q1")
 outcome_text = "The team spends days finding a path that bypasses the cliff, dipping dangerously low into their supplies."
 

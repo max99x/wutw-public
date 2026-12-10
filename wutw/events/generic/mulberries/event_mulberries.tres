@@ -25,14 +25,14 @@ _is_horizontal = false
 script = ExtResource("9_8ew14")
 bonus_type = ExtResource("8_mtyi5")
 amount = -10
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_go0yc"]
 script = ExtResource("9_8ew14")
 bonus_type = ExtResource("10_fi8qv")
 amount = 15
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_qq5wq"]
@@ -54,21 +54,21 @@ The folks harvesting the leaves do manage to pluck the occasional early ripened 
 script = ExtResource("9_8ew14")
 bonus_type = ExtResource("8_mtyi5")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_dxde8"]
 script = ExtResource("9_8ew14")
 bonus_type = ExtResource("10_fi8qv")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_cconl"]
 script = ExtResource("9_8ew14")
 bonus_type = ExtResource("11_v1cf1")
 amount = -5
-extra_per_season = -5
+extra_per_phase = -5
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_k5hlc"]
@@ -80,7 +80,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("13_7uvri")
 aspect_type = ExtResource("12_t25ih")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_f2op8"]
 script = ExtResource("5_00o4p")
@@ -97,14 +97,14 @@ Unfortunately, the silkworms refuse these, unimpressed by their lack of freshnes
 script = ExtResource("9_8ew14")
 bonus_type = ExtResource("8_mtyi5")
 amount = 5
-extra_per_season = 5
+extra_per_phase = 5
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_myg6o"]
 script = ExtResource("9_8ew14")
 bonus_type = ExtResource("10_fi8qv")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_t0e50"]
@@ -116,7 +116,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("13_7uvri")
 aspect_type = ExtResource("14_or0at")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_tuogj"]
 script = ExtResource("5_00o4p")
@@ -131,14 +131,14 @@ The unmarked bushes are sacrificed to the worms."
 script = ExtResource("9_8ew14")
 bonus_type = ExtResource("8_mtyi5")
 amount = 15
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_tjrig"]
 script = ExtResource("9_8ew14")
 bonus_type = ExtResource("10_fi8qv")
 amount = -10
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_uqh56"]

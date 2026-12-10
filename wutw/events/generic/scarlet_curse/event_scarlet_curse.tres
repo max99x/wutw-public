@@ -29,14 +29,14 @@ _is_horizontal = false
 script = ExtResource("7_xw3p7")
 bonus_type = ExtResource("6_jpfsa")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_8aiyc"]
 script = ExtResource("9_e8n18")
 aspect_type = ExtResource("8_2e2v7")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_vrywk"]
 script = ExtResource("5_ffeea")
@@ -51,7 +51,7 @@ The master potter is sad to watch his works of art disappear into the ground, bu
 script = ExtResource("7_xw3p7")
 bonus_type = ExtResource("10_fhaxe")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_fupj8"]
@@ -71,7 +71,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("9_e8n18")
 aspect_type = ExtResource("13_464du")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_3ji6r"]
 script = ExtResource("5_ffeea")
@@ -86,7 +86,7 @@ The symptoms fade soon afterwards."
 script = ExtResource("7_xw3p7")
 bonus_type = ExtResource("16_bidqd")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_e8kwe"]

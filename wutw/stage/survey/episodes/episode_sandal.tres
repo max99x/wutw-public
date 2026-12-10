@@ -32,7 +32,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("2_ba3g1")
 label = "Repair the sandal."
 aspects = Array[ExtResource("3_q5ceg")]([ExtResource("4_y0hr7"), ExtResource("4_y0hr7")])
-aspects_per_season = Array[ExtResource("3_q5ceg")]([null])
+aspects_per_phase = Array[ExtResource("3_q5ceg")]([null])
 outcome = SubResource("Resource_74718")
 outcome_text = "One of the other scouts uses some thread to repair the sandal, leaving it as good as new. The injury could have been easily avoided if the problem hadn't been hidden."
 
@@ -45,7 +45,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("2_ba3g1")
 label = "Take turns with the good sandals."
 aspects = Array[ExtResource("3_q5ceg")]([ExtResource("7_uwa3t")])
-aspects_per_season = Array[ExtResource("3_q5ceg")]([null])
+aspects_per_phase = Array[ExtResource("3_q5ceg")]([null])
 outcome = SubResource("Resource_l4wex")
 outcome_text = "The group decides to take turns walking without sandals, so the pain is distributed more evenly. Although the injured scout is still limping, at least she is no longer ashamed."
 
@@ -53,14 +53,14 @@ outcome_text = "The group decides to take turns walking without sandals, so the 
 script = ExtResource("11_27v63")
 bonus_type = ExtResource("10_kaety")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ey0yn"]
 script = ExtResource("2_ba3g1")
 label = "Use an ointment."
 aspects = Array[ExtResource("3_q5ceg")]([ExtResource("9_41ap5")])
-aspects_per_season = Array[ExtResource("3_q5ceg")]([null])
+aspects_per_phase = Array[ExtResource("3_q5ceg")]([null])
 outcome = SubResource("Resource_cbqry")
 outcome_text = "One of the scouts digs out an ointment from her pack, and helps her injured teammate apply it. The medicine doesn't heal the sprain outright, but it certainly eases the pain."
 
@@ -73,7 +73,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_ba3g1")
 label = "Let the injured woman rest."
 aspects = Array[ExtResource("3_q5ceg")]([null])
-aspects_per_season = Array[ExtResource("3_q5ceg")]([null])
+aspects_per_phase = Array[ExtResource("3_q5ceg")]([null])
 outcome = SubResource("Resource_gav2p")
 outcome_text = "The group halts to let their teammate rest her feet. Unfortunately she had already pushed herself too hard, and she will probably keep limping until she visits a healer and takes proper rest at home."
 

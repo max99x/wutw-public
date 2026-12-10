@@ -31,7 +31,7 @@ metadata/_custom_type_script = "uid://c7u2t141hgkj5"
 script = ExtResource("7_yatsp")
 bonus_type = ExtResource("6_bbw6i")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_eaolr"]
@@ -52,7 +52,7 @@ metadata/_custom_type_script = "uid://cbnw4a13y5x8c"
 script = ExtResource("1_t8n0x")
 label = "Swim across."
 aspects = Array[ExtResource("2_pv4mf")]([ExtResource("3_d74bj")])
-aspects_per_season = Array[ExtResource("2_pv4mf")]([null])
+aspects_per_phase = Array[ExtResource("2_pv4mf")]([null])
 outcome = SubResource("Resource_tljcf")
 outcome_text = "Most of the surveyors manage to swim over the stream, but a few get carried downstream, emerging bruised, soaked and shivering."
 
@@ -61,21 +61,21 @@ script = ExtResource("11_ywrdl")
 bonus_type = ExtResource("10_ckrpi")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_syh5a"]
 script = ExtResource("1_t8n0x")
 label = "Scout for a narrow point."
 requirement = SubResource("Resource_jvilg")
 aspects = Array[ExtResource("2_pv4mf")]([ExtResource("9_8ioye")])
-aspects_per_season = Array[ExtResource("2_pv4mf")]([null])
+aspects_per_phase = Array[ExtResource("2_pv4mf")]([null])
 outcome_text = "It takes an hour of searching, but the scouts find a safe fallen log upstream."
 
 [sub_resource type="Resource" id="Resource_42yaw"]
 script = ExtResource("7_yatsp")
 bonus_type = ExtResource("16_suc7n")
 amount = 10
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_0k84c"]
@@ -89,7 +89,7 @@ outcome_text = "The team lays a few logs across and everyone manages to cross sa
 script = ExtResource("1_t8n0x")
 label = "Wade through the current."
 aspects = Array[ExtResource("2_pv4mf")]([null, null])
-aspects_per_season = Array[ExtResource("2_pv4mf")]([null])
+aspects_per_phase = Array[ExtResource("2_pv4mf")]([null])
 outcome = SubResource("Resource_elnct")
 outcome_text = "The team manages to cross the stream, but now they are soaked and shivering."
 

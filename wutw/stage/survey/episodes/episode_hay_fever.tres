@@ -26,14 +26,14 @@ _is_horizontal = false
 script = ExtResource("6_6mau8")
 bonus_type = ExtResource("5_6l16a")
 amount = 15
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_4cj1s"]
 script = ExtResource("2_xcnvw")
 label = "Use damp cloths."
 aspects = Array[ExtResource("3_56tct")]([ExtResource("4_pxuuc")])
-aspects_per_season = Array[ExtResource("3_56tct")]([null])
+aspects_per_phase = Array[ExtResource("3_56tct")]([null])
 outcome = SubResource("Resource_6skk5")
 outcome_text = "The scouts place damp cloths over their faces and continue hiking.
 
@@ -48,7 +48,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("6_6mau8")
 bonus_type = ExtResource("12_x8u5r")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_r72o5"]
@@ -60,7 +60,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("2_xcnvw")
 label = "Flee to the forest."
 aspects = Array[ExtResource("3_56tct")]([ExtResource("7_eqoy2")])
-aspects_per_season = Array[ExtResource("3_56tct")]([null])
+aspects_per_phase = Array[ExtResource("3_56tct")]([null])
 outcome = SubResource("Resource_r72o5")
 outcome_text = "The scouts blame the bad air on angry spirits haunting the plains, and retreat to a nearby cedar grove.
 
@@ -72,7 +72,7 @@ Finally, someone notices pollen falling from the canopy in thick yellow clouds, 
 script = ExtResource("6_6mau8")
 bonus_type = ExtResource("5_6l16a")
 amount = 10
-extra_per_season = 5
+extra_per_phase = 5
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_j0g5a"]
@@ -89,7 +89,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("2_xcnvw")
 label = "Wash in the stream."
 aspects = Array[ExtResource("3_56tct")]([ExtResource("13_o043y")])
-aspects_per_season = Array[ExtResource("3_56tct")]([null])
+aspects_per_phase = Array[ExtResource("3_56tct")]([null])
 outcome = SubResource("Resource_bq2go")
 outcome_text = "The scouts wash their faces in a cold stream.
 

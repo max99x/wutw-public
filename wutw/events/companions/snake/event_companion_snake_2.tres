@@ -43,7 +43,7 @@ metadata/_custom_type_script = "uid://cgvcpdtoqk4ff"
 script = ExtResource("9_tl8dm")
 aspect_type = ExtResource("8_um7sm")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_3q1fc"]
 script = ExtResource("6_wtdt7")
@@ -58,7 +58,7 @@ The plan succeeds, and by the time the market closes and he checks on the melons
 script = ExtResource("9_tl8dm")
 aspect_type = ExtResource("10_y60ve")
 min_count = 4
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_gckvo"]
 script = ExtResource("6_wtdt7")
@@ -78,7 +78,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("9_tl8dm")
 aspect_type = ExtResource("13_ld37r")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_n0gpn"]
 script = ExtResource("6_wtdt7")
@@ -93,7 +93,7 @@ To his surprise, no one takes him up on the offer, but it does cause a buzz amon
 script = ExtResource("15_wjt4u")
 bonus_type = ExtResource("14_wdhlx")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_wpkqd"]

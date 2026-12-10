@@ -24,7 +24,7 @@ _is_horizontal = true
 script = ExtResource("5_y8wse")
 bonus_type = ExtResource("4_45h07")
 amount = -15
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_vmrt4"]
@@ -32,14 +32,14 @@ script = ExtResource("6_7u8qs")
 bonus_type = ExtResource("4_45h07")
 min_count = 15
 max_count = -1
-extra_per_season = 10
+extra_per_phase = 10
 
 [sub_resource type="Resource" id="Resource_o56kg"]
 script = ExtResource("2_f3eko")
 label = "Throw provisions at the tigers."
 requirement = SubResource("Resource_vmrt4")
 aspects = Array[ExtResource("3_s7p5p")]([null])
-aspects_per_season = Array[ExtResource("3_s7p5p")]([null])
+aspects_per_phase = Array[ExtResource("3_s7p5p")]([null])
 outcome = SubResource("Resource_i2sri")
 outcome_text = "One of the scouts removes some food from his pack and hurls it towards the tigers' feet.
 
@@ -57,7 +57,7 @@ metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 script = ExtResource("2_f3eko")
 label = "Light a torch."
 aspects = Array[ExtResource("3_s7p5p")]([ExtResource("7_ki3nm")])
-aspects_per_season = Array[ExtResource("3_s7p5p")]([null])
+aspects_per_phase = Array[ExtResource("3_s7p5p")]([null])
 outcome = SubResource("Resource_iee1s")
 outcome_text = "The explorers quickly light their torches. The tigers, wary, back up.
 
@@ -69,14 +69,14 @@ The dry grass begins to smoulder and the group is forced to abandon their route 
 script = ExtResource("5_y8wse")
 bonus_type = ExtResource("8_hq1k1")
 amount = 10
-extra_per_season = 5
+extra_per_phase = 5
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_jqltq"]
 script = ExtResource("2_f3eko")
 label = "Watch the tigers' behavior."
 aspects = Array[ExtResource("3_s7p5p")]([ExtResource("9_vj8j7")])
-aspects_per_season = Array[ExtResource("3_s7p5p")]([null])
+aspects_per_phase = Array[ExtResource("3_s7p5p")]([null])
 outcome = SubResource("Resource_j7d8j")
 outcome_text = "The group remains motionless, cautiously observing the beasts.
 

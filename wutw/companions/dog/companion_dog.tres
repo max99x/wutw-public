@@ -14,7 +14,7 @@ description = "A steadfast guardian, sworn to protect the journey."
 image = ExtResource("1_j3nc8")
 markedup_ability_description = "If activated, protects you from losing all <term:inspiration> until the next <term:stage>, leaving you at 1 <term:inspiration> instead.
 
-Cost: [img width=1.5em height=1.5em]res://aspects/types/stability/stability.png[/img] [img width=1.5em height=1.5em]res://aspects/types/stability/stability.png[/img] (once per <term_lower:season>)"
+Cost: [img width=1.5em height=1.5em]res://aspects/types/stability/stability.png[/img] [img width=1.5em height=1.5em]res://aspects/types/stability/stability.png[/img] (once per <term_lower:phase>)"
 scene = ExtResource("2_uic4d")
 term_categories = Array[ExtResource("4_uxwdn")]([ExtResource("5_l6we5")])
 metadata/_custom_type_script = "uid://ch1gjfncusmgy"

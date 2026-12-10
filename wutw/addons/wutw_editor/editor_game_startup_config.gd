@@ -6,7 +6,7 @@ extends Resource
 @export var use_temporary_savegame: bool = false
 @export var start_state: Main.State = Main.State.MAIN_MENU
 @export var main_quest_state: SaveGame.MainQuestProgress = -1
-@export var stages_per_season: int = -1
+@export var stages_per_phase: int = -1
 @export var stages_before_survey: int = -1
 @export var haunting_probability: float = -1
 @export var companion: Companion = null
@@ -43,11 +43,11 @@ func apply(main: Main) -> void:
 			var run_config := RunConfig.new()
 			run_config.starting_cards = SaveGame.get_starter_cards()
 			run_config.run_type = RunSetup.get_default_run_type()
-			if stages_per_season >= 0 or haunting_probability >= 0 or stages_before_survey >= 0:
+			if stages_per_phase >= 0 or haunting_probability >= 0 or stages_before_survey >= 0:
 				run_config.run_type.scaling_override = load('res://run/scaling/run_scaling.tres').duplicate()
-				if stages_per_season >= 0:
-					assert(stages_per_season > 0)
-					run_config.run_type.scaling_override.stages_per_season = stages_per_season
+				if stages_per_phase >= 0:
+					assert(stages_per_phase > 0)
+					run_config.run_type.scaling_override.stages_per_phase = stages_per_phase
 				if haunting_probability >= 0:
 					assert(haunting_probability >= 0 and haunting_probability <= 1)
 					run_config.run_type.scaling_override.haunting_base_probability = haunting_probability

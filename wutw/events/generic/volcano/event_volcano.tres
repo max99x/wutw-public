@@ -37,7 +37,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("8_ka408")
 aspect_type = ExtResource("7_m01mj")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_jlgob"]
 script = ExtResource("5_i6nmk")
@@ -54,14 +54,14 @@ When the smoke clears, all of the stranded villagers are accounted for, but seve
 script = ExtResource("10_frv8l")
 bonus_type = ExtResource("9_jyaow")
 amount = 20
-extra_per_season = 30
+extra_per_phase = 30
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_cyaf3"]
 script = ExtResource("8_ka408")
 aspect_type = ExtResource("11_7huuu")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_ynos6"]
 script = ExtResource("5_i6nmk")
@@ -78,14 +78,14 @@ By daybreak, many of the rescuers return coughing and burned, but some of the fa
 script = ExtResource("10_frv8l")
 bonus_type = ExtResource("9_jyaow")
 amount = 30
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_xkub2"]
 script = ExtResource("10_frv8l")
 bonus_type = ExtResource("14_sla6o")
 amount = 20
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_a30r8"]
@@ -98,14 +98,14 @@ script = ExtResource("17_yxmls")
 bonus_type = ExtResource("16_1gcbi")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_k2ko4"]
 script = ExtResource("17_yxmls")
 bonus_type = ExtResource("18_br8h0")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_u5inl"]
 script = ExtResource("19_b4x8h")

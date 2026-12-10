@@ -76,7 +76,7 @@ script = ExtResource("16_urrql")
 bonus_type = ExtResource("15_w7cpy")
 min_count = 40
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_tklk7"]
 script = ExtResource("6_ukdfx")
@@ -97,7 +97,7 @@ script = ExtResource("16_urrql")
 bonus_type = ExtResource("19_e2x5l")
 min_count = 30
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_jy6u1"]
 script = ExtResource("6_ukdfx")
@@ -114,14 +114,14 @@ The snake is wounded, one of the settlers is injured, and the treasures remain u
 script = ExtResource("20_l7o1h")
 bonus_type = ExtResource("15_w7cpy")
 amount = -20
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_78vlq"]
 script = ExtResource("22_p44ln")
 aspect_type = ExtResource("21_3c5t3")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_qkoiq"]
 script = ExtResource("6_ukdfx")

@@ -28,7 +28,7 @@ _is_horizontal = false
 script = ExtResource("8_gnsto")
 bonus_type = ExtResource("7_h6jxk")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_np3km"]
@@ -42,7 +42,7 @@ metadata/_custom_type_script = "uid://yxgaymbbt8tk"
 script = ExtResource("8_gnsto")
 bonus_type = ExtResource("11_a02ru")
 amount = -10
-extra_per_season = -5
+extra_per_phase = -5
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_gikcp"]
@@ -63,7 +63,7 @@ metadata/_custom_type_script = "uid://cbnw4a13y5x8c"
 script = ExtResource("2_xufbu")
 label = "Jump in."
 aspects = Array[ExtResource("3_rryoj")]([ExtResource("4_6xtbe")])
-aspects_per_season = Array[ExtResource("3_rryoj")]([null])
+aspects_per_phase = Array[ExtResource("3_rryoj")]([null])
 outcome = SubResource("Resource_t1s6a")
 outcome_text = "A strong scout jumps into the waves below.
 
@@ -79,7 +79,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("2_xufbu")
 label = "Pray."
 aspects = Array[ExtResource("3_rryoj")]([ExtResource("12_8xtr5")])
-aspects_per_season = Array[ExtResource("3_rryoj")]([null])
+aspects_per_phase = Array[ExtResource("3_rryoj")]([null])
 outcome = SubResource("Resource_fjhlb")
 outcome_text = "The scouts bow their heads and ask the Enlightened One to assist the drowning animal.
 
@@ -89,14 +89,14 @@ By the time they raise their heads, the goat has managed to calm down and swim b
 script = ExtResource("8_gnsto")
 bonus_type = ExtResource("7_h6jxk")
 amount = 20
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_xebkk"]
 script = ExtResource("2_xufbu")
 label = "Race to the beach."
 aspects = Array[ExtResource("3_rryoj")]([ExtResource("15_neqm8")])
-aspects_per_season = Array[ExtResource("3_rryoj")]([null])
+aspects_per_phase = Array[ExtResource("3_rryoj")]([null])
 outcome = SubResource("Resource_kxvfn")
 outcome_text = "The group rushes to the beach, watching the goat struggle in the water.
 
@@ -106,14 +106,14 @@ Three of the scouts swim to the animal and guide it safely to shore."
 script = ExtResource("8_gnsto")
 bonus_type = ExtResource("7_h6jxk")
 amount = -5
-extra_per_season = -5
+extra_per_phase = -5
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_dl4bs"]
 script = ExtResource("2_xufbu")
 label = "Leave it alone."
 aspects = Array[ExtResource("3_rryoj")]([null])
-aspects_per_season = Array[ExtResource("3_rryoj")]([null])
+aspects_per_phase = Array[ExtResource("3_rryoj")]([null])
 outcome = SubResource("Resource_k68is")
 outcome_text = "The scouts decide to let nature take its course, and walk away.
 

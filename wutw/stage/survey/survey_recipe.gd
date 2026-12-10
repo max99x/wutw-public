@@ -134,7 +134,7 @@ func _recreate() -> void:
 	required_aspects.append_array(survey_choice.aspects)
 	var num_extra_slots := 0
 	if run:
-		num_extra_slots += run.get_current_season_index()
+		num_extra_slots += run.get_current_phase_index()
 		num_extra_slots += run.get_var(RunVars.Var.EXTRA_SURVEY_SLOTS)
 	elif Utils.is_in_editor():
 		num_extra_slots = max_aspects  # Default to maximum for editor.
@@ -143,7 +143,7 @@ func _recreate() -> void:
 	else:
 		num_extra_slots = 1  # Default for museum.
 	for _i in num_extra_slots:
-		required_aspects.append_array(survey_choice.aspects_per_season)
+		required_aspects.append_array(survey_choice.aspects_per_phase)
 	if required_aspects.size() > max_aspects:
 		required_aspects.resize(max_aspects)
 	required_aspects.sort_custom(AspectType.compare)

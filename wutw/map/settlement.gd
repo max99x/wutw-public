@@ -342,7 +342,7 @@ func hide_completed_recipes() -> void:
 
 func should_have_double_lacks() -> bool:
 	var run := Utils.get_active_run()
-	return run.get_current_season_index() >= run.scaling.first_season_with_double_lacks
+	return run.get_current_phase_index() >= run.scaling.first_phase_with_double_lacks
 
 func _update_legend_scale() -> void:
 	var zoom_level := remap(_map.get_zoom(), _map.min_zoom, _map.max_zoom, 0.0, 1.0)

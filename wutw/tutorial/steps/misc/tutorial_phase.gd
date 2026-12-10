@@ -1,4 +1,4 @@
-class_name Tutorial_Season
+class_name Tutorial_Phase
 extends TutorialBase
 
 func get_tutorial_type() -> Type:
@@ -12,7 +12,7 @@ func stop_listening() -> void:
 
 func _on_run_state_changed() -> void:
 	var run := Utils.get_active_run()
-	if run.scaling.stages_per_season >= 100:  # No seasons in first run.
+	if run.scaling.stages_per_phase >= 100:  # No phases in first run.
 		return
 	if run.get_state() != RunData.State.STAGE_SELECTOR:
 		return
@@ -25,7 +25,7 @@ func trigger() -> void:
 	await run.get_tree().process_frame
 
 	var text := tr('''
-After 6 <term_lower:foray>s, the <term:season> will end and you will establish the <term:capital> starting a <term:harmonization>.
+After 6 <term_lower:foray>s, the <term:phase> will end and you will establish the <term:capital> starting a <term:harmonization>.
 ''').strip_edges()
 
 	var title_container := run.get_current_scene().get_node('%TitleLabel') as Control
@@ -33,4 +33,4 @@ After 6 <term_lower:foray>s, the <term:season> will end and you will establish t
 	_show_tooltip(title_container, text, [Tooltip.RelativeDirection.BELOW])
 
 func get_skip_id() -> String:
-	return 'season'
+	return 'season'  # WARNING: Kept as "season" instead of "phase" for backward-compatibility.

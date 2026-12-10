@@ -32,7 +32,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("9_ele88")
 aspect_type = ExtResource("8_m248n")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_3fwpd"]
 script = ExtResource("5_6uo6p")
@@ -56,7 +56,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("9_ele88")
 aspect_type = ExtResource("11_x8biu")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_6lgqy"]
 script = ExtResource("5_6uo6p")
@@ -79,7 +79,7 @@ script = ExtResource("14_a5jtr")
 bonus_type = ExtResource("13_alux0")
 min_count = 30
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_3wnob"]
 script = ExtResource("5_6uo6p")
@@ -96,7 +96,7 @@ He is found the next morning at the edge of a bog, confused and mumbling to hims
 script = ExtResource("16_5bpb8")
 bonus_type = ExtResource("15_r0g2q")
 amount = -10
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_0eok6"]

@@ -58,7 +58,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("9_bjnwa")
 aspect_type = ExtResource("12_guy20")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_3sdrw"]
 script = ExtResource("5_xyuwe")
@@ -75,14 +75,14 @@ After hours of tracing and comparison, she finally declares success. The cracks,
 script = ExtResource("16_nsy60")
 bonus_type = ExtResource("15_o2j6s")
 amount = 15
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_06ahh"]
 script = ExtResource("16_nsy60")
 bonus_type = ExtResource("17_cmmn3")
 amount = 15
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ciwob"]

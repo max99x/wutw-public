@@ -29,15 +29,15 @@ func _ready() -> void:
 	var run := Utils.get_active_run()
 
 	# Reached
-	var season_stage_index := (run.get_current_stage_index() % run.scaling.stages_per_season) + 1
+	var phase_stage_index := (run.get_current_stage_index() % run.scaling.stages_per_phase) + 1
 	@warning_ignore('integer_division')  # intentional
-	var season_index_by_stage := run.get_current_stage_index() / run.scaling.stages_per_season
+	var phase_index_by_stage := run.get_current_stage_index() / run.scaling.stages_per_phase
 	var foray_text: String
-	if season_index_by_stage == run.get_current_season_index():
-		foray_text = tr('Foray %d') % season_stage_index
+	if phase_index_by_stage == run.get_current_phase_index():
+		foray_text = tr('Foray %d') % phase_stage_index
 	else:
 		foray_text = tr('Convergence')
-	(%ReachedLabel as Label).text = tr('Phase %d - %s') % [run.get_current_season_index() + 1, foray_text]
+	(%ReachedLabel as Label).text = tr('Phase %d - %s') % [run.get_current_phase_index() + 1, foray_text]
 
 	# Insights
 	var granted_insights := _get_granted_insights()

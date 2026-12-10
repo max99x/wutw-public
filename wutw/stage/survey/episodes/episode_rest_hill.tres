@@ -27,7 +27,7 @@ _is_horizontal = false
 script = ExtResource("8_isclt")
 bonus_type = ExtResource("7_7vsxx")
 amount = 20
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_v03f7"]

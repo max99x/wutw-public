@@ -27,7 +27,7 @@ _is_horizontal = false
 script = ExtResource("7_yo0ng")
 bonus_type = ExtResource("6_slwur")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_p6a6q"]
@@ -35,7 +35,7 @@ script = ExtResource("9_emq05")
 bonus_type = ExtResource("8_8wlxb")
 min_count = -1
 max_count = 50
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_tty1q"]
 script = ExtResource("5_5n47g")
@@ -57,7 +57,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("13_qmjp2")
 aspect_type = ExtResource("12_jg1d8")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_2iidw"]
 script = ExtResource("5_5n47g")
@@ -72,7 +72,7 @@ The monk considers, contemplating the blossoming tree standing nearby. He instru
 script = ExtResource("7_yo0ng")
 bonus_type = ExtResource("14_lw4ne")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_3kbwl"]
@@ -80,7 +80,7 @@ script = ExtResource("9_emq05")
 bonus_type = ExtResource("15_2baj8")
 min_count = 20
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_dsvy1"]
 script = ExtResource("5_5n47g")

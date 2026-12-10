@@ -29,7 +29,7 @@ metadata/_custom_type_script = "uid://dn8pkjcp04brm"
 script = ExtResource("2_sqech")
 label = "Dig the pack out with chisels."
 aspects = Array[ExtResource("3_tuvg0")]([ExtResource("4_g58no"), ExtResource("4_g58no")])
-aspects_per_season = Array[ExtResource("3_tuvg0")]([null])
+aspects_per_phase = Array[ExtResource("3_tuvg0")]([null])
 outcome = SubResource("Resource_trtbi")
 outcome_text = "The scouts use mallets to hammer in chisels and free the pack from the ice. It takes some time for the pack itself to thaw, but when it's finally warm enough to unpack, they find inside an ancient map of the whole region that used to include this shard."
 
@@ -55,7 +55,7 @@ metadata/_custom_type_script = "uid://cbnw4a13y5x8c"
 script = ExtResource("2_sqech")
 label = "Melt the ice with fire."
 aspects = Array[ExtResource("3_tuvg0")]([ExtResource("6_ptac1"), ExtResource("6_ptac1")])
-aspects_per_season = Array[ExtResource("3_tuvg0")]([null])
+aspects_per_phase = Array[ExtResource("3_tuvg0")]([null])
 outcome = SubResource("Resource_0eiya")
 outcome_text = "The fire has to be refueled several times until its heat is enough to melt the ice, but eventually the pack is freed. Inside the scouts find an ancient map of the whole region that used to include this shard."
 
@@ -63,7 +63,7 @@ outcome_text = "The fire has to be refueled several times until its heat is enou
 script = ExtResource("11_jkila")
 bonus_type = ExtResource("10_2it8h")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_bmmv2"]
@@ -77,7 +77,7 @@ outcome_text = "The scouts mark the location of the pack on their maps and move 
 script = ExtResource("2_sqech")
 label = "Ignore the pack."
 aspects = Array[ExtResource("3_tuvg0")]([null])
-aspects_per_season = Array[ExtResource("3_tuvg0")]([null])
+aspects_per_phase = Array[ExtResource("3_tuvg0")]([null])
 outcome_text = "The survey team decides not to waste time on forgotten luggage, and moves on."
 
 [resource]

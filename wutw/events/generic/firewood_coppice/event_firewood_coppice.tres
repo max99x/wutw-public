@@ -33,7 +33,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("9_njts7")
 aspect_type = ExtResource("8_uf0v3")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_egt2j"]
 script = ExtResource("5_mylvb")
@@ -53,7 +53,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("9_njts7")
 aspect_type = ExtResource("11_q2skw")
 min_count = 5
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_06ahh"]
 script = ExtResource("5_mylvb")
@@ -74,7 +74,7 @@ script = ExtResource("15_d1a1h")
 bonus_type = ExtResource("14_ohol0")
 min_count = 20
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_nthfn"]
 script = ExtResource("5_mylvb")
@@ -89,7 +89,7 @@ Little is left of the wood by the time the fire dies, but the settlers will long
 script = ExtResource("17_2qbe0")
 bonus_type = ExtResource("16_uwdue")
 amount = 10
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_2myy3"]

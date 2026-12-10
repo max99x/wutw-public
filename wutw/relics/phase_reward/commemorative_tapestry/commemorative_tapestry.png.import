@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cec2eju4dker6"
-path.s3tc="res://.godot/imported/field_scroll.png-ea0ef9f3e0d12c938f2e99dde38ac7c1.s3tc.ctex"
-path.etc2="res://.godot/imported/field_scroll.png-ea0ef9f3e0d12c938f2e99dde38ac7c1.etc2.ctex"
+uid="uid://dtafxtd1khqts"
+path.s3tc="res://.godot/imported/commemorative_tapestry.png-617ff566c99a7c99437aff6055fb9966.s3tc.ctex"
+path.etc2="res://.godot/imported/commemorative_tapestry.png-617ff566c99a7c99437aff6055fb9966.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://relics/season_reward/field_scroll/field_scroll.png"
-dest_files=["res://.godot/imported/field_scroll.png-ea0ef9f3e0d12c938f2e99dde38ac7c1.s3tc.ctex", "res://.godot/imported/field_scroll.png-ea0ef9f3e0d12c938f2e99dde38ac7c1.etc2.ctex"]
+source_file="res://relics/phase_reward/commemorative_tapestry/commemorative_tapestry.png"
+dest_files=["res://.godot/imported/commemorative_tapestry.png-617ff566c99a7c99437aff6055fb9966.s3tc.ctex", "res://.godot/imported/commemorative_tapestry.png-617ff566c99a7c99437aff6055fb9966.etc2.ctex"]
 
 [params]
 

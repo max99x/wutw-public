@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="HistoricalRecord" format=3 uid="uid://b60xa080vpg15"]
 
 [ext_resource type="Script" uid="uid://drisaysp0dkrp" path="res://hub/museum/historical_record.gd" id="1_ja061"]
-[ext_resource type="Texture2D" uid="uid://qleekokspww4" path="res://relics/season_reward/threadbound_bundle/threadbound_bundle.png" id="1_ndd7m"]
+[ext_resource type="Texture2D" uid="uid://qleekokspww4" path="res://relics/phase_reward/threadbound_bundle/threadbound_bundle.png" id="1_ndd7m"]
 
 [resource]
 script = ExtResource("1_ja061")

@@ -33,7 +33,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("2_uakfi")
 label = "Rest on the beach."
 aspects = Array[ExtResource("3_fi6ru")]([ExtResource("4_cf26e")])
-aspects_per_season = Array[ExtResource("3_fi6ru")]([null])
+aspects_per_phase = Array[ExtResource("3_fi6ru")]([null])
 outcome = SubResource("Resource_1qbir")
 outcome_text = "The scouts decide to stay on the beach and relax for a while. They lie on the warm sand and watch the clouds pass.
 
@@ -48,7 +48,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_uakfi")
 label = "Explore the cliffs."
 aspects = Array[ExtResource("3_fi6ru")]([ExtResource("7_vethu")])
-aspects_per_season = Array[ExtResource("3_fi6ru")]([null])
+aspects_per_phase = Array[ExtResource("3_fi6ru")]([null])
 outcome = SubResource("Resource_j5dtk")
 outcome_text = "The scouts climb the cliffs surrounding the cove. The grass there smells sweet, and bees buzz back and forth among the scattered wildflowers.
 
@@ -60,14 +60,14 @@ Once they take a moment to pay attention, they see that the surrounding stone ha
 script = ExtResource("14_2xcs4")
 bonus_type = ExtResource("13_ivn5m")
 amount = 10
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_gpq0q"]
 script = ExtResource("14_2xcs4")
 bonus_type = ExtResource("15_cosrn")
 amount = 10
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ef40v"]
@@ -79,7 +79,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("2_uakfi")
 label = "Row along the shore."
 aspects = Array[ExtResource("3_fi6ru")]([ExtResource("10_tcldj")])
-aspects_per_season = Array[ExtResource("3_fi6ru")]([null])
+aspects_per_phase = Array[ExtResource("3_fi6ru")]([null])
 outcome = SubResource("Resource_ef40v")
 outcome_text = "The surveyors get into their boats and let the current carry them along the shoreline.
 
@@ -89,14 +89,14 @@ As they watch the cliffs drift by, they spot a nearly perfect hole cut into the 
 script = ExtResource("14_2xcs4")
 bonus_type = ExtResource("15_cosrn")
 amount = -10
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_jgsr8"]
 script = ExtResource("2_uakfi")
 label = "Leave the cove."
 aspects = Array[ExtResource("3_fi6ru")]([null])
-aspects_per_season = Array[ExtResource("3_fi6ru")]([null])
+aspects_per_phase = Array[ExtResource("3_fi6ru")]([null])
 outcome = SubResource("Resource_b01es")
 outcome_text = "The explorers decide to continue their journey elsewhere, leaving the secluded beach unexplored."
 

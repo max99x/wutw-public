@@ -56,7 +56,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("13_df7b3")
 aspect_type = ExtResource("12_gy47v")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_tin4f"]
 script = ExtResource("9_dvcb2")
@@ -76,7 +76,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("13_df7b3")
 aspect_type = ExtResource("15_bqkmq")
 min_count = 4
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_lrob3"]
 script = ExtResource("9_dvcb2")
@@ -91,7 +91,7 @@ The crowd is satisfied, but the farm has lost a pest controller."
 script = ExtResource("17_m3qxx")
 bonus_type = ExtResource("16_8fnsp")
 amount = -25
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_gegyu"]
@@ -99,7 +99,7 @@ script = ExtResource("19_wbxq6")
 bonus_type = ExtResource("18_o3be4")
 min_count = 30
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_rwd8s"]
 script = ExtResource("9_dvcb2")

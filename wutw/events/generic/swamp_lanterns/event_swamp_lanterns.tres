@@ -31,7 +31,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("9_utqk7")
 aspect_type = ExtResource("8_75qge")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_s8tvx"]
 script = ExtResource("5_kufry")
@@ -53,7 +53,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("9_utqk7")
 aspect_type = ExtResource("12_5gdhs")
 min_count = 4
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_2mpvt"]
 script = ExtResource("5_kufry")
@@ -70,14 +70,14 @@ When he finally gives up, he finds the umbrella missing, in its place a small pi
 script = ExtResource("14_kh3jw")
 bonus_type = ExtResource("13_2hgoj")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_snkbq"]
 script = ExtResource("9_utqk7")
 aspect_type = ExtResource("15_3csa1")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_didtq"]
 script = ExtResource("5_kufry")

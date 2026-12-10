@@ -12,7 +12,7 @@ companion_id = "tai"
 companion_name = "Sea Bream"
 description = "A warm-hearted companion, happiest when others succeed."
 image = ExtResource("1_nqlit")
-markedup_ability_description = "Satisfy 5 points of a random <term_lower:stage_goal>. Amount increases by 5 every <term_lower:season>.
+markedup_ability_description = "Satisfy 5 points of a random <term_lower:stage_goal>. Amount increases by 5 every <term_lower:phase>.
 
 Cost: [img width=1.5em height=1.5em]res://aspects/types/universal_slot.png[/img] [img width=1.5em height=1.5em]res://aspects/types/universal_slot.png[/img] (up to 5 times per <term_lower:stage>, +[img width=1.5em height=1.5em4]res://aspects/types/universal_slot.png[/img] per use)"
 scene = ExtResource("1_tqwm6")

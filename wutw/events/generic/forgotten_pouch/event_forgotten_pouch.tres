@@ -33,7 +33,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("12_1783j")
 bonus_type = ExtResource("10_jb6re")
 amount = -50
-extra_per_season = -50
+extra_per_phase = -50
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_kq0vx"]
@@ -46,7 +46,7 @@ script = ExtResource("9_7ucq0")
 bonus_type = ExtResource("8_kq0vx")
 min_count = -1
 max_count = 50
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_2stvf"]
 script = ExtResource("5_qd7hq")
@@ -65,7 +65,7 @@ script = ExtResource("9_7ucq0")
 bonus_type = ExtResource("8_kq0vx")
 min_count = 30
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_kio1v"]
 script = ExtResource("5_qd7hq")
@@ -82,14 +82,14 @@ She smiles in relief at the sight of the pouch.
 script = ExtResource("12_1783j")
 bonus_type = ExtResource("8_kq0vx")
 amount = 20
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_7ucq0"]
 script = ExtResource("17_as6xq")
 aspect_type = ExtResource("16_jb6re")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 metadata/_custom_type_script = "uid://cjdop1iab2efw"
 
 [sub_resource type="Resource" id="Resource_df5af"]

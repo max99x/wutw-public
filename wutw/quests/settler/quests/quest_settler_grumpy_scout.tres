@@ -6,7 +6,7 @@
 [ext_resource type="Script" uid="uid://dubk46gum5oed" path="res://characters/jobs/job.gd" id="4_mfye6"]
 [ext_resource type="Resource" uid="uid://co3g6h6pf13ta" path="res://characters/jobs/job_porter.tres" id="5_see75"]
 [ext_resource type="Resource" uid="uid://dli7oi3la1ubv" path="res://characters/jobs/job_guard.tres" id="6_niao0"]
-[ext_resource type="Resource" uid="uid://blf4pbxl5dj72" path="res://relics/season_reward/field_scroll/relic_field_scroll.tres" id="8_5hpfe"]
+[ext_resource type="Resource" uid="uid://blf4pbxl5dj72" path="res://relics/phase_reward/field_scroll/relic_field_scroll.tres" id="8_4yayv"]
 [ext_resource type="Script" uid="uid://cd4swbq3t72je" path="res://quests/settler/settler_quest_reward.gd" id="9_us8ma"]
 [ext_resource type="Script" uid="uid://0k12wwnmq50h" path="res://quests/settler/rewards/settler_quest_reward_add_relic.gd" id="11_00n5b"]
 [ext_resource type="Script" uid="uid://d2v2u8566xwt4" path="res://quests/settler/goals/settler_quest_goal_num_survey_episodes.gd" id="12_apk6s"]
@@ -19,7 +19,7 @@ metadata/_custom_type_script = "uid://dfdiwag264fbv"
 
 [sub_resource type="Resource" id="Resource_mlo6m"]
 script = ExtResource("11_00n5b")
-relic = ExtResource("8_5hpfe")
+relic = ExtResource("8_4yayv")
 metadata/_custom_type_script = "uid://0k12wwnmq50h"
 
 [sub_resource type="Resource" id="Resource_6feqn"]

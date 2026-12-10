@@ -33,7 +33,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("9_nq21l")
 aspect_type = ExtResource("8_ldqdd")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_mn1kc"]
 script = ExtResource("5_5hxe2")
@@ -52,7 +52,7 @@ The kite catches the wind perfectly, and is left floating motionless, as if pinn
 script = ExtResource("11_2rgrv")
 bonus_type = ExtResource("10_dlotw")
 amount = 20
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_b8wfm"]
@@ -60,7 +60,7 @@ script = ExtResource("13_nnk1q")
 bonus_type = ExtResource("12_lwud3")
 min_count = 30
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_10ls2"]
 script = ExtResource("5_5hxe2")
@@ -77,14 +77,14 @@ The settlers fly their kites in polite, distinct circles. It is undeniably safer
 script = ExtResource("11_2rgrv")
 bonus_type = ExtResource("12_lwud3")
 amount = 20
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_twotf"]
 script = ExtResource("9_nq21l")
 aspect_type = ExtResource("14_xstf2")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_nx2w7"]
 script = ExtResource("5_5hxe2")
@@ -101,14 +101,14 @@ When the display finally lands, an impromptu celebration breaks out, uniting the
 script = ExtResource("11_2rgrv")
 bonus_type = ExtResource("17_xie20")
 amount = 20
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_v0v1m"]
 script = ExtResource("11_2rgrv")
 bonus_type = ExtResource("10_dlotw")
 amount = -15
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_w3tyb"]

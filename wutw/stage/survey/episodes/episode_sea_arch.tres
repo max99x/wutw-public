@@ -24,14 +24,14 @@ _is_horizontal = false
 script = ExtResource("6_r0w3e")
 bonus_type = ExtResource("5_jjak6")
 amount = 10
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_831j0"]
 script = ExtResource("2_ryrc3")
 label = "Use rope."
 aspects = Array[ExtResource("3_r7eoy")]([ExtResource("4_j4s6g")])
-aspects_per_season = Array[ExtResource("3_r7eoy")]([null])
+aspects_per_phase = Array[ExtResource("3_r7eoy")]([null])
 outcome = SubResource("Resource_d1arc")
 outcome_text = "The whole group works together, tying a long rope into knots, and throwing it up to the stranded scout.
 
@@ -41,14 +41,14 @@ He ties the rope around his waist, secures it to a large boulder, then uses the 
 script = ExtResource("6_r0w3e")
 bonus_type = ExtResource("5_jjak6")
 amount = 10
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_pjkqs"]
 script = ExtResource("2_ryrc3")
 label = "Use a tree trunk."
 aspects = Array[ExtResource("3_r7eoy")]([ExtResource("7_2v633")])
-aspects_per_season = Array[ExtResource("3_r7eoy")]([null])
+aspects_per_phase = Array[ExtResource("3_r7eoy")]([null])
 outcome = SubResource("Resource_xpcdu")
 outcome_text = "The group works together, picking up a large dead tree they find lying in the sand and dragging it to the arch.
 
@@ -63,7 +63,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("2_ryrc3")
 label = "Dare him to jump."
 aspects = Array[ExtResource("3_r7eoy")]([ExtResource("8_3rh54")])
-aspects_per_season = Array[ExtResource("3_r7eoy")]([null])
+aspects_per_phase = Array[ExtResource("3_r7eoy")]([null])
 outcome = SubResource("Resource_v476b")
 outcome_text = "Knowing their friend to be a strong swimmer, the other scouts encourage him to jump into the water. 
 
@@ -78,7 +78,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_ryrc3")
 label = "Let him deal with it."
 aspects = Array[ExtResource("3_r7eoy")]([null])
-aspects_per_season = Array[ExtResource("3_r7eoy")]([null])
+aspects_per_phase = Array[ExtResource("3_r7eoy")]([null])
 outcome = SubResource("Resource_arx8d")
 outcome_text = "The scout makes it two thirds of the way down before his foot slips on the wet rocks and he comes hurtling down.
 

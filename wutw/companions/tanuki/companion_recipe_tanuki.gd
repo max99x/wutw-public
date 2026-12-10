@@ -5,7 +5,7 @@ static var ASPECT_SLOT_SCENE := AsyncLoadedResource.new('res://aspects/slot/aspe
 
 const MAX_SLOTS := 6
 const BASE_AMOUNT := 10
-const AMOUNT_PER_SEASON := 5
+const AMOUNT_PER_PHASE := 5
 
 signal bonus_selected
 
@@ -42,7 +42,7 @@ func _add_slot() -> void:
 	%AspectsList.add_child(aspect_slot)
 
 func _make_tooltip_text() -> String:
-	var amount := BASE_AMOUNT + AMOUNT_PER_SEASON * Utils.get_active_run().get_current_season_index()
+	var amount := BASE_AMOUNT + AMOUNT_PER_PHASE * Utils.get_active_run().get_current_phase_index()
 	var description := tr('Gain %d points of a <term:bonus> of your choice.') % amount
 	var companion_resource := _get_companion()
 	return (tr('<header_font_size>[b]%s <term:companion> Ability[/b][/font_size]\n%s') %
@@ -88,7 +88,7 @@ func _update_state_style() -> void:
 
 func _on_bonus_selected(bonus_type: BonusType) -> void:
 	var run := Utils.get_active_run()
-	var amount := BASE_AMOUNT + AMOUNT_PER_SEASON * run.get_current_season_index()
+	var amount := BASE_AMOUNT + AMOUNT_PER_PHASE * run.get_current_phase_index()
 	run.gain_bonus(BonusGain.new(bonus_type, amount, self))
 	(%ChoiceContainer as Control).visible = false
 

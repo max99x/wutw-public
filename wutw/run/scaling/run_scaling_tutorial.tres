@@ -2,11 +2,11 @@
 
 [ext_resource type="Script" uid="uid://bjknrkh0imenj" path="res://run/scaling/run_scaling.gd" id="1_2q8g8"]
 [ext_resource type="Script" uid="uid://cocdm5ulvrs8m" path="res://relics/relic.gd" id="2_ka7iy"]
-[ext_resource type="Resource" uid="uid://osq5evwru38y" path="res://relics/season_reward/threadbound_bundle/relic_threadbound_bundle.tres" id="3_35kas"]
-[ext_resource type="Resource" uid="uid://bvjcjelphv3c1" path="res://relics/season_reward/reed_case/relic_reed_case.tres" id="4_hnw43"]
-[ext_resource type="Resource" uid="uid://bh2cfvs5araog" path="res://relics/season_reward/commemorative_tapestry/relic_commemorative_tapestry.tres" id="5_22sqc"]
-[ext_resource type="Resource" uid="uid://blf4pbxl5dj72" path="res://relics/season_reward/field_scroll/relic_field_scroll.tres" id="6_3yys7"]
-[ext_resource type="Resource" uid="uid://bl1ikyn47dhtu" path="res://relics/season_reward/tiny_abacus/relic_tiny_abacus.tres" id="7_35weu"]
+[ext_resource type="Resource" uid="uid://osq5evwru38y" path="res://relics/phase_reward/threadbound_bundle/relic_threadbound_bundle.tres" id="3_35kas"]
+[ext_resource type="Resource" uid="uid://bvjcjelphv3c1" path="res://relics/phase_reward/reed_case/relic_reed_case.tres" id="4_hnw43"]
+[ext_resource type="Resource" uid="uid://bh2cfvs5araog" path="res://relics/phase_reward/commemorative_tapestry/relic_commemorative_tapestry.tres" id="5_22sqc"]
+[ext_resource type="Resource" uid="uid://blf4pbxl5dj72" path="res://relics/phase_reward/field_scroll/relic_field_scroll.tres" id="6_3yys7"]
+[ext_resource type="Resource" uid="uid://bl1ikyn47dhtu" path="res://relics/phase_reward/tiny_abacus/relic_tiny_abacus.tres" id="7_35weu"]
 
 [sub_resource type="Curve" id="Curve_n0kst"]
 _limits = [0.0, 1.5, 0.0, 30.0]
@@ -58,11 +58,11 @@ point_count = 5
 [resource]
 script = ExtResource("1_2q8g8")
 stage_goal_amounts = SubResource("Curve_mscpb")
-stages_per_season = 100
+stages_per_phase = 100
 haunting_probability = SubResource("Curve_2q8g8")
 card_tier_weights = Array[Curve]([SubResource("Curve_n0kst"), SubResource("Curve_3ejx5"), SubResource("Curve_nrhan"), SubResource("Curve_6uvb1"), SubResource("Curve_k1rol"), SubResource("Curve_b6g4r")])
 insights_per_stage = SubResource("Curve_pouar")
 insights_harmonization_multilier = 6
-season_relic_reward_pool = Array[ExtResource("2_ka7iy")]([ExtResource("3_35kas"), ExtResource("4_hnw43"), ExtResource("5_22sqc"), ExtResource("6_3yys7"), ExtResource("7_35weu")])
+phase_relic_reward_pool = Array[ExtResource("2_ka7iy")]([ExtResource("3_35kas"), ExtResource("4_hnw43"), ExtResource("5_22sqc"), ExtResource("6_3yys7"), ExtResource("7_35weu")])
 settlement_radius = SubResource("Curve_mktcr")
 metadata/_custom_type_script = "uid://bjknrkh0imenj"

@@ -47,7 +47,7 @@ script = ExtResource("10_xsgct")
 bonus_type = ExtResource("9_51j4q")
 min_count = 40
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_0bb2h"]
 script = ExtResource("6_ec7aj")
@@ -114,7 +114,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("21_t5an0")
 aspect_type = ExtResource("20_2qblj")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_bcijt"]
 script = ExtResource("6_ec7aj")
@@ -131,7 +131,7 @@ They watch from a safe distance as the roof of the hall buckles and promptly cav
 script = ExtResource("23_82jtu")
 bonus_type = ExtResource("22_kfyj7")
 amount = -20
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_h0id1"]

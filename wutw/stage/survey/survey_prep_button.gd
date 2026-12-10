@@ -24,9 +24,9 @@ signal pressed
 		base_cost = value
 		if is_node_ready():
 			_recreate()
-@export var cost_per_season: int = 50:
+@export var cost_per_phase: int = 50:
 	set(value):
-		cost_per_season = value
+		cost_per_phase = value
 		if is_node_ready():
 			_recreate()
 @export var run_var: RunVars.Var:
@@ -85,4 +85,4 @@ func _get_cost() -> int:
 	if Utils.is_in_editor():
 		return base_cost
 	else:
-		return base_cost + Utils.get_active_run().get_current_season_index() * cost_per_season
+		return base_cost + Utils.get_active_run().get_current_phase_index() * cost_per_phase

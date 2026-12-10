@@ -55,7 +55,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("2_3s006")
 label = "Dismantle the cart first."
 aspects = Array[ExtResource("3_pkasv")]([ExtResource("7_f3acn")])
-aspects_per_season = Array[ExtResource("3_pkasv")]([null])
+aspects_per_phase = Array[ExtResource("3_pkasv")]([null])
 outcome = SubResource("Resource_mvbfe")
 outcome_text = "One of the scouts suggests taking the cart apart and carrying it piece by piece. The plan works perfectly until someone manages to drop one of the wheels, which is quickly carried off by the current. The settler is left heartbroken, waiting for the rest of the expedition to catch up."
 
@@ -63,14 +63,14 @@ outcome_text = "One of the scouts suggests taking the cart apart and carrying it
 script = ExtResource("14_jpogy")
 bonus_type = ExtResource("13_yw6kb")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_v5flc"]
 script = ExtResource("14_jpogy")
 bonus_type = ExtResource("15_xytmk")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_lxfjq"]
@@ -82,7 +82,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("2_3s006")
 label = "Take the settler along instead."
 aspects = Array[ExtResource("3_pkasv")]([ExtResource("12_d52uo")])
-aspects_per_season = Array[ExtResource("3_pkasv")]([null])
+aspects_per_phase = Array[ExtResource("3_pkasv")]([null])
 outcome = SubResource("Resource_lxfjq")
 outcome_text = "It is a waste to leave all these supplies behind, but that cart was never going to fit over the bridge. The settler decides to let it go and join the survey team. At least they'll always have someone around to help."
 
@@ -90,14 +90,14 @@ outcome_text = "It is a waste to leave all these supplies behind, but that cart 
 script = ExtResource("14_jpogy")
 bonus_type = ExtResource("15_xytmk")
 amount = -15
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ece21"]
 script = ExtResource("2_3s006")
 label = "Leave the settler alone."
 aspects = Array[ExtResource("3_pkasv")]([null])
-aspects_per_season = Array[ExtResource("3_pkasv")]([null])
+aspects_per_phase = Array[ExtResource("3_pkasv")]([null])
 outcome = SubResource("Resource_xf84g")
 outcome_text = "The survey team bows an apology and carries on, certain that their mission is too important to stop and help bystanders."
 

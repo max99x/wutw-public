@@ -60,7 +60,7 @@ script = ExtResource("11_k6wat")
 bonus_type = ExtResource("10_n6c7v")
 min_count = 30
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 metadata/_custom_type_script = "uid://dfaio0ey0wbra"
 
 [sub_resource type="Resource" id="Resource_qar7k"]
@@ -76,14 +76,14 @@ metadata/_custom_type_script = "uid://dlmpygdk2j680"
 script = ExtResource("13_ij4wj")
 bonus_type = ExtResource("12_8fn6d")
 amount = 15
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_vmr3k"]
 script = ExtResource("1_fs755")
 label = "Gather edible plants."
 aspects = Array[ExtResource("2_ctqc8")]([null])
-aspects_per_season = Array[ExtResource("2_ctqc8")]([null])
+aspects_per_phase = Array[ExtResource("2_ctqc8")]([null])
 outcome = SubResource("Resource_i8nrn")
 outcome_text = "Several members of the team walk the camp perimeter gathering berries and wild roots. Just enough for a humble dinner."
 metadata/_custom_type_script = "uid://dlmpygdk2j680"

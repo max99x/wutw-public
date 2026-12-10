@@ -26,7 +26,7 @@ _is_horizontal = false
 script = ExtResource("6_nmb2j")
 bonus_type = ExtResource("5_r0ixb")
 amount = -10
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_cxusv"]
@@ -40,7 +40,7 @@ outcome_text = "The overburdened scout finally submits to the social pressure an
 script = ExtResource("6_nmb2j")
 bonus_type = ExtResource("7_5ra75")
 amount = -10
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_fj2ee"]
@@ -60,7 +60,7 @@ script = ExtResource("11_7coy2")
 bonus_type = ExtResource("10_ef3ro")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_fr5nf"]
 script = ExtResource("2_mdb36")

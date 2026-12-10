@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://dubk46gum5oed" path="res://characters/jobs/job.gd" id="3_r18s7"]
 [ext_resource type="Resource" uid="uid://b7xcctjgthxw7" path="res://characters/jobs/job_merchant.tres" id="4_khfem"]
 [ext_resource type="Script" uid="uid://cd4swbq3t72je" path="res://quests/settler/settler_quest_reward.gd" id="5_0n4f3"]
-[ext_resource type="Resource" uid="uid://bl1ikyn47dhtu" path="res://relics/season_reward/tiny_abacus/relic_tiny_abacus.tres" id="6_op2s4"]
+[ext_resource type="Resource" uid="uid://bl1ikyn47dhtu" path="res://relics/phase_reward/tiny_abacus/relic_tiny_abacus.tres" id="6_ds7qw"]
 [ext_resource type="Script" uid="uid://0k12wwnmq50h" path="res://quests/settler/rewards/settler_quest_reward_add_relic.gd" id="7_6m11i"]
 [ext_resource type="Script" uid="uid://1na7ymvvvbby" path="res://quests/settler/quest_settler.gd" id="7_ilfwg"]
 [ext_resource type="Script" uid="uid://bxua8gxfjp2wy" path="res://quests/settler/settler_quest_goal.gd" id="8_ny1sa"]
@@ -18,7 +18,7 @@ metadata/_custom_type_script = "uid://bftb8f7y528m8"
 
 [sub_resource type="Resource" id="Resource_njftj"]
 script = ExtResource("7_6m11i")
-relic = ExtResource("6_op2s4")
+relic = ExtResource("6_ds7qw")
 metadata/_custom_type_script = "uid://0k12wwnmq50h"
 
 [sub_resource type="Resource" id="Resource_600mc"]

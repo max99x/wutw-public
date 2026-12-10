@@ -30,7 +30,7 @@ _is_horizontal = false
 script = ExtResource("8_kxxoo")
 bonus_type = ExtResource("7_5hisg")
 amount = 25
-extra_per_season = 25
+extra_per_phase = 25
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_h3yx7"]
@@ -67,7 +67,7 @@ metadata/_custom_type_script = "uid://cbnw4a13y5x8c"
 script = ExtResource("2_6di8s")
 label = "Return it to its nest."
 aspects = Array[ExtResource("3_6njkv")]([ExtResource("4_6fwsx")])
-aspects_per_season = Array[ExtResource("3_6njkv")]([null])
+aspects_per_phase = Array[ExtResource("3_6njkv")]([null])
 outcome = SubResource("Resource_tjq03")
 outcome_text = "Fearing for the chick's odds of survival, the surveyors decide to return it to the nest.
 
@@ -79,14 +79,14 @@ The adult hawk flies away and starts circling above, letting the scout safely de
 script = ExtResource("8_kxxoo")
 bonus_type = ExtResource("7_5hisg")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_khd6g"]
 script = ExtResource("2_6di8s")
 label = "Move it to a safe spot."
 aspects = Array[ExtResource("3_6njkv")]([ExtResource("13_5dd27")])
-aspects_per_season = Array[ExtResource("3_6njkv")]([null])
+aspects_per_phase = Array[ExtResource("3_6njkv")]([null])
 outcome = SubResource("Resource_luco3")
 outcome_text = "Fearing for the chick's odds of survival, the surveyors gently move the nestling so it lies sheltered among the roots of the tree.
 
@@ -112,14 +112,14 @@ Soon a young hawk will follow them everywhere."
 script = ExtResource("8_kxxoo")
 bonus_type = ExtResource("7_5hisg")
 amount = -5
-extra_per_season = -5
+extra_per_phase = -5
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_h2na2"]
 script = ExtResource("2_6di8s")
 label = "Leave it alone."
 aspects = Array[ExtResource("3_6njkv")]([null])
-aspects_per_season = Array[ExtResource("3_6njkv")]([null])
+aspects_per_phase = Array[ExtResource("3_6njkv")]([null])
 outcome = SubResource("Resource_wfu6h")
 outcome_text = "The group decides to leave the nestling where it is.
 

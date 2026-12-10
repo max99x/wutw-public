@@ -31,14 +31,14 @@ _is_horizontal = false
 script = ExtResource("7_iu7gc")
 bonus_type = ExtResource("6_3x30p")
 amount = 20
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_3x30p"]
 script = ExtResource("7_iu7gc")
 bonus_type = ExtResource("8_8i4ig")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_iu7gc"]
@@ -60,7 +60,7 @@ The custom evolves."
 script = ExtResource("7_iu7gc")
 bonus_type = ExtResource("8_8i4ig")
 amount = 20
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_8mfyw"]
@@ -92,7 +92,7 @@ From the drawer, the host retrieves a whisk and offers it to the guests as a mem
 script = ExtResource("7_iu7gc")
 bonus_type = ExtResource("6_3x30p")
 amount = -20
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_2stvf"]

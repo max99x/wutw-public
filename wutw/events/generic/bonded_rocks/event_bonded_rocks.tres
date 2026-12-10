@@ -32,7 +32,7 @@ script = ExtResource("9_473bt")
 bonus_type = ExtResource("8_6djr7")
 min_count = 20
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_hywt7"]
 script = ExtResource("5_07nl5")
@@ -53,7 +53,7 @@ script = ExtResource("9_473bt")
 bonus_type = ExtResource("11_0qspe")
 min_count = 20
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_ms120"]
 script = ExtResource("5_07nl5")
@@ -74,7 +74,7 @@ script = ExtResource("9_473bt")
 bonus_type = ExtResource("13_tmaky")
 min_count = 20
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_v628d"]
 script = ExtResource("5_07nl5")
@@ -89,7 +89,7 @@ Days later, the two rocks are exactly the same size, though one is covered in ch
 script = ExtResource("15_4jokh")
 bonus_type = ExtResource("14_mco5d")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_iqp8b"]

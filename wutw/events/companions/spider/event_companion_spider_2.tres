@@ -59,7 +59,7 @@ script = ExtResource("12_0elgb")
 bonus_type = ExtResource("11_xf01v")
 min_count = 30
 max_count = -1
-extra_per_season = 15
+extra_per_phase = 15
 
 [sub_resource type="Resource" id="Resource_ibkjf"]
 script = ExtResource("6_o336f")
@@ -74,14 +74,14 @@ They retrieve a cache of ancient scrolls without destroying the nest, but everyo
 script = ExtResource("14_8xyg6")
 bonus_type = ExtResource("13_ovkbl")
 amount = -20
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_6aoyn"]
 script = ExtResource("14_8xyg6")
 bonus_type = ExtResource("15_3k4fg")
 amount = -20
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_jqhxq"]
@@ -93,7 +93,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("17_nrl4j")
 aspect_type = ExtResource("16_w3clp")
 min_count = 4
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_am7ru"]
 script = ExtResource("6_o336f")
@@ -110,7 +110,7 @@ The spiders and the ancient scrolls alike are lost."
 script = ExtResource("14_8xyg6")
 bonus_type = ExtResource("15_3k4fg")
 amount = 20
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_rknc4"]
@@ -118,7 +118,7 @@ script = ExtResource("12_0elgb")
 bonus_type = ExtResource("18_6ac7v")
 min_count = 25
 max_count = -1
-extra_per_season = 15
+extra_per_phase = 15
 
 [sub_resource type="Resource" id="Resource_j0nto"]
 script = ExtResource("6_o336f")

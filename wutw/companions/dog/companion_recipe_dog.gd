@@ -30,12 +30,12 @@ func _make_tooltip_text() -> String:
 	if _is_active():
 		text += '\n\n' + tr('[b]Already active.[/b]')
 	elif not _is_available():
-		text += '\n\n' + tr('[b]Already used this <term_lower:season>.[/b]')
+		text += '\n\n' + tr('[b]Already used this <term_lower:phase>.[/b]')
 	return text
 
 func _is_available() -> bool:
 	var run := Utils.get_active_run()
-	return run.get_current_season_index() != _get_last_used_season_index()
+	return run.get_current_phase_index() != _get_last_used_phase_index()
 
 func _is_active() -> bool:
 	var run := Utils.get_active_run()
@@ -59,14 +59,14 @@ func _on_all_slots_filled() -> void:
 			(%AnimationPlayer as AnimationPlayer).queue('idle')
 			GlobalAudioSystem.play(AK.EVENTS.SFX_ANIMAL_COMPANION_DOG)
 		run.signals.inspiration_exhausted.connect(_on_inspiration_exhausted.bind(run))
-		_set_last_used_season_index(run.get_current_season_index())
+		_set_last_used_phase_index(run.get_current_phase_index())
 		run.signals.companion_ability_finished.emit(_get_companion())
 	)
 
-func _set_last_used_season_index(index: int) -> void:
+func _set_last_used_phase_index(index: int) -> void:
 	Utils.get_active_run().get_events_state().set_int('_companion_state', 'dog', index)
 
-func _get_last_used_season_index() -> int:
+func _get_last_used_phase_index() -> int:
 	return Utils.get_active_run().get_events_state().get_int_or_default('_companion_state', 'dog', -1)
 
 static func _on_inspiration_exhausted(_reason: Run.InspirationChangeReason, run: Run) -> void:

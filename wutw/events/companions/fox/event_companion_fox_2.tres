@@ -32,7 +32,7 @@ _is_horizontal = false
 script = ExtResource("11_8rwud")
 bonus_type = ExtResource("8_lkwib")
 amount = -10
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_kojkx"]
@@ -55,14 +55,14 @@ Days later they return empty-handed, having failed to find anything of note."
 script = ExtResource("11_8rwud")
 bonus_type = ExtResource("13_7qfg4")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_1stri"]
 script = ExtResource("9_umiy1")
 aspect_type = ExtResource("13_8xpy2")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_2me52"]
 script = ExtResource("6_aqgc1")
@@ -79,14 +79,14 @@ Once finished, the bridge will surely make the river safer to cross, but all the
 script = ExtResource("11_8rwud")
 bonus_type = ExtResource("14_psxsg")
 amount = -10
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_kjam1"]
 script = ExtResource("9_umiy1")
 aspect_type = ExtResource("8_va8cn")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_r0oeh"]
 script = ExtResource("6_aqgc1")

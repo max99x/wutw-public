@@ -27,14 +27,14 @@ _is_horizontal = false
 script = ExtResource("6_7ch4b")
 bonus_type = ExtResource("5_pr0ky")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_jvlif"]
 script = ExtResource("2_plm68")
 label = "Collect pine resin."
 aspects = Array[ExtResource("3_f3qwa")]([ExtResource("4_iyeb1")])
-aspects_per_season = Array[ExtResource("3_f3qwa")]([null])
+aspects_per_phase = Array[ExtResource("3_f3qwa")]([null])
 outcome = SubResource("Resource_phwd7")
 outcome_text = "The surveyors scrape resin from the trunk, the thick, gummy material sticking to their hands.
 
@@ -52,7 +52,7 @@ metadata/_custom_type_script = "uid://dadces6knf8fj"
 script = ExtResource("2_plm68")
 label = "Gather kindling."
 aspects = Array[ExtResource("3_f3qwa")]([ExtResource("7_r50fm")])
-aspects_per_season = Array[ExtResource("3_f3qwa")]([null])
+aspects_per_phase = Array[ExtResource("3_f3qwa")]([null])
 outcome = SubResource("Resource_sprvr")
 outcome_text = "The scouts gather the dry twigs and the dead branches that have fallen from the trees.
 
@@ -68,14 +68,14 @@ script = ExtResource("13_w842c")
 bonus_type = ExtResource("12_0444f")
 min_count = 15
 max_count = -1
-extra_per_season = 25
+extra_per_phase = 25
 
 [sub_resource type="Resource" id="Resource_c6w1t"]
 script = ExtResource("2_plm68")
 label = "Sketch the pines."
 requirement = SubResource("Resource_gd8a4")
 aspects = Array[ExtResource("3_f3qwa")]([ExtResource("9_ibnxw")])
-aspects_per_season = Array[ExtResource("3_f3qwa")]([null])
+aspects_per_phase = Array[ExtResource("3_f3qwa")]([null])
 outcome = SubResource("Resource_st8er")
 outcome_text = "While most of the scouts continue gathering reeds, an artist among them puts brush to paper and paints a passable depiction of the coast with its gnarled pines standing out against the clear sunset sky."
 
@@ -88,7 +88,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("2_plm68")
 label = "Rest by the pines."
 aspects = Array[ExtResource("3_f3qwa")]([null])
-aspects_per_season = Array[ExtResource("3_f3qwa")]([null])
+aspects_per_phase = Array[ExtResource("3_f3qwa")]([null])
 outcome = SubResource("Resource_n63eb")
 outcome_text = "The surveyors rest against the sturdy trunks and let the sun wash over their faces.
 

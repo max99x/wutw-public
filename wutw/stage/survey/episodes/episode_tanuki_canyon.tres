@@ -27,7 +27,7 @@ _is_horizontal = false
 script = ExtResource("8_fq765")
 bonus_type = ExtResource("7_tg3g8")
 amount = 10
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_hw7uc"]
@@ -42,7 +42,7 @@ metadata/_custom_type_script = "uid://cbnw4a13y5x8c"
 script = ExtResource("2_ocdtd")
 label = "Watch closely."
 aspects = Array[ExtResource("3_8ka6v")]([ExtResource("4_xtu5e")])
-aspects_per_season = Array[ExtResource("3_8ka6v")]([null])
+aspects_per_phase = Array[ExtResource("3_8ka6v")]([null])
 outcome = SubResource("Resource_hw7uc")
 outcome_text = "The scouts watch the critter as it stares back at them with an unflinching gaze.
 
@@ -61,7 +61,7 @@ metadata/_custom_type_script = "uid://c23hf0l6630h1"
 script = ExtResource("2_ocdtd")
 label = "Honor the spirit."
 aspects = Array[ExtResource("3_8ka6v")]([ExtResource("9_i0ap8")])
-aspects_per_season = Array[ExtResource("3_8ka6v")]([null])
+aspects_per_phase = Array[ExtResource("3_8ka6v")]([null])
 outcome = SubResource("Resource_0ijbd")
 outcome_text = "The scouts and the tanuki regard each other for a long moment.
 
@@ -73,14 +73,14 @@ When they look up, the tanuki is gone."
 script = ExtResource("8_fq765")
 bonus_type = ExtResource("12_xwc8h")
 amount = 15
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_blug2"]
 script = ExtResource("2_ocdtd")
 label = "Offer food."
 aspects = Array[ExtResource("3_8ka6v")]([ExtResource("11_86pcl")])
-aspects_per_season = Array[ExtResource("3_8ka6v")]([null])
+aspects_per_phase = Array[ExtResource("3_8ka6v")]([null])
 outcome = SubResource("Resource_o5ani")
 outcome_text = "One of the scouts kneels down and places a rice ball on the ground. The tanuki sniffs cautiously, then approaches, greedily eating the morsel.
 
@@ -96,7 +96,7 @@ metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 script = ExtResource("2_ocdtd")
 label = "Continue on."
 aspects = Array[ExtResource("3_8ka6v")]([null])
-aspects_per_season = Array[ExtResource("3_8ka6v")]([null])
+aspects_per_phase = Array[ExtResource("3_8ka6v")]([null])
 outcome = SubResource("Resource_1t6ab")
 outcome_text = "The scouts don't let fear delay them, and ignore the critter, who scampers halfway up a leaning tree trunk and watches them pass."
 

@@ -45,7 +45,7 @@ script = ExtResource("10_2agw8")
 bonus_type = ExtResource("9_vkeyy")
 min_count = 40
 max_count = -1
-extra_per_season = 60
+extra_per_phase = 60
 
 [sub_resource type="Resource" id="Resource_eb43h"]
 script = ExtResource("7_cjhtj")
@@ -62,14 +62,14 @@ The monks adopt this wisdom into their teachings, and thank the dragon spirit fo
 script = ExtResource("12_1y1kx")
 bonus_type = ExtResource("11_cgy1d")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_f72k4"]
 script = ExtResource("14_c028c")
 aspect_type = ExtResource("13_wjjo0")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_teqo2"]
 script = ExtResource("7_cjhtj")
@@ -91,7 +91,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("14_c028c")
 aspect_type = ExtResource("17_8ddhh")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_a5xa8"]
 script = ExtResource("7_cjhtj")

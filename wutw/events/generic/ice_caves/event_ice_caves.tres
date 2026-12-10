@@ -33,7 +33,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("9_ywmaa")
 aspect_type = ExtResource("8_h5dmg")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_n3lb7"]
 script = ExtResource("5_8wwhx")
@@ -48,14 +48,14 @@ They have only a moment to rush out as the wall suddenly shatters and freezing w
 script = ExtResource("11_su3v8")
 bonus_type = ExtResource("10_cavpa")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_4sd6d"]
 script = ExtResource("9_ywmaa")
 aspect_type = ExtResource("12_totk8")
 min_count = 4
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_0gr1a"]
 script = ExtResource("5_8wwhx")
@@ -76,7 +76,7 @@ script = ExtResource("16_gujvp")
 bonus_type = ExtResource("15_k1pc0")
 min_count = 60
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_4p6fn"]
 script = ExtResource("5_8wwhx")

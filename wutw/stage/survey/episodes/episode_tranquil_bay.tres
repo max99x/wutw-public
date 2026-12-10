@@ -28,7 +28,7 @@ _is_horizontal = true
 script = ExtResource("8_p2n1s")
 bonus_type = ExtResource("7_bddy4")
 amount = -20
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_0eiya"]
@@ -46,14 +46,14 @@ script = ExtResource("12_lrmfo")
 bonus_type = ExtResource("11_wyjf2")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_dkqcl"]
 script = ExtResource("2_bbjpt")
 label = "Dig the box out."
 requirement = SubResource("Resource_4mfl3")
 aspects = Array[ExtResource("3_wwac5")]([ExtResource("4_gm4fm")])
-aspects_per_season = Array[ExtResource("3_wwac5")]([null])
+aspects_per_phase = Array[ExtResource("3_wwac5")]([null])
 outcome = SubResource("Resource_trtbi")
 outcome_text = "The scouts tear up the earth, slashing at the roots with their knives.
 
@@ -65,7 +65,7 @@ When the lid is pried open, the scouts find jars of a sweet-smelling liquid, whi
 script = ExtResource("8_p2n1s")
 bonus_type = ExtResource("13_htgda")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_pakit"]
@@ -83,14 +83,14 @@ script = ExtResource("12_lrmfo")
 bonus_type = ExtResource("13_htgda")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_4njyc"]
 script = ExtResource("2_bbjpt")
 label = "Leave an offering."
 requirement = SubResource("Resource_tox85")
 aspects = Array[ExtResource("3_wwac5")]([null])
-aspects_per_season = Array[ExtResource("3_wwac5")]([null])
+aspects_per_phase = Array[ExtResource("3_wwac5")]([null])
 outcome = SubResource("Resource_a6ufw")
 outcome_text = "The surveyors dock their boat and walk onto the islet, their feet sinking into the sand.
 
@@ -102,7 +102,7 @@ The scouts leave a bowl of dried fruit behind the gate, content with the knowled
 script = ExtResource("8_p2n1s")
 bonus_type = ExtResource("7_bddy4")
 amount = -5
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_i0wr6"]

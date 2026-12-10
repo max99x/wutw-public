@@ -72,7 +72,7 @@ script = ExtResource("16_jxgkn")
 bonus_type = ExtResource("15_q3h7g")
 min_count = 35
 max_count = -1
-extra_per_season = 15
+extra_per_phase = 15
 
 [sub_resource type="Resource" id="Resource_7axqe"]
 script = ExtResource("9_u2t6u")
@@ -89,14 +89,14 @@ The danger remains, but thanks to the settlers' bravery, they are now aware of t
 script = ExtResource("18_fsevw")
 bonus_type = ExtResource("17_vkr16")
 amount = -20
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_6l3ia"]
 script = ExtResource("20_noudg")
 aspect_type = ExtResource("19_g6w7p")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_7uunl"]
 script = ExtResource("9_u2t6u")
@@ -116,7 +116,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("20_noudg")
 aspect_type = ExtResource("23_moptp")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_jk3xr"]
 script = ExtResource("9_u2t6u")

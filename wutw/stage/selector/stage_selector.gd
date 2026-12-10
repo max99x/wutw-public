@@ -62,12 +62,12 @@ func _ready() -> void:
 			spot_type_entry.visible = false
 			%StageList.add_child(spot_type_entry)
 
-		var stage_index_within_season := run.get_current_stage_index() % run.scaling.stages_per_season
-		if run.scaling.stages_per_season >= 100:  # Tutorial
-			title_label.text = tr('Foray %d') % [stage_index_within_season + 1]
+		var stage_index_within_phase := run.get_current_stage_index() % run.scaling.stages_per_phase
+		if run.scaling.stages_per_phase >= 100:  # Tutorial
+			title_label.text = tr('Foray %d') % [stage_index_within_phase + 1]
 		else:
 			title_label.text = tr('Phase %d - Foray %d of %d') % [
-				run.get_current_season_index() + 1, stage_index_within_season + 1, run.scaling.stages_per_season]
+				run.get_current_phase_index() + 1, stage_index_within_phase + 1, run.scaling.stages_per_phase]
 		(%SelectButton as Button).text = tr('Choose Foray Location')
 		(%StartButton as Button).text = tr('Start Foray')
 		run.get_stage_goal_tracker().visible = true
@@ -80,7 +80,7 @@ func _ready() -> void:
 		var spot_type_entry := SPOT_TYPE_ENTRY_SCENE.instantiate_loaded_scene() as SpotTypeEntry
 		spot_type_entry.visible = false
 		%StageList.add_child(spot_type_entry)
-		title_label.text = tr('Phase %d - Convergence') % (run.get_current_season_index() + 1)
+		title_label.text = tr('Phase %d - Convergence') % (run.get_current_phase_index() + 1)
 		(%SelectButton as Button).text = tr('Choose Capital Location')
 		(%StartButton as Button).text = tr('Start Convergence')
 		(%StartButton_ConfirmOnly as Button).text = tr('Start Convergence')
@@ -88,7 +88,7 @@ func _ready() -> void:
 		GlobalTooltipSystem.attach(title_label, _make_harmonization_text,
 			[Tooltip.RelativeDirection.BELOW], [Tooltip.Alignment.CENTERED])
 	elif mode == Mode.SURVEY:
-		title_label.text = tr('Phase %d - Regional Survey') % (run.get_current_season_index() + 1)
+		title_label.text = tr('Phase %d - Regional Survey') % (run.get_current_phase_index() + 1)
 		(%SelectButton as Button).text = tr('Choose Survey Location')
 		(%StartButton as Button).text = tr('Start Survey')
 		run.get_stage_goal_tracker().visible = false

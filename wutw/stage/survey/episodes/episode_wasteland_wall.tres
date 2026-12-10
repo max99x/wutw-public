@@ -55,7 +55,7 @@ From the top, they can see the vast wasteland stretching out before them in both
 script = ExtResource("12_5di8y")
 bonus_type = ExtResource("11_0agpn")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_invs1"]

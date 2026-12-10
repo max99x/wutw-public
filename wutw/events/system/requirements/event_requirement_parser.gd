@@ -115,13 +115,13 @@ func _parse() -> EventRequirement:
 		if not result.triggered_event:
 			return _error()
 		return result
-	elif _try('season\\s*\\('):
+	elif _try('phase\\s*\\('):
 		var regex := RegEx.create_from_string('^\\s*(-?\\d+)\\s*(?:,\\s*(-?\\d+))?\\)')
 		var regex_match := regex.search(expression.substr(index))
 		if not regex_match:
 			return _error()
 		index += regex_match.get_end()
-		var result := EventRequirement_Season.new()
+		var result := EventRequirement_Phase.new()
 		result.min_index = regex_match.get_string(1).to_int()
 		result.max_index = regex_match.get_string(2).to_int() if regex_match.get_string(2) else -1
 		return result
@@ -160,7 +160,7 @@ func _parse() -> EventRequirement:
 			return _error('invalid aspect_type id: ' + regex_match.get_string(1))
 		result.min_count = regex_match.get_string(2).to_int()
 		result.max_count = regex_match.get_string(3).to_int() if regex_match.get_string(3) else -1
-		result.extra_per_season = regex_match.get_string(4).to_int() if regex_match.get_string(4) else 0
+		result.extra_per_phase = regex_match.get_string(4).to_int() if regex_match.get_string(4) else 0
 		return result
 	elif _try('bonus\\s*\\('):
 		var regex := RegEx.create_from_string('^\\s*(\\w+)\\s*,\\s*(-?\\d+)\\s*(?:,\\s*(-?\\d+))?\\s*(?:,\\s*(-?\\d+))?\\)')
@@ -174,7 +174,7 @@ func _parse() -> EventRequirement:
 			return _error('invalid bonus_type id: ' + regex_match.get_string(1))
 		result.min_count = regex_match.get_string(2).to_int()
 		result.max_count = regex_match.get_string(3).to_int() if regex_match.get_string(3) else -1
-		result.extra_per_season = regex_match.get_string(4).to_int() if regex_match.get_string(4) else 0
+		result.extra_per_phase = regex_match.get_string(4).to_int() if regex_match.get_string(4) else 0
 		return result
 	else:
 		return _parse_eventvar_expression()

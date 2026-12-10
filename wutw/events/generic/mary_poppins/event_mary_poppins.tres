@@ -25,14 +25,14 @@ _is_horizontal = false
 script = ExtResource("7_ofsnt")
 bonus_type = ExtResource("6_sebeb")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_rx1a8"]
 script = ExtResource("9_rpyu5")
 aspect_type = ExtResource("8_xj480")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_dpp3j"]
 script = ExtResource("5_not4f")
@@ -57,7 +57,7 @@ metadata/_custom_type_script = "uid://gu7gcielbwdr"
 script = ExtResource("9_rpyu5")
 aspect_type = ExtResource("13_lyrko")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_ciwob"]
 script = ExtResource("5_not4f")

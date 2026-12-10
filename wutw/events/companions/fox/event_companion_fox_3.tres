@@ -46,7 +46,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("13_xobb6")
 aspect_type = ExtResource("14_ajmsu")
 min_count = 3
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_32k5o"]
 script = ExtResource("6_7t3xg")
@@ -61,7 +61,7 @@ They hire masons to erect stone lanterns along the path, lit every night. The fo
 script = ExtResource("15_yk85k")
 bonus_type = ExtResource("12_1c83n")
 amount = -20
-extra_per_season = -20
+extra_per_phase = -20
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ouvaa"]
@@ -69,7 +69,7 @@ script = ExtResource("14_pbvdl")
 bonus_type = ExtResource("12_1c83n")
 min_count = 20
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 metadata/_custom_type_script = "uid://dfaio0ey0wbra"
 
 [sub_resource type="Resource" id="Resource_cb64p"]

@@ -20,7 +20,7 @@ func _ready() -> void:
 		visible = false
 	else:
 		visible = true
-		pieces.append(tr('[i]It takes one <term_lower:season> to finish each trip.[/i]'))
+		pieces.append(tr('[i]It takes one <term_lower:phase> to finish each trip.[/i]'))
 		(%MarkedUpLabel as MarkedUpLabel).set_markedup_text('\n'.join(pieces), MarkedUpLabel.LinkMode.LINK)
 		_update_font_size()
 		GlobalGameSettings.changed.connect(_update_font_size)

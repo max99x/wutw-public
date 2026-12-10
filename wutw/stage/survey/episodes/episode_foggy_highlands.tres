@@ -34,7 +34,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_r0p81")
 label = "Tie everyone together."
 aspects = Array[ExtResource("3_wbt5a")]([ExtResource("4_ew2v8")])
-aspects_per_season = Array[ExtResource("3_wbt5a")]([null])
+aspects_per_phase = Array[ExtResource("3_wbt5a")]([null])
 outcome = SubResource("Resource_d1arc")
 outcome_text = "The scouts tie themselves together with a long rope before the fog reaches them. This way, no one can become separated from the group.
 
@@ -47,14 +47,14 @@ Crisis is averted when her teammates manage to pull her back up, but everyone is
 script = ExtResource("9_804xw")
 bonus_type = ExtResource("8_gldtv")
 amount = 20
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_o2x1j"]
 script = ExtResource("2_r0p81")
 label = "Camp right here."
 aspects = Array[ExtResource("3_wbt5a")]([ExtResource("7_punbs")])
-aspects_per_season = Array[ExtResource("3_wbt5a")]([null])
+aspects_per_phase = Array[ExtResource("3_wbt5a")]([null])
 outcome = SubResource("Resource_1a7fo")
 outcome_text = "The scouts decide to camp right where they are before the fog catches up to them.
 
@@ -71,7 +71,7 @@ metadata/_custom_type_script = "uid://c72da5id7avtu"
 script = ExtResource("2_r0p81")
 label = "Look for shelter."
 aspects = Array[ExtResource("3_wbt5a")]([ExtResource("10_1wn00"), ExtResource("11_3le0g")])
-aspects_per_season = Array[ExtResource("3_wbt5a")]([null])
+aspects_per_phase = Array[ExtResource("3_wbt5a")]([null])
 outcome = SubResource("Resource_x1gg7")
 outcome_text = "The scouts scatter, looking for places to shelter. One gasps and points at the ground.
 
@@ -88,7 +88,7 @@ metadata/_custom_type_script = "uid://cqnoecri6xisf"
 script = ExtResource("2_r0p81")
 label = "Continue walking."
 aspects = Array[ExtResource("3_wbt5a")]([null])
-aspects_per_season = Array[ExtResource("3_wbt5a")]([null])
+aspects_per_phase = Array[ExtResource("3_wbt5a")]([null])
 outcome = SubResource("Resource_s13el")
 outcome_text = "The scouts decide to stay on the path.
 

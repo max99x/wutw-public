@@ -31,14 +31,14 @@ _is_horizontal = false
 script = ExtResource("10_okbqc")
 bonus_type = ExtResource("9_x5kyq")
 amount = -15
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_mm8jc"]
 script = ExtResource("10_okbqc")
 bonus_type = ExtResource("11_xvuqs")
 amount = 25
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_r0oeh"]
@@ -51,7 +51,7 @@ script = ExtResource("12_1syvv")
 bonus_type = ExtResource("9_x5kyq")
 min_count = 30
 max_count = -1
-extra_per_season = 50
+extra_per_phase = 50
 
 [sub_resource type="Resource" id="Resource_4307i"]
 script = ExtResource("6_13ipv")
@@ -66,14 +66,14 @@ Much time and material is spent on the effort, but they are confident that it wi
 script = ExtResource("10_okbqc")
 bonus_type = ExtResource("9_x5kyq")
 amount = 15
-extra_per_season = 15
+extra_per_phase = 15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_ujtg1"]
 script = ExtResource("14_80uuh")
 aspect_type = ExtResource("13_a1j5j")
 min_count = 2
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_wymns"]
 script = ExtResource("6_13ipv")
@@ -90,14 +90,14 @@ During their inspection, however, they are surprised to find a new seam running 
 script = ExtResource("10_okbqc")
 bonus_type = ExtResource("15_viesc")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_avoy8"]
 script = ExtResource("14_80uuh")
 aspect_type = ExtResource("16_ftpp0")
 min_count = 1
-extra_per_season = 1
+extra_per_phase = 1
 
 [sub_resource type="Resource" id="Resource_vs02k"]
 script = ExtResource("6_13ipv")
@@ -114,7 +114,7 @@ Soon they find the local wells turning pale and gritty.
 script = ExtResource("10_okbqc")
 bonus_type = ExtResource("11_xvuqs")
 amount = -10
-extra_per_season = -10
+extra_per_phase = -10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_bg8po"]

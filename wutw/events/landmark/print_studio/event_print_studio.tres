@@ -72,7 +72,7 @@ script = ExtResource("18_mrqev")
 bonus_type = ExtResource("17_qpmr3")
 min_count = 40
 max_count = -1
-extra_per_season = 40
+extra_per_phase = 40
 
 [sub_resource type="Resource" id="Resource_lw3he"]
 script = ExtResource("10_4cd6q")
@@ -89,7 +89,7 @@ When the blocks are inked and pressed, memory survives another generation."
 script = ExtResource("20_s2roi")
 bonus_type = ExtResource("17_qpmr3")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_u6a4q"]
@@ -106,7 +106,7 @@ Each sheet is dated and signed."
 script = ExtResource("20_s2roi")
 bonus_type = ExtResource("20_7xywg")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_wdu67"]
@@ -123,7 +123,7 @@ One could swear they can smell the rain when looking at one of these."
 script = ExtResource("20_s2roi")
 bonus_type = ExtResource("19_2y3je")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_oauft"]

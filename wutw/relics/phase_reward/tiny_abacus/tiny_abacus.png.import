@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://budmhc2n1pgwr"
-path.s3tc="res://.godot/imported/skill_settlement_spots_per_season.png-60775488e79355d8384a1ab35903bf9c.s3tc.ctex"
-path.etc2="res://.godot/imported/skill_settlement_spots_per_season.png-60775488e79355d8384a1ab35903bf9c.etc2.ctex"
+uid="uid://cvcd5wld0i4pa"
+path.s3tc="res://.godot/imported/tiny_abacus.png-7e689577273309827b922521c33fce28.s3tc.ctex"
+path.etc2="res://.godot/imported/tiny_abacus.png-7e689577273309827b922521c33fce28.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://skills/settlement/skill_settlement_spots_per_season.png"
-dest_files=["res://.godot/imported/skill_settlement_spots_per_season.png-60775488e79355d8384a1ab35903bf9c.s3tc.ctex", "res://.godot/imported/skill_settlement_spots_per_season.png-60775488e79355d8384a1ab35903bf9c.etc2.ctex"]
+source_file="res://relics/phase_reward/tiny_abacus/tiny_abacus.png"
+dest_files=["res://.godot/imported/tiny_abacus.png-7e689577273309827b922521c33fce28.s3tc.ctex", "res://.godot/imported/tiny_abacus.png-7e689577273309827b922521c33fce28.etc2.ctex"]
 
 [params]
 

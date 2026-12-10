@@ -24,7 +24,7 @@ func trigger() -> void:
 	await run.get_tree().process_frame
 
 	var text := tr('''
-Now, at the end of the <term_lower:season>, it's time to establish the <term:capital>.
+Now, at the end of the <term_lower:phase>, it's time to establish the <term:capital>.
 
 This final step is called the <term:harmonization>.
 ''').strip_edges()

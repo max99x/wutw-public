@@ -180,7 +180,7 @@ var _seen_settler_quests: Dictionary[Quest_Settler, bool]
 
 ## All past runs, tagged with shard name and type. Keyed by past run UID.
 var _past_runs: Dictionary[int, PastRun]
-## The number of seasons since a given shard type has been established.
+## The number of phases since a given shard type has been established.
 var _shard_type_progress: Dictionary[ShardType, ShardTypeProgress]
 ## The shard type pinned to be shown in the quests UI.
 var _pinned_shard_type: ShardType
@@ -1528,7 +1528,7 @@ class ShardTypeProgress extends RefCounted:
 	func is_history_completed(index: int) -> bool:
 		if GlobalSaveGame.get_main_quest_progress() < shard_type.history[index].min_main_quest:
 			return false
-		return history_progress[index].num_seasons_since_started >= shard_type.history[index].time_taken
+		return history_progress[index].num_phases_since_started >= shard_type.history[index].time_taken
 
 	func is_history_seen(index: int) -> bool:
 		return history_progress[index].is_seen
@@ -1536,7 +1536,7 @@ class ShardTypeProgress extends RefCounted:
 	func increment_progress() -> void:
 		for i in history_progress.size():
 			if is_history_started(i) and not is_history_completed(i):
-				history_progress[i].num_seasons_since_started += 1
+				history_progress[i].num_phases_since_started += 1
 				break
 
 	func set_history_seen(index: int) -> void:
@@ -1572,7 +1572,7 @@ class ShardTypeProgress extends RefCounted:
 		var result: Dictionary
 		var histories: Array[Dictionary]
 		for progress in history_progress:
-			histories.append({'progress': progress.num_seasons_since_started, 'seen': progress.is_seen})
+			histories.append({'progress': progress.num_phases_since_started, 'seen': progress.is_seen})
 		result['histories'] = histories
 		return result
 
@@ -1582,10 +1582,10 @@ class ShardTypeProgress extends RefCounted:
 			histories.resize(in_shard_type.history.size())
 		var result := ShardTypeProgress.new(in_shard_type)
 		for i in histories.size():
-			result.history_progress[i].num_seasons_since_started = histories[i]['progress'] as int
+			result.history_progress[i].num_phases_since_started = histories[i]['progress'] as int
 			result.history_progress[i].is_seen = histories[i]['seen'] as bool
 		return result
 
 class ShardTypeHistoryProgress extends RefCounted:
-	var num_seasons_since_started: int
+	var num_phases_since_started: int
 	var is_seen: bool

@@ -31,14 +31,14 @@ _is_horizontal = false
 script = ExtResource("7_331of")
 bonus_type = ExtResource("6_w7vr6")
 amount = 10
-extra_per_season = 10
+extra_per_phase = 10
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_y6loq"]
 script = ExtResource("2_lkm12")
 label = "Settle for an apology."
 aspects = Array[ExtResource("3_f0ivc")]([ExtResource("4_wtw7v")])
-aspects_per_season = Array[ExtResource("3_f0ivc")]([ExtResource("5_mcyjo")])
+aspects_per_phase = Array[ExtResource("3_f0ivc")]([ExtResource("5_mcyjo")])
 outcome = SubResource("Resource_yfufb")
 outcome_text = "The rest of the team intervenes to break up the argument. They convince the victim to empathize with the inexperienced youth, and she eventually settles for a sincere apology, agreeing to forgive the poor fool."
 
@@ -64,14 +64,14 @@ script = ExtResource("13_is32i")
 bonus_type = ExtResource("6_w7vr6")
 min_count = 20
 max_count = -1
-extra_per_season = 30
+extra_per_phase = 30
 
 [sub_resource type="Resource" id="Resource_kvtj0"]
 script = ExtResource("13_is32i")
 bonus_type = ExtResource("14_ncqas")
 min_count = 10
 max_count = -1
-extra_per_season = 20
+extra_per_phase = 20
 
 [sub_resource type="Resource" id="Resource_pivks"]
 script = ExtResource("15_tlhi2")
@@ -89,7 +89,7 @@ outcome_text = "The rest of the survey team offers to share their rations as com
 script = ExtResource("7_331of")
 bonus_type = ExtResource("18_ek8bg")
 amount = -15
-extra_per_season = -15
+extra_per_phase = -15
 metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 
 [sub_resource type="Resource" id="Resource_rcd8v"]
@@ -106,7 +106,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("2_lkm12")
 label = "Let her have revenge."
 aspects = Array[ExtResource("3_f0ivc")]([null])
-aspects_per_season = Array[ExtResource("3_f0ivc")]([null])
+aspects_per_phase = Array[ExtResource("3_f0ivc")]([null])
 outcome = SubResource("Resource_o7jfo")
 outcome_text = "The woman lands one kick on the thief's behind and walks away. It isn't enough to cause damage, but enough to leave a traumatic memory."
 
