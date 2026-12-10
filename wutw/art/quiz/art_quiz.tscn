@@ -13,7 +13,7 @@
 [ext_resource type="StyleBox" uid="uid://cgfty8h2s2asc" path="res://theme/button/ukiyoe_button_stylebox.tres" id="9_genih"]
 [ext_resource type="Script" uid="uid://tmvhmuymumhk" path="res://theme/button/ukiyoe_button.gd" id="10_30rqn"]
 [ext_resource type="Shader" uid="uid://tx68dqb073ho" path="res://art/quiz/art_quiz_frame.gdshader" id="15_j7qmt"]
-[ext_resource type="Texture2D" uid="uid://chvlqjkcjqdts" path="res://stage/survey/episodes/river_bridge.png" id="16_j7qmt"]
+[ext_resource type="Texture2D" uid="uid://ciecc3hkvk4x5" path="res://art/pieces/piece_koson_fox.png" id="16_j7qmt"]
 [ext_resource type="PackedScene" uid="uid://b7tihpu7m4sf5" path="res://japanese/practice_blanks/practice_insights_score.tscn" id="17_6puus"]
 [ext_resource type="Script" uid="uid://dbh5bpr5jdgyr" path="res://theme/slider/ukiyoe_slider.gd" id="20_1l5gt"]
 
