@@ -42,6 +42,7 @@ z_index = 1
 texture_filter = 6
 material = SubResource("CanvasItemMaterial_uxpbt")
 position = Vector2(960, 540)
+emitting = false
 amount = 3000
 texture = ExtResource("2_ixrjy")
 lifetime = 5.0

@@ -114,7 +114,7 @@ void process() {
 		float wind_impact = smoothstep(0.1, 0.8, wind) * remap(particle_wind_strength, 0, 1, wind_strength.x, wind_strength.y);
 		float wind_drag = remap(wind_impact, wind_strength.x, wind_strength.y, 1.0, 0.3);
 		VELOCITY.x = mix(VELOCITY.x, (base_wind_strength + wind_impact) / level_zoom, DELTA);
-		pos.x += VELOCITY.x * DELTA;
+		//pos.x += VELOCITY.x * DELTA;
 		pos.y += VELOCITY.y * DELTA * wind_drag;
 
 		// Position: wrap inside viewport.
@@ -122,18 +122,21 @@ void process() {
 		vec2 wrapped_pos = mod(pos - min_bound, wrap_size) + min_bound;
 		TRANSFORM[3].xy = wrapped_pos;
 
-		// Rotation.
+		// Rotation & scale.
+		float world_scale = CUSTOM.x / level_zoom;
 		if (orient_to_motion) {
 			TRANSFORM[1].xyz = normalize(VELOCITY);
 			TRANSFORM[0].xyz = normalize(cross(TRANSFORM[1].xyz, TRANSFORM[2].xyz));
 			TRANSFORM[2] = vec4(0.0, 0.0, 1.0, 0.0);
+			TRANSFORM[0].xyz *= world_scale;
+			TRANSFORM[1].xyz *= world_scale;
+			TRANSFORM[2].xyz *= world_scale;
+		} else {
+			TRANSFORM[0].x = world_scale;
+			TRANSFORM[1].y = world_scale;
 		}
 
 		// Scale.
-		float world_scale = CUSTOM.x / level_zoom;
-		TRANSFORM[0].xyz *= world_scale;
-		TRANSFORM[1].xyz *= world_scale;
-		TRANSFORM[2].xyz *= world_scale;
 
 		// Fade at lifetime start/end.
 		float life_fade = smoothstep(0.0, 0.1, CUSTOM.y) * smoothstep(1.0, 0.9, CUSTOM.y);
