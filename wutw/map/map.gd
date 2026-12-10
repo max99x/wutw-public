@@ -642,6 +642,9 @@ func focus_location(map_location: Vector2, new_zoom: float, duration: float = DE
 	if new_zoom - get_zoom() > MIN_ZOOM_DELTA_FOR_SFX:
 		GlobalAudioSystem.play(AK.EVENTS.SFX_MAP_CLOUD)
 
+func get_camera() -> Camera2D:
+	return _camera
+
 func is_camera_moving() -> bool:
 	if _focus_tween and _focus_tween.is_running():
 		return true

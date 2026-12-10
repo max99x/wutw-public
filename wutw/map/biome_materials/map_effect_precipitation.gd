@@ -21,15 +21,9 @@ func start(map: Map) -> void:
 	# No need to duplicate as long as there can only ever be one live instance.
 	_process_material = (%GPUParticles2D as GPUParticles2D).process_material
 	_process_material.set_shader_parameter('landmass_sdf', map.generated_map.distance_to_land_texture)
-	fade_in()
-
-func animate_destroy() -> void:
-	fade_out()
-
-func fade_out() -> void:
-	(%GPUParticles2D as GPUParticles2D).emitting = false
-	process_mode = Node.PROCESS_MODE_DISABLED
-
-func fade_in() -> void:
 	(%GPUParticles2D as GPUParticles2D).restart()
 	process_mode = Node.PROCESS_MODE_ALWAYS
+
+func animate_destroy() -> void:
+	(%GPUParticles2D as GPUParticles2D).emitting = false
+	process_mode = Node.PROCESS_MODE_DISABLED
