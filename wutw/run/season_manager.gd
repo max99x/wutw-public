@@ -30,9 +30,10 @@ func setup_initial_season(run: Run) -> void:
 	else:
 		run.get_run_data().current_season = run.get_events_random().pick_weighted_dict(
 			{SeasonManager.SeasonType.SUMMER: 1.0,
-			 SeasonManager.SeasonType.AUTUMN: 0.25,  # Less chance of first survey being winter.
+			 SeasonManager.SeasonType.AUTUMN: 1.0,
 			 SeasonManager.SeasonType.WINTER: 1.0,
-			 SeasonManager.SeasonType.SPRING: 1.0})[0] as SeasonManager.SeasonType
+			 SeasonManager.SeasonType.SPRING: 0.25,  # Less chance of first survey being winter.
+			})[0] as SeasonManager.SeasonType
 
 	instant_transition(run)
 
