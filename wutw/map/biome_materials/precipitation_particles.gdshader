@@ -114,7 +114,7 @@ void process() {
 		float wind_impact = smoothstep(0.1, 0.8, wind) * remap(particle_wind_strength, 0, 1, wind_strength.x, wind_strength.y);
 		float wind_drag = remap(wind_impact, wind_strength.x, wind_strength.y, 1.0, 0.3);
 		VELOCITY.x = mix(VELOCITY.x, (base_wind_strength + wind_impact) / level_zoom, DELTA);
-		//pos.x += VELOCITY.x * DELTA;
+		pos.x += VELOCITY.x * DELTA;
 		pos.y += VELOCITY.y * DELTA * wind_drag;
 
 		// Position: wrap inside viewport.
@@ -125,7 +125,7 @@ void process() {
 		// Rotation & scale.
 		float world_scale = CUSTOM.x / level_zoom;
 		if (orient_to_motion) {
-			TRANSFORM[1].xyz = normalize(VELOCITY);
+			TRANSFORM[1].xyz = normalize(vec3(VELOCITY.x, VELOCITY.y * wind_drag, 0.0));
 			TRANSFORM[0].xyz = normalize(cross(TRANSFORM[1].xyz, TRANSFORM[2].xyz));
 			TRANSFORM[2] = vec4(0.0, 0.0, 1.0, 0.0);
 			TRANSFORM[0].xyz *= world_scale;

@@ -33,6 +33,7 @@ var state: State = State.INITIAL
 var current_phase_index: int = -1
 var current_stage_index: int = -1
 var current_settlement_state: SettlementState
+var current_season: SeasonManager.SeasonType
 
 var playtime: float = 0
 var vars: RunVars = RunVars.new()
@@ -140,6 +141,7 @@ func encode() -> Dictionary:
 	result['state'] = state as int
 	result['current_season_index'] = current_phase_index
 	result['current_stage_index'] = current_stage_index
+	result['current_season'] = current_season
 	if current_settlement_state:
 		result['current_settlement'] = current_settlement_state.encode()
 	result['vars'] = vars.encode()
@@ -278,6 +280,7 @@ static func decode(encoded_data: Dictionary) -> RunData:
 	result.state = encoded_data['state'] as State
 	result.current_phase_index = encoded_data['current_season_index'] as int
 	result.current_stage_index = encoded_data['current_stage_index'] as int
+	result.current_season = (encoded_data['current_season'] as int) as SeasonManager.SeasonType
 	if encoded_data.has('current_settlement'):
 		result.current_settlement_state = SettlementState.new()
 		result.current_settlement_state.decode(encoded_data['current_settlement'] as Dictionary)

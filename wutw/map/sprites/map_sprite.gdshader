@@ -169,6 +169,12 @@ uniform sampler2D water_features_atlas: filter_linear_mipmap_anisotropic, repeat
 uniform uvec2 water_features_atlas_size;
 uniform sampler2D daub_atlas: filter_linear_mipmap_anisotropic, repeat_disable;
 
+group_uniforms atlas_transition;
+uniform sampler2D vegetation_atlas_transition: filter_linear_mipmap_anisotropic, repeat_disable;
+uniform sampler2D building_atlas_transition: filter_linear_mipmap_anisotropic, repeat_disable;
+uniform sampler2D water_features_atlas_transition: filter_linear_mipmap_anisotropic, repeat_disable;
+uniform float atlas_transition_alpha : hint_range(0.0, 1.0, 0.001) = 0.0;
+
 group_uniforms trees;
 uniform vec4 tree_daub_color_fir: source_color;
 uniform vec4 tree_daub_color_willow: source_color;
@@ -228,6 +234,7 @@ uniform vec2 river_color_scale;
 uniform vec3 river_line_color: source_color;
 uniform sampler2D river_wave_gradient: filter_linear_mipmap_anisotropic, repeat_enable;
 uniform float river_speed = 1.0;
+uniform float river_freeze_factor : hint_range(0.0, 1.0) = 0.0;
 uniform vec2 river_sprite_size = vec2(10, 10);
 uniform float river_line_noise_strength : hint_range(0.0, 2.0) = .957;
 
@@ -275,6 +282,18 @@ varying flat int instance_random;
 varying vec4 custom_data;
 varying float custom_opacity;
 varying vec2 world_coord;
+
+vec4 sample_with_transition(sampler2D base_atlas, sampler2D transition_atlas, vec2 uv) {
+	if (atlas_transition_alpha <= 0.0) {
+		return texture(base_atlas, uv);
+	} else if (atlas_transition_alpha >= 1.0) {
+		return texture(transition_atlas, uv);
+	} else {
+		vec4 base_sample = texture(base_atlas, uv);
+		vec4 transition_sample = texture(transition_atlas, uv);
+		return mix(base_sample, transition_sample, atlas_transition_alpha);
+	}
+}
 
 float line_noise(float strength) {
 	float value_noise = brush_noise(world_coord * line_noise_scale, line_noise_smoothness);
@@ -350,7 +369,7 @@ vec4 fragment_tree(vec2 full_uv, vec4 atlas_frame_rect) {
 					   atlas_frame_rect.z / float(vegetation_atlas_size.x),
 					   atlas_frame_rect.w / float(vegetation_atlas_size.y));
 	vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-	vec4 color = texture(vegetation_atlas, uv);
+	vec4 color = sample_with_transition(vegetation_atlas, vegetation_atlas_transition, uv);
 	color.a *= line_noise(tree_line_noise_strength);
 	return color;
 }
@@ -415,7 +434,7 @@ vec4 fragment_grass(vec2 full_uv, vec4 atlas_frame_rect, vec2 global_center) {
 					   atlas_frame_rect.z / float(vegetation_atlas_size.x),
 					   atlas_frame_rect.w / float(vegetation_atlas_size.y));
 	vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-	vec4 color = texture(vegetation_atlas, uv);
+	vec4 color = sample_with_transition(vegetation_atlas, vegetation_atlas_transition, uv);
 	color.a *= line_noise(grass_line_noise_strength);
 	return color;
 }
@@ -451,7 +470,7 @@ vec4 fragment_generic(vec2 full_uv, vec4 atlas_frame_rect, int atlas_type, bool 
 							   atlas_frame_rect.z / float(vegetation_atlas_size.x),
 							   atlas_frame_rect.w / float(vegetation_atlas_size.y));
 			vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-			color = texture(vegetation_atlas, uv);
+			color = sample_with_transition(vegetation_atlas, vegetation_atlas_transition, uv);
 			break;
 		case ATLAS_TYPE_BUILDINGS:
 			vec4 uv_rect = vec4(atlas_frame_rect.x / float(building_atlas_size.x),
@@ -459,7 +478,7 @@ vec4 fragment_generic(vec2 full_uv, vec4 atlas_frame_rect, int atlas_type, bool 
 							   atlas_frame_rect.z / float(building_atlas_size.x),
 							   atlas_frame_rect.w / float(building_atlas_size.y));
 			vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-			color = texture(building_atlas, uv);
+			color = sample_with_transition(vegetation_atlas, vegetation_atlas_transition, uv);
 			break;
 		case ATLAS_TYPE_MOUNTAIN:
 			vec4 uv_rect = vec4(atlas_frame_rect.x / float(mountain_atlas_size.x),
@@ -475,7 +494,7 @@ vec4 fragment_generic(vec2 full_uv, vec4 atlas_frame_rect, int atlas_type, bool 
 							   atlas_frame_rect.z / float(water_features_atlas_size.x),
 							   atlas_frame_rect.w / float(water_features_atlas_size.y));
 			vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-			color = texture(water_features_atlas, uv);
+			color = sample_with_transition(water_features_atlas, water_features_atlas_transition, uv);
 			break;
 		default:
 			color = vec4(1.0, 0.0, 0.0, 1.0);  // ERROR
@@ -500,7 +519,7 @@ vec4 fragment_river(vec2 full_uv, vec4 atlas_frame_rect, int direction_type, vec
 	full_uv.x = clamp(full_uv.x, 0.01, 0.99);  // margin to avoid seams
 	full_uv.y = clamp(full_uv.y, 0.01, 0.99);  // margin to avoid seams
 	vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-	vec4 sample = texture(water_features_atlas, uv);
+	vec4 sample = sample_with_transition(water_features_atlas, water_features_atlas_transition, uv);
 
 	// Get distance to cloud.
 	vec2 global_center_uv = global_center / vec2(map_size);
@@ -513,7 +532,8 @@ vec4 fragment_river(vec2 full_uv, vec4 atlas_frame_rect, int direction_type, vec
 	color = texture(river_bg, full_uv * river_color_scale).rgb;
 #else
 	// Get the BG UVs based on flow progress and direction type.
-	float wave_progress = sample.b - TIME * river_speed;
+	float river_offset = mix(mod(mod(TIME, 10000.0) * river_speed, 1.0), river_speed, river_freeze_factor);
+	float wave_progress = sample.b - river_offset;
 	float bg_v = 1.0;
 	if (direction_type == RIVER_DIRECTION_HORIZONTAL) {
 		bg_v = full_uv.y;
@@ -557,9 +577,9 @@ vec4 fragment_sea_wave(vec2 full_uv, vec4 atlas_frame_rect, vec2 global_center) 
 					   atlas_frame_rect.z / float(water_features_atlas_size.x),
 					   atlas_frame_rect.w / float(water_features_atlas_size.y));
 	float alpha_factor = smoothstep(1.0, 0.6, full_uv.y);
-	full_uv.y -= clamp(sin(value_noise_1_1(float(instance_random)) * 10.0 + TIME * sea_wave_speed) * 0.5 + 0.5, 0, 1);
+	full_uv.y -= clamp(sin(value_noise_1_1(float(instance_random)) * 10.0 + mod(TIME, 10000.0) * sea_wave_speed) * 0.5 + 0.5, 0, 1);
 	vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-	vec4 color = texture(water_features_atlas, uv);
+	vec4 color = sample_with_transition(water_features_atlas, water_features_atlas_transition, uv);
 	color.a *= alpha_factor * 0.8;
 	return color;
 }
@@ -613,13 +633,13 @@ vec4 fragment_lake(vec2 full_uv, vec4 atlas_frame_rect) {
 					   atlas_frame_rect.z / float(water_features_atlas_size.x),
 					   atlas_frame_rect.w / float(water_features_atlas_size.y));
 	vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-	vec4 sample = texture(water_features_atlas, uv);
+	vec4 sample = sample_with_transition(water_features_atlas, water_features_atlas_transition, uv);
 
 	vec2 square_uv = uv * 0.5;
 	square_uv.y *= atlas_frame_rect.w / atlas_frame_rect.z;
-	float noise_gradient1 = texture(lake_water_noise, square_uv + TIME * lake_wave_speed / 1000.0).r;
-	float noise_gradient2 = texture(lake_water_noise, square_uv + TIME * lake_wave_speed / 1000.0 + vec2(.1234, .4567)).r;
-	float noise_gradient = remap(sin(TIME * lake_gradient_speed), -1, 1, noise_gradient1, noise_gradient2);
+	float noise_gradient1 = texture(lake_water_noise, square_uv + mod(TIME, 10000.0) * lake_wave_speed / 1000.0).r;
+	float noise_gradient2 = texture(lake_water_noise, square_uv + mod(TIME, 10000.0) * lake_wave_speed / 1000.0 + vec2(.1234, .4567)).r;
+	float noise_gradient = remap(sin(mod(TIME, 10000.0) * lake_gradient_speed), -1, 1, noise_gradient1, noise_gradient2);
 	vec3 color = mix(lake_color_1, lake_color_2, noise_gradient);
 
 	color = mix(color, lake_embankment_color.rgb, sample.g * lake_embankment_color.a);
@@ -638,7 +658,7 @@ vec4 fragment_swamp_pond(vec2 full_uv, vec4 atlas_frame_rect) {
 					   atlas_frame_rect.z / float(water_features_atlas_size.x),
 					   atlas_frame_rect.w / float(water_features_atlas_size.y));
 	vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-	vec4 sample = texture(water_features_atlas, uv);
+	vec4 sample = sample_with_transition(water_features_atlas, water_features_atlas_transition, uv);
 
 	// Base / shader color.
 	vec3 color = swamp_pond_shade_color.rgb;
@@ -646,9 +666,9 @@ vec4 fragment_swamp_pond(vec2 full_uv, vec4 atlas_frame_rect) {
 	// Water.
 	vec2 square_uv = 0.15 * uv;
 	//square_uv.y *=  atlas_frame_rect.w / atlas_frame_rect.z;
-	float noise_gradient1 = texture(lake_water_noise, square_uv + TIME * lake_wave_speed / 1000.0).r;
-	float noise_gradient2 = texture(lake_water_noise, square_uv + TIME * lake_wave_speed / 1000.0 + vec2(.1234, .4567)).r;
-	float noise_gradient = remap(sin(TIME * lake_gradient_speed), -1, 1, noise_gradient1, noise_gradient2);
+	float noise_gradient1 = texture(lake_water_noise, square_uv + mod(TIME, 10000.0) * lake_wave_speed / 1000.0).r;
+	float noise_gradient2 = texture(lake_water_noise, square_uv + mod(TIME, 10000.0) * lake_wave_speed / 1000.0 + vec2(.1234, .4567)).r;
+	float noise_gradient = remap(sin(mod(TIME, 10000.0) * lake_gradient_speed), -1, 1, noise_gradient1, noise_gradient2);
 	vec3 water_color = mix(swamp_pond_water_color_1, swamp_pond_water_color_2, noise_gradient);
 	float water_alpha = clamp(sample.a - sample.b, 0, 1);
 	color = mix(color, water_color, water_alpha);
@@ -672,7 +692,7 @@ vec4 fragment_building(vec2 full_uv, vec4 atlas_frame_rect, vec3 roof_color) {
 					   atlas_frame_rect.z / float(building_atlas_size.x),
 					   atlas_frame_rect.w / float(building_atlas_size.y));
 	vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-	vec4 sample = texture(building_atlas, uv);
+	vec4 sample = sample_with_transition(building_atlas, building_atlas_transition, uv);
 	vec4 color = vec4(0);
 
 	// Shade
@@ -705,14 +725,14 @@ vec4 fragment_waterfall(vec2 full_uv, vec4 atlas_frame_rect) {
 					   atlas_frame_rect.w / float(water_features_atlas_size.y));
 	full_uv.y = max(full_uv.y, 0.01);  // margin to avoid seams
 	vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-	float alpha = texture(water_features_atlas, uv).a;
+	float alpha = sample_with_transition(water_features_atlas, water_features_atlas_transition, uv).a;
 
-	vec3 color = texture(river_bg, full_uv + vec2(0, -TIME * river_speed * 4.0) * river_color_scale).rgb;
+	vec3 color = texture(river_bg, full_uv + vec2(0, -mod(TIME, 10000.0) * river_speed * 4.0) * river_color_scale).rgb;
 	color *= river_modulate;
 	color += remap(full_uv.y, 0.0, waterfall_top_highlight_size.x, 0.0, waterfall_top_highlight)
 		   * remap(full_uv.y, 0.0, waterfall_top_highlight_size.y, waterfall_top_highlight, 0.0);
 	color.rg -= 0.03; // HACK: For some reason it looks lighter overall?
-	vec2 mask_uv = vec2(full_uv.x, full_uv.y - TIME * river_speed * 4.0);
+	vec2 mask_uv = vec2(full_uv.x, full_uv.y - mod(TIME, 10000.0) * river_speed * 4.0);
 	mask_uv.x *= 4.0;
 	alpha *= pow(1.0 - full_uv.y, 4) + texture(waterfall_mask, mask_uv).r * pow(remap(full_uv.y, 0.5, 0.95, 1.0, 0.0), 2);
 

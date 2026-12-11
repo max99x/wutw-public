@@ -14,6 +14,7 @@ func _ready() -> void:
 	Console.add_command('runvar', _cmd_adjust_run_var, ['name', 'delta'], 2, 'Adds a run var modifier.')
 	Console.add_command('event', _cmd_run_event, ['name'], 1, 'Plan an event.')
 	Console.add_command('increment_date', _cmd_increment_date, ['num'], 0, 'Increment the date, equivalent to finishing a phase.')
+	Console.add_command('advance_season', _cmd_advance_season, [], 0, 'Advance to the next season.')
 
 	Console.add_command('eventvar', _cmd_set_run_event_var, ['event_id', 'var_id', 'value'], 3, 'Sets the given run-scope EventsState variable. Guesses type.')
 	Console.add_command('metaeventvar', _cmd_set_savegame_event_var, ['event_id', 'var_id', 'value'], 3, 'Sets the given savegame-scope EventsState variable. Guesses type.')
@@ -202,6 +203,9 @@ func _cmd_run_event(event_id_fragment: String) -> void:
 func _cmd_increment_date(num: String) -> void:
 	for _i in maxi(1, num.to_int()):
 		GlobalSaveGame.increment_date()
+
+func _cmd_advance_season() -> void:
+	_get_run().get_map().get_season_manager().advance_season(_get_run())
 
 func _cmd_set_run_event_var(event_id: String, var_id: String, value_str: String) -> void:
 	_set_event_var(_get_run().get_events_state(), event_id, var_id, value_str)

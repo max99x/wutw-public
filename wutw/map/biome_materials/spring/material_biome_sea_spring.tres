@@ -31,6 +31,7 @@ color_ramp = SubResource("Gradient_6kqrk")
 shader = ExtResource("1_0268v")
 shader_parameter/base_gradient_range = 0.059
 shader_parameter/base_gradient = SubResource("GradientTexture1D_k336i")
+shader_parameter/base_noise_color = Color(0.81960785, 1, 0.94509804, 1)
 shader_parameter/distortion_amplitude = 0.0001
 shader_parameter/distortion_frequency = 110.0
 shader_parameter/distortion_range = Vector2(0.48, 0.295)

@@ -33,6 +33,7 @@ signal relic_triggered(relic: Relic)
 signal stage_started
 signal stage_finished
 signal foray_started
+signal season_changed
 signal before_foray_finished(settlement_state: SettlementState)
 signal foray_finished(settlement_state: SettlementState)
 signal survey_started

@@ -32,7 +32,6 @@ shader_parameter/wind_noise = ExtResource("4_o7jec")
 shader_parameter/wind_speed = 0.055
 
 [node name="MapEffect_Weather_Winter" type="Node2D" unique_id=1849554551]
-process_mode = 4
 script = ExtResource("1_276al")
 metadata/_custom_type_script = "uid://dan0184p63jos"
 
@@ -46,9 +45,7 @@ position = Vector2(960, 540)
 emitting = false
 amount = 15000
 texture = ExtResource("2_o7jec")
-lifetime = 20.0
-preprocess = 5.0
-randomness = 1.0
+lifetime = 10.0
 visibility_rect = Rect2(-6000, -2500, 12000, 5000)
 local_coords = true
 process_material = SubResource("ShaderMaterial_3flyw")

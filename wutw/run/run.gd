@@ -448,6 +448,7 @@ func _apply_map_overrides() -> void:
 
 func _start_new_data() -> void:
 	_data = GlobalSaveGame.start_run(run_config)
+	get_map().get_season_manager().setup_initial_season(self)
 
 	if run_config.run_type.scaling_override:
 		scaling = run_config.run_type.scaling_override
@@ -700,6 +701,7 @@ func _transition_stage_card_reward() -> void:
 		else:
 			_data.current_stage_index += 1
 			_data.shops_used_this_round.clear()
+			get_map().get_season_manager().advance_season(self)
 			if _data.current_stage_index == scaling.stages_per_phase * (1 + _data.current_phase_index):
 				set_state(RunData.State.CAPITAL_PLACEMENT)
 			elif Skill.get_skill_var(Skill.Var.SURVEYS) and _data.current_stage_index % scaling.stages_before_survey == 0:
@@ -789,6 +791,7 @@ func _transition_phase_end() -> void:
 	phase_end.finished.connect(func() -> void:
 		_data.current_phase_index += 1
 		_relics_gained_this_stage.clear()
+		get_map().get_season_manager().advance_season(self)
 		GlobalSaveGame.increment_date()
 		set_state(RunData.State.PHASE_START)
 	)

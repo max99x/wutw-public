@@ -21,7 +21,7 @@ shader_parameter/margin = 50.0
 shader_parameter/camera_position = Vector2(0, 0)
 shader_parameter/camera_zoom = 1.0
 shader_parameter/min_zoom = Vector2(4, 6)
-shader_parameter/base_color = Color(0, 0.2566667, 0.55, 1)
+shader_parameter/base_color = Color(0, 0.24733333, 0.53, 1)
 shader_parameter/particle_size = Vector2(0.15, 0.3)
 shader_parameter/fall_speed = Vector2(600, 650)
 shader_parameter/base_wind_strength = -150.0
@@ -31,7 +31,6 @@ shader_parameter/wind_noise = ExtResource("4_jmyjt")
 shader_parameter/wind_speed = 0.055
 
 [node name="MapEffect_Weather_Autumn" type="Node2D" unique_id=1849554551]
-process_mode = 4
 script = ExtResource("1_o418f")
 metadata/_custom_type_script = "uid://dan0184p63jos"
 
@@ -46,8 +45,7 @@ emitting = false
 amount = 3000
 texture = ExtResource("2_ixrjy")
 lifetime = 5.0
-preprocess = 5.0
-randomness = 1.0
+fixed_fps = 59
 visibility_rect = Rect2(-6000, -2500, 12000, 5000)
 local_coords = true
 process_material = SubResource("ShaderMaterial_3flyw")

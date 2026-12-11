@@ -204,16 +204,10 @@ func _generate_threaded(generator: MapGenerator, rng: RandomState) -> void:
 func set_generated_map(new_generated_map: GeneratedMap) -> void:
 	generated_map = new_generated_map
 
-	(%TextureRect_Sea as TextureRect).texture = generated_map.blurred_biome_sdfs[MapBiomes.SEA]
-	(%TextureRect_Seashore as TextureRect).texture = generated_map.blurred_biome_sdfs[MapBiomes.SEASHORE]
-	(%TextureRect_Swamp as TextureRect).texture = generated_map.blurred_biome_sdfs[MapBiomes.SWAMP]
-	(%TextureRect_Plains as TextureRect).texture = generated_map.blurred_biome_sdfs[MapBiomes.PLAINS]
-	(%TextureRect_Wasteland as TextureRect).texture = generated_map.blurred_biome_sdfs[MapBiomes.WASTELAND]
-	(%TextureRect_Steppe as TextureRect).texture = generated_map.blurred_biome_sdfs[MapBiomes.STEPPE]
-	(%TextureRect_Desert as TextureRect).texture = generated_map.blurred_biome_sdfs[MapBiomes.DESERT]
-	(%TextureRect_Brushland as TextureRect).texture = generated_map.blurred_biome_sdfs[MapBiomes.BRUSHLAND]
-	(%TextureRect_Forest as TextureRect).texture = generated_map.blurred_biome_sdfs[MapBiomes.FOREST]
-	(%TextureRect_Mountain as TextureRect).texture = generated_map.blurred_biome_sdfs[MapBiomes.MOUNTAIN]
+	for biome in range(MapBiomes.Biome.SEASHORE + 1):  # HACK: Hardcoded last member.
+		var layer := get_biome_layer(biome as MapBiomes.Biome)
+		if layer:
+			layer.texture = generated_map.blurred_biome_sdfs[biome as MapBiomes.Biome]
 
 	(%TextureRect_ShardBase as TextureRect).texture = generated_map.shard_base_texture
 	((%TextureRect_ShardBase as TextureRect).material as ShaderMaterial).set_shader_parameter('texture_nearest', generated_map.shard_base_texture)
@@ -295,6 +289,33 @@ func get_placement_sprite_renderer() -> MapSpriteRenderer:
 
 func get_road_manager() -> MapRoadManager:
 	return %MapRoadManager as MapRoadManager
+
+func get_map_effects_system() -> MapEffectsSystem:
+	return %MapEffectsSystem as MapEffectsSystem
+
+func get_season_manager() -> SeasonManager:
+	return %SeasonManager as SeasonManager
+
+func get_shard_base_layer() -> TextureRect:
+	return %TextureRect_ShardBase as TextureRect
+
+func get_canvas_layer() -> TextureRect:
+	return %TextureRect_Canvas as TextureRect
+
+func get_biome_layer(biome: MapBiomes.Biome) -> TextureRect:
+	match biome:
+		MapBiomes.CLOUDS: return null
+		MapBiomes.SEA: return %TextureRect_Sea
+		MapBiomes.DESERT: return %TextureRect_Desert
+		MapBiomes.WASTELAND: return %TextureRect_Wasteland
+		MapBiomes.SWAMP: return %TextureRect_Swamp
+		MapBiomes.STEPPE: return %TextureRect_Steppe
+		MapBiomes.PLAINS: return %TextureRect_Plains
+		MapBiomes.MOUNTAIN: return %TextureRect_Mountain
+		MapBiomes.BRUSHLAND: return %TextureRect_Brushland
+		MapBiomes.FOREST: return %TextureRect_Forest
+		MapBiomes.SEASHORE: return %TextureRect_Seashore
+		_: Utils.ensure(false); return null
 
 func reveal_fow_tween(center: Vector2i, radius: int) -> void:
 	var tween := create_tween()
