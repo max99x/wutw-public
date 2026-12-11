@@ -82,6 +82,7 @@ episode_id = "tree_bridge"
 title = "The Tree Bridge"
 biome_types = Array[int]([9, 7])
 spot_types = Array[ExtResource("11_8wtso")]([ExtResource("12_6xg5h")])
+season_filter = 11
 text = "As the group is walking along the edge of a ravine, they find a living tree growing on the edge, its thick, bent trunk forming a bridge across to the other side.
 
 Crossing it would act as a shortcut, but some of the scouts hesitate, not trusting the tree to hold their weight."

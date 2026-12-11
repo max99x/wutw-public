@@ -121,5 +121,6 @@ default_spot_upgrade = ExtResource("1_kg0eo")
 event_id = "incense_spring"
 event_name = "Seasonal Incense: Spring"
 requirement = SubResource("Resource_p7otl")
+season_filter = 8
 steps = Array[ExtResource("3_j7p1u")]([SubResource("Resource_8mfyw")])
 categories = Array[int]([3])

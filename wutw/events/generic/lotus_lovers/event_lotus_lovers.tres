@@ -133,5 +133,6 @@ default_spot_upgrade = ExtResource("1_8cwqy")
 event_id = "lotus_lovers"
 event_name = "The Lotus Decision"
 requirement = SubResource("Resource_w6oiw")
+season_filter = 9
 steps = Array[ExtResource("4_tykps")]([SubResource("Resource_qst14")])
 categories = Array[int]([3])

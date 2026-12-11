@@ -121,5 +121,6 @@ default_spot_upgrade = ExtResource("1_7qsly")
 event_id = "incense_winter"
 event_name = "Seasonal Incense: Winter"
 requirement = SubResource("Resource_p7otl")
+season_filter = 4
 steps = Array[ExtResource("3_21g8u")]([SubResource("Resource_8mfyw")])
 categories = Array[int]([3])

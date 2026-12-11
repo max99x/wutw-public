@@ -166,5 +166,6 @@ default_spot_upgrade = ExtResource("1_iykcs")
 event_id = "companion_tanuki_1"
 event_name = "Contented Lethargy"
 requirement = SubResource("Resource_ghb2s")
+season_filter = 11
 steps = Array[ExtResource("7_4qoui")]([SubResource("Resource_1ea03")])
 categories = Array[int]([0, 4])

@@ -105,6 +105,7 @@ script = ExtResource("12_4v7hc")
 episode_id = "tigers"
 title = "The Tigers"
 biome_types = Array[int]([5, 8, 4, 9, 6])
+season_filter = 6
 text = "The scouts begin to notice an unusual silence in the air. The birds and insects have suddenly grown quiet.
 
 As they press forward, a tigress emerges through the tall grass with three nearly-grown cubs behind her. She growls, watching the surveyors intently."

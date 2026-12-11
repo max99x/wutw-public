@@ -128,5 +128,6 @@ script = ExtResource("2_hw1i8")
 default_spot_upgrade = ExtResource("1_2r08p")
 event_id = "sakura"
 event_name = "The Brief Bloom"
+season_filter = 8
 steps = Array[ExtResource("3_8tvs8")]([SubResource("Resource_f4vqu")])
 categories = Array[int]([3])

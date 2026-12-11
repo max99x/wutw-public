@@ -126,6 +126,7 @@ script = ExtResource("18_xc7go")
 episode_id = "big_tree"
 title = "The Towering Tree"
 biome_types = Array[int]([9])
+season_filter = 11
 text = "The team finds themselves standing in a clearing dominated by the biggest tree they'd ever seen.
 
 One of the scouts, a priest, insists that it must be inhabited by a powerful spirit. Another, a scholar's apprentice, wants to measure it and study the factors that have let it grow so large. An adventurous fellow suggests climbing it.

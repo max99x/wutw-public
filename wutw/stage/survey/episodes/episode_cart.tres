@@ -106,6 +106,7 @@ script = ExtResource("16_3twa1")
 episode_id = "cart"
 title = "The Hapless Carter"
 biome_types = Array[int]([8])
+season_filter = 10
 text = "The survey team comes upon a cart stuck before a little stream.
 
 The settler pulling the cart had decided to go ahead of the expedition, and is now stuck, unable to get the wide cart over the narrow bridge."

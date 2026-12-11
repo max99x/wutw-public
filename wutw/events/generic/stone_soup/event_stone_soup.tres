@@ -133,5 +133,6 @@ default_spot_upgrade = ExtResource("1_m5740")
 event_id = "stone_soup"
 event_name = "The Master Chef"
 requirement = SubResource("Resource_ll6ky")
+season_filter = 11
 steps = Array[ExtResource("4_pj8wo")]([SubResource("Resource_cymd0")])
 categories = Array[int]([3])

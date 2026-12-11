@@ -82,6 +82,7 @@ episode_id = "campfire"
 title = "Chatting by the Fire"
 biome_types = Array[int]([4, 9, 10, 7])
 spot_types = Array[ExtResource("12_etrul")]([ExtResource("13_vxhlh")])
+season_filter = 11
 text = "As the team settles down to camp for the night, they gather around a campfire, intent on discussing the plan for the next day."
 background_image = SubResource("Resource_olmgh")
 background_credit = ExtResource("1_jqjvj")

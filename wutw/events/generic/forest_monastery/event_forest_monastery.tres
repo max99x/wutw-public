@@ -155,5 +155,6 @@ default_spot_upgrade = ExtResource("1_tnacj")
 event_id = "forest_monastery"
 event_name = "Insufficiently Holy Trees"
 requirement = SubResource("Resource_8ki8f")
+season_filter = 11
 steps = Array[ExtResource("4_gu55d")]([SubResource("Resource_jevc1")])
 categories = Array[int]([3])

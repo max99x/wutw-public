@@ -111,6 +111,7 @@ episode_id = "cliff_shrine"
 title = "The Little Cliff Shrine"
 biome_types = Array[int]([0])
 spot_types = Array[ExtResource("19_xvrh1")]([ExtResource("20_jq28v")])
+season_filter = 11
 text = "The air is oppressively hot and humid as the survey team makes its way to the top of a cliff.
 
 As they crest the final rise, they see an old bridge crossing over a stream ending in a roaring waterfall.

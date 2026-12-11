@@ -91,6 +91,7 @@ script = ExtResource("14_8yd36")
 episode_id = "rest_hill"
 title = "The Restful Hill"
 spot_types = Array[ExtResource("15_f2nrp")]([ExtResource("16_u5k8i")])
+season_filter = 11
 text = "The scouts have climbed a gently sloping hill, where a light breeze stirs the leaves and the morning sun warms their faces. The smell of crushed pine needles fills the air, and the soft grass looks inviting.
 
 The day has only just begun, but this seems like a perfect place to rest."

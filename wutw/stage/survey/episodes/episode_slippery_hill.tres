@@ -129,6 +129,7 @@ script = ExtResource("19_egfr1")
 episode_id = "slippery_hill"
 title = "The Slick Slope Slide"
 spot_types = Array[ExtResource("20_1emds")]([ExtResource("21_0nuxu")])
+season_filter = 2
 text = "The surveyors grumble as they trudge through a pass. It has been raining for two days in a row, and the slopes have turned slick with mud. 
 
 Most of the group has made their way down a steep incline when they hear a yelp from above.

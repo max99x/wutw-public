@@ -188,5 +188,6 @@ default_spot_upgrade = ExtResource("1_noa45")
 event_id = "companion_koi_3"
 event_name = "Braving the Waterfall"
 requirement = SubResource("Resource_r0oeh")
+season_filter = 11
 steps = Array[ExtResource("4_lnsy8")]([SubResource("Resource_sst4b")])
 categories = Array[int]([0, 4, 1])

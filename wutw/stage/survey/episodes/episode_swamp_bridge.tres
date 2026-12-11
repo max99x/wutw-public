@@ -118,6 +118,7 @@ script = ExtResource("16_m1p2j")
 episode_id = "swamp_bridge"
 title = "The Biting Swarm"
 biome_types = Array[int]([4])
+season_filter = 11
 text = "The survey team has reached a particularly treacherous swamp.
 
 In order to prepare for the rest of the expedition, they have spent several days constructing a narrow bridge raised on bamboo stilts above the muck.

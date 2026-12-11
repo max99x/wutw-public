@@ -129,5 +129,6 @@ default_spot_upgrade = ExtResource("1_wvmap")
 event_id = "companion_tiger_2"
 event_name = "Under the Same Moon"
 requirement = SubResource("Resource_2cv3q")
+season_filter = 2
 steps = Array[ExtResource("4_hgmom")]([SubResource("Resource_2skm6")])
 categories = Array[int]([0, 4])

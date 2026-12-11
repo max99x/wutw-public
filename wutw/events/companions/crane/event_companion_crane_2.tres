@@ -149,5 +149,6 @@ default_spot_upgrade = ExtResource("1_yhnyx")
 event_id = "companion_crane_2"
 event_name = "Sibling Rivalry"
 requirement = SubResource("Resource_25b8w")
+season_filter = 9
 steps = Array[ExtResource("4_f2ymd")]([SubResource("Resource_xxghv")])
 categories = Array[int]([0, 4])

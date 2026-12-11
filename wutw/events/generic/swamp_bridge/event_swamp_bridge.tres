@@ -118,5 +118,6 @@ script = ExtResource("2_660av")
 default_spot_upgrade = ExtResource("1_n3nku")
 event_id = "swamp_bridge"
 event_name = "The Confectioner's Letter"
+season_filter = 11
 steps = Array[ExtResource("3_aet83")]([SubResource("Resource_8e07r")])
 categories = Array[int]([3])

@@ -90,6 +90,7 @@ script = ExtResource("16_sbuuu")
 episode_id = "snowy_castle"
 title = "The Highland Fort"
 biome_types = Array[int]([7])
+season_filter = 4
 text = "An unexpected sight appears before the scouts one morning. An old fort stands at a snowy peak, its broad eaves laden with a thick covering of snow.
 
 Inside the lavish veranda hang little golden ornaments, their luster hidden by a thick layer of dust.

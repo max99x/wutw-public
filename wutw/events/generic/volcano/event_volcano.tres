@@ -155,5 +155,6 @@ default_probability_weight = 5
 default_spot_upgrade = ExtResource("1_ik1q4")
 event_id = "volcano"
 event_name = "The Fire Mountain"
+season_filter = 11
 steps = Array[ExtResource("3_befh5")]([SubResource("Resource_pf74x")])
 categories = Array[int]([3])

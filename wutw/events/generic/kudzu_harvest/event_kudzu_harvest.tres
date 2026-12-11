@@ -124,5 +124,6 @@ script = ExtResource("2_a4hru")
 default_spot_upgrade = ExtResource("1_rui5p")
 event_id = "kudzu_harvest"
 event_name = "Kudzu Harvest"
+season_filter = 3
 steps = Array[ExtResource("3_oh3gi")]([SubResource("Resource_fbr55")])
 categories = Array[int]([3])

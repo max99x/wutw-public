@@ -72,6 +72,7 @@ episode_id = "rain_shelter"
 title = "Caught in the Rain"
 biome_types = Array[int]([7, 9])
 spot_types = Array[ExtResource("10_kxd5k")]([ExtResource("9_4dd1j")])
+season_filter = 10
 text = "A sudden downpour catches the survey team on an exposed ridge.
 
 Just ahead is a small pine grove, full of natural hollows.

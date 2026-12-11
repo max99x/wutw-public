@@ -124,5 +124,6 @@ default_spot_upgrade = ExtResource("1_odmpu")
 event_id = "sick_apothecary"
 event_name = "The Sick Apothecary"
 requirement = SubResource("Resource_nq3mm")
+season_filter = 11
 steps = Array[ExtResource("4_rmdpv")]([SubResource("Resource_aub3o")])
 categories = Array[int]([3])

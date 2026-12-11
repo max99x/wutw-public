@@ -144,5 +144,6 @@ default_spot_upgrade = ExtResource("1_oomnv")
 event_id = "companion_cat_1"
 event_name = "A Small Hunt"
 requirement = SubResource("Resource_p7yt0")
+season_filter = 11
 steps = Array[ExtResource("7_urm2b")]([SubResource("Resource_uedco")])
 categories = Array[int]([4, 0])

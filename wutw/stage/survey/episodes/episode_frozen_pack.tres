@@ -85,6 +85,7 @@ script = ExtResource("12_gacio")
 episode_id = "frozen_pack"
 title = "The Frozen Pack"
 biome_types = Array[int]([7])
+season_filter = 14
 text = "As the survey team is climbing a steep ridge high among the icy peaks, they notice a traveler's pack, frozen solid to the rock.
 
 The design suggests that the pack was made before the Shattering."

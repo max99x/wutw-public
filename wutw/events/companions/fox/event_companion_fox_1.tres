@@ -151,6 +151,7 @@ default_spot_upgrade = ExtResource("1_k5lqb")
 event_id = "companion_fox_1"
 event_name = "A Spooked Fox"
 requirement = SubResource("Resource_loj6c")
+season_filter = 11
 steps = Array[ExtResource("2_q5etu")]([SubResource("Resource_vhbjf")])
 categories = Array[int]([0, 4])
 metadata/_custom_type_script = "uid://cidbfj8malng0"

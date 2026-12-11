@@ -105,6 +105,7 @@ script = ExtResource("16_pet3d")
 episode_id = "glass_beach"
 title = "The Secluded Cove"
 biome_types = Array[int]([1, 10])
+season_filter = 11
 text = "A secluded cove surrounded by cliffs opens out onto the vast sea.
 
 Although the open water is too dangerous to cross in tiny boats, the sheltered cove and its surrounding beaches could offer their own discoveries."

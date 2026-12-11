@@ -121,5 +121,6 @@ default_spot_upgrade = ExtResource("1_hej4n")
 event_id = "tea_ceremony_2b"
 event_name = "Perfect Form"
 requirement = SubResource("Resource_ps5l8")
+season_filter = 3
 steps = Array[ExtResource("3_i1mbn")]([SubResource("Resource_xxhwh")])
 categories = Array[int]([3])

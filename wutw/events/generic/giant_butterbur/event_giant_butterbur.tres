@@ -135,5 +135,6 @@ script = ExtResource("2_13oxs")
 default_spot_upgrade = ExtResource("1_6mcad")
 event_id = "giant_butterbur"
 event_name = "The Giant Butterbur"
+season_filter = 11
 steps = Array[ExtResource("3_8r7oa")]([SubResource("Resource_7ivte")])
 categories = Array[int]([3])

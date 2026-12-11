@@ -157,5 +157,6 @@ script = ExtResource("2_ettik")
 default_spot_upgrade = ExtResource("1_lr2c5")
 event_id = "persimmons"
 event_name = "The Fallen Fruit"
+season_filter = 4
 steps = Array[ExtResource("3_g2tml")]([SubResource("Resource_3sdrw")])
 categories = Array[int]([3])

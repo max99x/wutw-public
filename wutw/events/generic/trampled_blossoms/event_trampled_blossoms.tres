@@ -220,5 +220,6 @@ script = ExtResource("2_svg4y")
 default_spot_upgrade = ExtResource("1_e3151")
 event_id = "trampled_blossoms"
 event_name = "Trampled Blossoms"
+season_filter = 9
 steps = Array[ExtResource("3_pe04q")]([SubResource("Resource_rca3r")])
 categories = Array[int]([3])

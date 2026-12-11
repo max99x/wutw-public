@@ -101,9 +101,10 @@ exit_choice = SubResource("Resource_nthfn")
 
 [resource]
 script = ExtResource("2_papv8")
-default_probability_weight = 6
+default_probability_weight = 5
 default_spot_upgrade = ExtResource("1_hceij")
 event_id = "mary_poppins"
 event_name = "When the Wind Changes"
+season_filter = 9
 steps = Array[ExtResource("3_sh5fw")]([SubResource("Resource_2myy3")])
 categories = Array[int]([3])

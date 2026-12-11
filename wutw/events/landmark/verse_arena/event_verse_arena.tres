@@ -203,5 +203,6 @@ repeatability = 2
 event_id = "verse_arena"
 event_name = "Verse Arena"
 requirement = SubResource("Resource_0gm2q")
+season_filter = 11
 steps = Array[ExtResource("3_5e3q1")]([SubResource("Resource_aidwo")])
 categories = Array[int]([2])

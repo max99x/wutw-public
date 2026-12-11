@@ -120,5 +120,6 @@ script = ExtResource("2_4ks00")
 default_spot_upgrade = ExtResource("1_0xbta")
 event_id = "soggy_mill"
 event_name = "Soggy Mill"
+season_filter = 11
 steps = Array[ExtResource("3_hadid")]([SubResource("Resource_1stri")])
 categories = Array[int]([3])

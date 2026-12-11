@@ -124,5 +124,6 @@ script = ExtResource("2_i1k7a")
 default_spot_upgrade = ExtResource("1_h7c0x")
 event_id = "desert_cassava"
 event_name = "The Sandstorm"
+season_filter = 11
 steps = Array[ExtResource("3_0u1ev")]([SubResource("Resource_1pror")])
 categories = Array[int]([3])

@@ -132,5 +132,6 @@ script = ExtResource("2_lt1hu")
 default_spot_upgrade = ExtResource("1_hjkqa")
 event_id = "broken_bamboo"
 event_name = "Broken Stalks"
+season_filter = 11
 steps = Array[ExtResource("3_c7try")]([SubResource("Resource_fmixu")])
 categories = Array[int]([3])

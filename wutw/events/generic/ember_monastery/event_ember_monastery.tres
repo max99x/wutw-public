@@ -174,5 +174,6 @@ default_spot_upgrade = ExtResource("1_hflgf")
 event_id = "ember_monastery"
 event_name = "The Ember Trial"
 requirement = SubResource("Resource_trtbi")
+season_filter = 11
 steps = Array[ExtResource("3_6kim2")]([SubResource("Resource_2myy3")])
 categories = Array[int]([3])

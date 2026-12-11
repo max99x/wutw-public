@@ -115,5 +115,6 @@ default_spot_upgrade = ExtResource("1_qrfse")
 event_id = "desert_pub"
 event_name = "The Desert Pub"
 requirement = SubResource("Resource_a3dw0")
+season_filter = 11
 steps = Array[ExtResource("4_ujcwv")]([SubResource("Resource_pc8ys")])
 categories = Array[int]([3])

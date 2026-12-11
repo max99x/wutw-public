@@ -170,5 +170,6 @@ default_spot_upgrade = ExtResource("1_sddcg")
 event_id = "companion_frog_3"
 event_name = "A Grim Feast"
 requirement = SubResource("Resource_pwxtb")
+season_filter = 11
 steps = Array[ExtResource("4_4okvm")]([SubResource("Resource_6464n")])
 categories = Array[int]([0, 4])

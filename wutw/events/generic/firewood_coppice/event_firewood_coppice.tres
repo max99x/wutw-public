@@ -117,5 +117,6 @@ script = ExtResource("2_orlpl")
 default_spot_upgrade = ExtResource("1_4vjnk")
 event_id = "firewood_coppice"
 event_name = "What the Fire Leaves"
+season_filter = 11
 steps = Array[ExtResource("3_2ovke")]([SubResource("Resource_w2hpu")])
 categories = Array[int]([3])

@@ -107,5 +107,6 @@ script = ExtResource("2_4r7bv")
 default_spot_upgrade = ExtResource("1_mxjxm")
 event_id = "cicada_1"
 event_name = "The Sparrow and the Cicada"
+season_filter = 11
 steps = Array[ExtResource("3_p2fdq")]([SubResource("Resource_40rqf")])
 categories = Array[int]([3, 4])

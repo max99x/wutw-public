@@ -88,6 +88,7 @@ script = ExtResource("13_2sv2d")
 episode_id = "swamp_boat"
 title = "The Sinking Boat"
 biome_types = Array[int]([4])
+season_filter = 11
 text = "As the scouts row down a stream winding its way through the swamp, one of their boats springs a leak.
 
 As water begins to flood the bottom of the boat, they scramble to find the source and quickly discover a small hole in the hull."

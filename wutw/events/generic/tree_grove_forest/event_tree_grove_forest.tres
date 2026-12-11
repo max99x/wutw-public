@@ -128,5 +128,6 @@ default_spot_upgrade = ExtResource("1_p6hb1")
 event_id = "tree_grove_forest"
 event_name = "The Cedar Glen"
 requirement = SubResource("Resource_u2tj4")
+season_filter = 11
 steps = Array[ExtResource("3_4aklr")]([SubResource("Resource_mslio")])
 categories = Array[int]([3])

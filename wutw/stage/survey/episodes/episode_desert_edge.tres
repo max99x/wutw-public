@@ -93,6 +93,7 @@ script = ExtResource("13_fot1k")
 episode_id = "desert_edge"
 title = "The Desert's Edge"
 biome_types = Array[int]([2])
+season_filter = 11
 text = "The scouts are crossing a stretch of desert, the edge of it now only hours away.
 
 The afternoon sun is at its worst, and the heat feels unbearable.

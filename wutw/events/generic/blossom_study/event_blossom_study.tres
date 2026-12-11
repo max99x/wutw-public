@@ -172,5 +172,6 @@ default_spot_upgrade = ExtResource("1_d5ier")
 event_id = "blossom_study"
 event_name = "Roots of Wonder"
 requirement = SubResource("Resource_300r2")
+season_filter = 9
 steps = Array[ExtResource("3_nu75p")]([SubResource("Resource_06ahh")])
 categories = Array[int]([3])

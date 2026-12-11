@@ -138,5 +138,6 @@ default_spot_upgrade = ExtResource("1_3pw1p")
 event_id = "companion_deer_3"
 event_name = "Deer at the Shrine"
 requirement = SubResource("Resource_nyxgl")
+season_filter = 11
 steps = Array[ExtResource("4_grph5")]([SubResource("Resource_3tleo")])
 categories = Array[int]([0, 4])

@@ -85,6 +85,7 @@ script = ExtResource("12_5o7cv")
 episode_id = "shard_edge"
 title = "The White Dog"
 biome_types = Array[int]([0])
+season_filter = 11
 text = "The survey team is approaching the edge of a shard one evening, as the setting sun sets the Cloud Sea on fire, turning it the color of ripe persimmons. Clouds are gathering around their feet, obscuring the path ahead.
 
 As they stop to refresh themselves by a tiny waterfall, a patch of fog detaches from the clouds further up the path and resolves into the shape of a white dog.

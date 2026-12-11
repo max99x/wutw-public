@@ -121,5 +121,6 @@ script = ExtResource("2_0dnxh")
 default_spot_upgrade = ExtResource("1_m15t3")
 event_id = "singing_quarriers"
 event_name = "The Singing Quarriers"
+season_filter = 8
 steps = Array[ExtResource("3_n54ep")]([SubResource("Resource_mtxcs")])
 categories = Array[int]([3])

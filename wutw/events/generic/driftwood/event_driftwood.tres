@@ -150,5 +150,6 @@ script = ExtResource("2_kkt1s")
 default_spot_upgrade = ExtResource("1_cvsni")
 event_id = "driftwood"
 event_name = "Odd Driftwood"
+season_filter = 11
 steps = Array[ExtResource("3_d1iet")]([SubResource("Resource_f2op8")])
 categories = Array[int]([3])

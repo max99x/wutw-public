@@ -89,6 +89,7 @@ script = ExtResource("13_qjhec")
 episode_id = "flying_papers"
 title = "A Thieving Wind"
 biome_types = Array[int]([6, 5, 8])
+season_filter = 9
 text = "A fierce gust of wind sweeps across the field, bending the long grasses wildly.
 
 Suddenly, the survey team's logs and maps fly from the note-keeper's satchel and scatter into the sky.

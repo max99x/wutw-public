@@ -112,6 +112,7 @@ episode_id = "statued_ledges"
 title = "The Statued Ledges"
 biome_types = Array[int]([7])
 spot_types = Array[ExtResource("16_y2xe3")]([ExtResource("17_7xxwg"), ExtResource("18_4qy4t")])
+season_filter = 8
 text = "The team comes up to a jagged cliff. On its ledges are dozens of little statues, their features worn smooth by time.
 
 Most of the scouts agree that this part of the cliff face is by far the easiest to climb, but one objects, afraid to disturb the spirits that surely inhabit these statues."

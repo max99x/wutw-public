@@ -161,5 +161,6 @@ default_spot_upgrade = ExtResource("1_8ap2b")
 event_id = "companion_snake_1"
 event_name = "The Gourd Guardian"
 requirement = SubResource("Resource_jtc5l")
+season_filter = 3
 steps = Array[ExtResource("7_7ixqk")]([SubResource("Resource_qvi6v")])
 categories = Array[int]([0, 4])

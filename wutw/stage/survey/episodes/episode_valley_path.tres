@@ -108,6 +108,7 @@ episode_id = "valley_path"
 title = "The Valley Path"
 biome_types = Array[int]([7])
 spot_types = Array[ExtResource("16_uyw53")]([ExtResource("17_0npf5"), ExtResource("18_pgkmp"), ExtResource("19_6k8l1")])
+season_filter = 11
 text = "The explorers find themselves in a narrow valley with steep, high walls. The path twists through exposed stone and small groves, occasionally opening onto patches of grass.
 
 The valley branches out into several nearly identical paths. The scouts worry that choosing the wrong path could strand them in a dead end, or leave the group wandering in circles."

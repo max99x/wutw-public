@@ -99,6 +99,7 @@ episode_id = "stream_crossing"
 title = "Stream Crossing"
 biome_types = Array[int]([6])
 spot_types = Array[ExtResource("15_jqs0s")]([ExtResource("16_bbw6i"), ExtResource("18_suc7n")])
+season_filter = 11
 text = "The team approaches a creek that has swelled into a wide stream rushing across the landscape.
 
 The water is chest-high and moving at a dangerous speed."

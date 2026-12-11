@@ -163,5 +163,6 @@ default_spot_upgrade = ExtResource("1_f2gfk")
 event_id = "companion_spider_2"
 event_name = "A Webbed Habitat"
 requirement = SubResource("Resource_uu21l")
+season_filter = 3
 steps = Array[ExtResource("4_yifqa")]([SubResource("Resource_vy0sq")])
 categories = Array[int]([0, 4])

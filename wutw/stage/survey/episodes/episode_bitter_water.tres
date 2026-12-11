@@ -91,6 +91,7 @@ They confirm it to be the source of bitterness and mark the point on their map."
 script = ExtResource("11_wvp8y")
 episode_id = "bitter_water"
 title = "The Bitter Water"
+season_filter = 11
 text = "The scouts have been rationing water for days. They finally reach a stream so clear that every stone beneath the water is visible.
 
 Three thirsty travelers rush ahead of the group and, dipping their vessels into the flowing water, take a drink.

@@ -168,5 +168,6 @@ script = ExtResource("2_es5j5")
 default_spot_upgrade = ExtResource("1_8sbdo")
 event_id = "reservoir_of_leisure"
 event_name = "A Reservoir of Leisure"
+season_filter = 11
 steps = Array[ExtResource("3_lbnye")]([SubResource("Resource_pf0v3")])
 categories = Array[int]([3])

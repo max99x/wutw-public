@@ -105,6 +105,7 @@ episode_id = "mudslide"
 title = "The Mudslide"
 biome_types = Array[int]([6, 7])
 spot_types = Array[ExtResource("16_a0lt8")]([ExtResource("17_rvyoi"), ExtResource("18_sgucf"), ExtResource("19_q13sh"), ExtResource("20_ukgog")])
+season_filter = 11
 text = "A recent landslide has deposited a massive pile of loose earth and uprooted shrubbery across the pass.
 
 The mud has already settled, but it's still a major obstacle."

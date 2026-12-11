@@ -124,6 +124,7 @@ episode_id = "sea_storm"
 title = "The Stormy Sea"
 biome_types = Array[int]([1, 10])
 requirement = SubResource("Resource_dcpb5")
+season_filter = 14
 text = "The survey team is camping by the seashore when they are woken up by a fierce gale.
 
 It howls, ripping through their tents and blowing out their fire. The nearby pines groan as huge waves crash against the rocks."

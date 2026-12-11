@@ -114,6 +114,7 @@ outcome_text = "The woman lands one kick on the thief's behind and walks away. I
 script = ExtResource("19_e3423")
 episode_id = "missing_rations"
 title = "The Missing Rations"
+season_filter = 11
 text = "When the team stops to have their meal, one of the scouts notices that half of her rice is missing from her pack.
 
 After a brief investigation, one of the younger team members admits that he had forgotten to pack his rations and ate hers instead during yesterday's meal.

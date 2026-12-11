@@ -63,6 +63,7 @@ episode_id = "bamboo_grove"
 title = "The Dense Bamboo"
 biome_types = Array[int]([6, 9])
 spot_types = Array[ExtResource("11_a5yqn")]([ExtResource("10_6g5dh")])
+season_filter = 11
 text = "The survey team follows an old path into a bamboo grove, only for it to become fainter and fainter, until they find themselves lost among the stalks."
 background_image = SubResource("Resource_nx2fp")
 background_credit = ExtResource("1_mnkpn")

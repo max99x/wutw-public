@@ -159,5 +159,6 @@ default_spot_upgrade = ExtResource("1_gtt4a")
 event_id = "coral_garden"
 event_name = "Coral Jewelry"
 requirement = SubResource("Resource_euur3")
+season_filter = 11
 steps = Array[ExtResource("4_e51mh")]([SubResource("Resource_cs0i7")])
 categories = Array[int]([3])

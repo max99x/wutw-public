@@ -137,5 +137,6 @@ default_spot_upgrade = ExtResource("1_i6iik")
 event_id = "weaving_house"
 event_name = "The Foreign Merchant"
 requirement = SubResource("Resource_rx1a8")
+season_filter = 11
 steps = Array[ExtResource("7_ocbfa")]([SubResource("Resource_fmixu")])
 categories = Array[int]([3])

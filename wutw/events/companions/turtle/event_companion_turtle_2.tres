@@ -122,5 +122,6 @@ default_spot_upgrade = ExtResource("1_cwys1")
 event_id = "companion_turtle_2"
 event_name = "Studying All Night"
 requirement = SubResource("Resource_eenw1")
+season_filter = 9
 steps = Array[ExtResource("4_tsvnb")]([SubResource("Resource_xp747")])
 categories = Array[int]([0, 4])

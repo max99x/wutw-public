@@ -83,6 +83,7 @@ episode_id = "sandal"
 title = "The Broken Sandal"
 biome_types = Array[int]([4, 6, 7, 9])
 spot_types = Array[ExtResource("15_jpk45")]([ExtResource("17_q5ceg")])
+season_filter = 3
 text = "One of the scouts had accidentally torn the strap of her sandal and, out of embarrassment, tried to hide it.
 
 Now she is limping and slowing the pace of the group.

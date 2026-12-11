@@ -114,6 +114,7 @@ script = ExtResource("14_dqhjd")
 episode_id = "hay_fever"
 title = "The Itch"
 biome_types = Array[int]([6])
+season_filter = 8
 text = "The sunny skies and warm breeze have made travelling across the plains pleasant. The surveyors whistle and sing merrily as they hike.
 
 By late afternoon, however, the sky has become strangely hazy and several scouts have begun to sneeze. Many more complain of itchy, watery eyes."

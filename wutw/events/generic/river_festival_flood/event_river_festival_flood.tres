@@ -170,5 +170,6 @@ script = ExtResource("2_1ex4l")
 default_spot_upgrade = ExtResource("1_0y75x")
 event_id = "river_festival_flood"
 event_name = "When the River Rose"
+season_filter = 10
 steps = Array[ExtResource("3_wbymv")]([SubResource("Resource_2me52")])
 categories = Array[int]([3])

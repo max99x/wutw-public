@@ -171,5 +171,6 @@ script = ExtResource("2_8e1fd")
 default_spot_upgrade = ExtResource("1_y6ckw")
 event_id = "mulberries"
 event_name = "Multipurpose Mulberries"
+season_filter = 11
 steps = Array[ExtResource("3_f55fb")]([SubResource("Resource_dpp3j")])
 categories = Array[int]([3])

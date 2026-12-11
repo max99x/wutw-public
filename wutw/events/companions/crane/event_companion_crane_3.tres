@@ -159,5 +159,6 @@ default_spot_upgrade = ExtResource("1_y1ufk")
 event_id = "companion_crane_3"
 event_name = "The Crane Dance"
 requirement = SubResource("Resource_toytf")
+season_filter = 9
 steps = Array[ExtResource("4_2t6c8")]([SubResource("Resource_11ed1")])
 categories = Array[int]([0, 4])

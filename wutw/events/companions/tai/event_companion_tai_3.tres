@@ -147,5 +147,6 @@ default_spot_upgrade = ExtResource("1_ms76s")
 event_id = "companion_tai_3"
 event_name = "Calling a Boat"
 requirement = SubResource("Resource_q3w4r")
+season_filter = 11
 steps = Array[ExtResource("4_katl1")]([SubResource("Resource_jmpfu")])
 categories = Array[int]([0, 4])

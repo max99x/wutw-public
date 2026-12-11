@@ -118,5 +118,6 @@ script = ExtResource("2_jc8ko")
 default_spot_upgrade = ExtResource("1_t02a5")
 event_id = "book_drying"
 event_name = "The Book of Beasts"
+season_filter = 1
 steps = Array[ExtResource("3_r7wst")]([SubResource("Resource_mjpnx")])
 categories = Array[int]([3])

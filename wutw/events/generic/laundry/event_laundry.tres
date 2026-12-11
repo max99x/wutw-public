@@ -141,5 +141,6 @@ script = ExtResource("2_i4umi")
 default_spot_upgrade = ExtResource("1_ui34i")
 event_id = "laundry"
 event_name = "Laundry Service"
+season_filter = 11
 steps = Array[ExtResource("3_oi8po")]([SubResource("Resource_65yex")])
 categories = Array[int]([3])

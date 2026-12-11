@@ -144,5 +144,6 @@ default_spot_upgrade = ExtResource("1_ci5ft")
 event_id = "companion_deer_1"
 event_name = "Deer Incursion"
 requirement = SubResource("Resource_xd2fv")
+season_filter = 11
 steps = Array[ExtResource("3_0xf22")]([SubResource("Resource_egt2j")])
 categories = Array[int]([0, 4])

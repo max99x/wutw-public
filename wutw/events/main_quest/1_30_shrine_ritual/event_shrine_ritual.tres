@@ -147,5 +147,6 @@ repeatability = 0
 event_id = "shrine_ritual"
 event_name = "Legacy Event: Shrine Ritual"
 requirement = SubResource("Resource_07esr")
+season_filter = 11
 steps = Array[ExtResource("3_taq6b")]([SubResource("Resource_6at2x")])
 categories = Array[int]([1, 5])

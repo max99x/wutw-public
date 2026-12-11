@@ -122,5 +122,6 @@ script = ExtResource("2_1vqa3")
 default_spot_upgrade = ExtResource("1_5fo77")
 event_id = "moss_art"
 event_name = "The Moss Dragon"
+season_filter = 11
 steps = Array[ExtResource("3_iij3x")]([SubResource("Resource_h06kr")])
 categories = Array[int]([3])

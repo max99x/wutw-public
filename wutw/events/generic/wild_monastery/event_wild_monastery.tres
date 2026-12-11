@@ -164,5 +164,6 @@ default_spot_upgrade = ExtResource("1_rafp6")
 event_id = "wild_monastery"
 event_name = "The Missing Crows"
 requirement = SubResource("Resource_agwjj")
+season_filter = 11
 steps = Array[ExtResource("4_wbfk4")]([SubResource("Resource_t76v4")])
 categories = Array[int]([3])

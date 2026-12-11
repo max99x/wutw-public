@@ -129,5 +129,6 @@ default_spot_upgrade = ExtResource("1_xossu")
 event_id = "companion_koi_2"
 event_name = "Swimming Past the Boats"
 requirement = SubResource("Resource_1r7gh")
+season_filter = 11
 steps = Array[ExtResource("4_2aqet")]([SubResource("Resource_tbae2")])
 categories = Array[int]([0, 4, 1])

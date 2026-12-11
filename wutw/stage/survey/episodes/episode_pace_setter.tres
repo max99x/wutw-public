@@ -91,6 +91,7 @@ episode_id = "pace_setter"
 title = "The Pace Setter"
 biome_types = Array[int]([7])
 spot_types = Array[ExtResource("16_ih75m")]([ExtResource("17_ex5xa")])
+season_filter = 11
 text = "A naturally athletic surveyor has taken the lead and is setting a blistering pace, completely oblivious to the fact that half the team is panting and struggling to keep up.
 
 When asked to slow down, he argues that moving fast will save them days of travel."

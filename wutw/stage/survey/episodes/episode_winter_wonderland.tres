@@ -14,6 +14,8 @@
 [ext_resource type="Resource" uid="uid://bikiqnrtha0a1" path="res://cards/tier2/card_snow.tres" id="11_2rysl"]
 [ext_resource type="Script" uid="uid://xa1k8k6o7j78" path="res://stage/survey/survey_episode.gd" id="12_ksh3u"]
 [ext_resource type="Script" uid="uid://dwtqh0ebqpsk3" path="res://stage/spots/spot_type.gd" id="13_iyx1y"]
+[ext_resource type="Resource" uid="uid://cfuqwl06ioxwd" path="res://stage/spots/hill/spot_hill.tres" id="15_v3fpp"]
+[ext_resource type="Resource" uid="uid://bom6dwl3t2obc" path="res://stage/spots/cliff/spot_cliff.tres" id="16_ochg8"]
 
 [sub_resource type="Resource" id="Resource_sglgl"]
 script = ExtResource("1_1a58a")
@@ -92,6 +94,8 @@ script = ExtResource("12_ksh3u")
 episode_id = "winter_wonderland"
 title = "Playing in the Snow"
 biome_types = Array[int]([7])
+spot_types = Array[ExtResource("13_iyx1y")]([ExtResource("15_v3fpp"), ExtResource("16_ochg8")])
+season_filter = 4
 text = "Waking up before dawn high in the mountains, the explorers blink as they look at the landscape stretching before them.
 
 The entire mountain range has gained a thick blanket of fresh snow overnight.

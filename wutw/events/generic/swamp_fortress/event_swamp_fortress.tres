@@ -173,5 +173,6 @@ default_spot_upgrade = ExtResource("1_dd8e7")
 event_id = "swamp_fortress"
 event_name = "The Sunken Fortress"
 requirement = SubResource("Resource_r0f7y")
+season_filter = 11
 steps = Array[ExtResource("4_01lkg")]([SubResource("Resource_7ycmo"), SubResource("Resource_j8bby")])
 categories = Array[int]([3])

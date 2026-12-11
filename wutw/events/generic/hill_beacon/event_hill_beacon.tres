@@ -124,5 +124,6 @@ script = ExtResource("2_somco")
 default_spot_upgrade = ExtResource("1_7w3k5")
 event_id = "hill_beacon"
 event_name = "The Missing Flame"
+season_filter = 3
 steps = Array[ExtResource("3_snr0b")]([SubResource("Resource_ww34s")])
 categories = Array[int]([3])

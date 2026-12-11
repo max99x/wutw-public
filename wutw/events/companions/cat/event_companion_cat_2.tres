@@ -158,5 +158,6 @@ default_spot_upgrade = ExtResource("1_7hbe5")
 event_id = "companion_cat_2"
 event_name = "Market Cats"
 requirement = SubResource("Resource_16ua8")
+season_filter = 11
 steps = Array[ExtResource("4_ik4t3")]([SubResource("Resource_uedco")])
 categories = Array[int]([0, 4])

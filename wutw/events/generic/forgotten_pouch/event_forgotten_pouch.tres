@@ -123,5 +123,6 @@ script = ExtResource("2_h0g87")
 default_spot_upgrade = ExtResource("1_qvfjq")
 event_id = "forgotten_pouch"
 event_name = "Forgotten Pouch"
+season_filter = 3
 steps = Array[ExtResource("3_albkb")]([SubResource("Resource_egt2j")])
 categories = Array[int]([3])

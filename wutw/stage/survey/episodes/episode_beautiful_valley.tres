@@ -95,6 +95,7 @@ script = ExtResource("15_jbl1k")
 episode_id = "beautiful_valley"
 title = "The Picturesque Vista"
 biome_types = Array[int]([7])
+season_filter = 11
 text = "One of the scouts is struck by the beauty of the valley over which the surveyors are passing. She asks to stay behind to sketch the landscape, promising to catch up as soon as she is done."
 background_image = SubResource("Resource_bpnpi")
 background_credit = ExtResource("1_35bc7")

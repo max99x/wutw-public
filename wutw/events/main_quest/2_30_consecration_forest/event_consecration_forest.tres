@@ -190,5 +190,6 @@ default_spot_upgrade = ExtResource("1_u75bj")
 event_id = "consecration_forest"
 event_name = "Consecration: Eternal Glade"
 requirement = SubResource("Resource_lojyp")
+season_filter = 11
 steps = Array[ExtResource("4_utf66")]([SubResource("Resource_sphbv"), SubResource("Resource_hyaad"), SubResource("Resource_76ena"), SubResource("Resource_ixcym"), SubResource("Resource_u8tnk")])
 categories = Array[int]([1])

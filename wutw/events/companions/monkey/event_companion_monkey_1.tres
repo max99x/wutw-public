@@ -162,5 +162,6 @@ default_spot_upgrade = ExtResource("1_jpand")
 event_id = "companion_monkey_1"
 event_name = "A Simian Omen"
 requirement = SubResource("Resource_2iqqc")
+season_filter = 11
 steps = Array[ExtResource("7_fdiky")]([SubResource("Resource_b0iri")])
 categories = Array[int]([0, 4])

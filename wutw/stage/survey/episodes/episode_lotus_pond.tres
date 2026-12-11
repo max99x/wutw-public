@@ -93,6 +93,7 @@ script = ExtResource("12_amuut")
 episode_id = "lotus_pond"
 title = "The Lotus Pond"
 spot_types = Array[ExtResource("13_s2o21")]([ExtResource("14_lg4sq")])
+season_filter = 11
 text = "The surveyors are slowly paddling through a lake, their long bamboo poles touching the ground, disturbing the silt below.
 
 They carefully bend over the water, plucking the broad, green lotus leaves. They will be used for food wrappings and medicine later.

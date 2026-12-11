@@ -134,5 +134,6 @@ default_spot_upgrade = ExtResource("1_grtev")
 event_id = "bird_man"
 event_name = "The Bird Man"
 requirement = SubResource("Resource_3bpdq")
+season_filter = 9
 steps = Array[ExtResource("4_p71ga")]([SubResource("Resource_btt8q")])
 categories = Array[int]([3])

@@ -94,6 +94,7 @@ script = ExtResource("12_js153")
 episode_id = "glum_swamp"
 title = "Lost in the Swamp"
 biome_types = Array[int]([4])
+season_filter = 11
 text = "The scouts' sandals cling to the muck as they swat at clouds of insects. They have been circling the same pools and arguing over the same landmarks under the overcast sky all day.
 
 At last, they come upon something new: a small blooming cherry tree alone in the swamp.

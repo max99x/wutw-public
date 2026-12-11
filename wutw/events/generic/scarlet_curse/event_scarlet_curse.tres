@@ -124,5 +124,6 @@ script = ExtResource("2_xrkrw")
 default_spot_upgrade = ExtResource("1_420rt")
 event_id = "scarlet_curse"
 event_name = "The Scarlet Curse"
+season_filter = 8
 steps = Array[ExtResource("3_4gktu")]([SubResource("Resource_st22w")])
 categories = Array[int]([3])

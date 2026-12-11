@@ -140,5 +140,6 @@ script = ExtResource("2_0qvpj")
 default_spot_upgrade = ExtResource("1_uy5hl")
 event_id = "big_dry_tree"
 event_name = "The Old Cherry Tree"
+season_filter = 9
 steps = Array[ExtResource("3_na4gp")]([SubResource("Resource_2myy3")])
 categories = Array[int]([3])

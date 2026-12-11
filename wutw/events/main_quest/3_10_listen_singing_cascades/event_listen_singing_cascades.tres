@@ -110,5 +110,6 @@ repeatability = 0
 event_id = "listen_singing_cascades"
 event_name = "The Voice of Water"
 requirement = SubResource("Resource_xxhwh")
+season_filter = 11
 steps = Array[ExtResource("4_dg5bt")]([SubResource("Resource_f2op8")])
 categories = Array[int]([1])

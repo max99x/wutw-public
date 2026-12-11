@@ -110,5 +110,6 @@ script = ExtResource("2_c4u6w")
 default_spot_upgrade = ExtResource("1_qkjv1")
 event_id = "magic_mushrooms"
 event_name = "Little Blue Figures"
+season_filter = 11
 steps = Array[ExtResource("3_o4mha")]([SubResource("Resource_owotm")])
 categories = Array[int]([3])

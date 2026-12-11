@@ -167,5 +167,6 @@ repeatability = 2
 event_id = "post_road"
 event_name = "Post Road"
 requirement = SubResource("Resource_fqocb")
+season_filter = 11
 steps = Array[ExtResource("3_3bxsm")]([SubResource("Resource_uw5fo")])
 categories = Array[int]([2])

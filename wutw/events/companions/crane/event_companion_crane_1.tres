@@ -159,5 +159,6 @@ default_spot_upgrade = ExtResource("1_d31wv")
 event_id = "companion_crane_1"
 event_name = "A Noisy Flock"
 requirement = SubResource("Resource_yhwox")
+season_filter = 11
 steps = Array[ExtResource("7_fetss")]([SubResource("Resource_uga4j")])
 categories = Array[int]([0, 4])

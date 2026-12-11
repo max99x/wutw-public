@@ -117,6 +117,7 @@ episode_id = "fruits"
 title = "Wild Fruits"
 biome_types = Array[int]([4, 6, 8, 9])
 spot_types = Array[ExtResource("17_b2qpm")]([ExtResource("16_sqk3c")])
+season_filter = 3
 text = "The team stumbles upon a grove of trees drooping under the weight of plump fruit.
 
 They look a bit like Old World persimmons, but they have grown wild since the Shattering.

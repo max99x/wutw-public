@@ -102,6 +102,7 @@ script = ExtResource("14_imud2")
 episode_id = "lonely_steppe"
 title = "The Lonely Steppe"
 biome_types = Array[int]([5])
+season_filter = 11
 text = "The surveyors make their way through a lonely steppe. The wind howls mournfully in the tall grasses, rustling the leaves of the few scattered trees.
 
 The days pass with no sign of the bleak landscape ending, and melancholy spreads among the group.

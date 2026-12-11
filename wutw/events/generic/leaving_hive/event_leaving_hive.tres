@@ -115,5 +115,6 @@ script = ExtResource("2_i45cl")
 default_spot_upgrade = ExtResource("1_6nmjm")
 event_id = "leaving_hive"
 event_name = "A Hum in the Air"
+season_filter = 8
 steps = Array[ExtResource("3_lr00w")]([SubResource("Resource_dpp3j")])
 categories = Array[int]([3])

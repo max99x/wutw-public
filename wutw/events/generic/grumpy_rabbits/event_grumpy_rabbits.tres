@@ -133,5 +133,6 @@ script = ExtResource("2_4rcx1")
 default_spot_upgrade = ExtResource("1_h1aou")
 event_id = "grumpy_rabbits"
 event_name = "The Grumpy Rabbits"
+season_filter = 11
 steps = Array[ExtResource("3_hwdnx")]([SubResource("Resource_0letw")])
 categories = Array[int]([3])

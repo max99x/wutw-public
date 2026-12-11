@@ -92,6 +92,7 @@ episode_id = "many_birds"
 title = "The Uncountable Flock"
 biome_types = Array[int]([4])
 spot_types = Array[ExtResource("13_dax5y")]([ExtResource("14_5uf0k"), ExtResource("15_jhfu6")])
+season_filter = 11
 text = "A few scouts break away from the group to examine the banks of a stream.
 
 As they approach the water, a flock of tiny white birds flies up from the reeds.

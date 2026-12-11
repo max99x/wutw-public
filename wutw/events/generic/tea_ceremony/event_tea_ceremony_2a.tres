@@ -140,5 +140,6 @@ default_spot_upgrade = ExtResource("1_rt55x")
 event_id = "tea_ceremony_2a"
 event_name = "Hearty Hospitality"
 requirement = SubResource("Resource_egt2j")
+season_filter = 11
 steps = Array[ExtResource("4_tfh5k")]([SubResource("Resource_dpp3j")])
 categories = Array[int]([3])

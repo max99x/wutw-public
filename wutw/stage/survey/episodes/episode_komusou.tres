@@ -90,6 +90,7 @@ episode_id = "komusou"
 title = "The Monk of Emptiness"
 biome_types = Array[int]([6, 5, 8])
 requirement = SubResource("Resource_trtbi")
+season_filter = 11
 text = "As the survey team is walking through an ancient, overgrown road, they spot a figure on the horizon.
 
 The figure turns out to be a man wearing a basket as a hat. He introduces himself as a monk of Emptiness, an order none of the scouts had heard of.

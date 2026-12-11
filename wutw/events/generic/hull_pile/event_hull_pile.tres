@@ -114,5 +114,6 @@ script = ExtResource("2_sw005")
 default_spot_upgrade = ExtResource("1_e2kry")
 event_id = "hull_pile"
 event_name = "The Hull Pile"
+season_filter = 3
 steps = Array[ExtResource("3_wjykd")]([SubResource("Resource_tlhrq")])
 categories = Array[int]([3])

@@ -135,5 +135,6 @@ script = ExtResource("2_paq7x")
 default_spot_upgrade = ExtResource("1_vuc55")
 event_id = "dyer_workshop"
 event_name = "The Tapestry"
+season_filter = 11
 steps = Array[ExtResource("3_oy33g")]([SubResource("Resource_1stri")])
 categories = Array[int]([3])

@@ -156,5 +156,6 @@ default_spot_upgrade = ExtResource("1_pbvdl")
 event_id = "companion_fox_3"
 event_name = "Guarding the Granaries"
 requirement = SubResource("Resource_7anbc")
+season_filter = 3
 steps = Array[ExtResource("4_a1mth")]([SubResource("Resource_c556b")])
 categories = Array[int]([0, 4])

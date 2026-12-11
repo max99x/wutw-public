@@ -128,5 +128,6 @@ default_spot_upgrade = ExtResource("1_142u6")
 event_id = "companion_koi_1"
 event_name = "Caught in the Hemp"
 requirement = SubResource("Resource_w5sg7")
+season_filter = 11
 steps = Array[ExtResource("7_w5rwl")]([SubResource("Resource_qhyrb")])
 categories = Array[int]([0, 4, 1])

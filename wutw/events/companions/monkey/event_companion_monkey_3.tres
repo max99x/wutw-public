@@ -164,5 +164,6 @@ default_spot_upgrade = ExtResource("1_8dkxa")
 event_id = "companion_monkey_3"
 event_name = "A Wrestling Match"
 requirement = SubResource("Resource_3x6vd")
+season_filter = 8
 steps = Array[ExtResource("4_avpef")]([SubResource("Resource_n2qfj")])
 categories = Array[int]([0, 4])

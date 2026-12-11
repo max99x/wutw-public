@@ -162,5 +162,6 @@ script = ExtResource("2_vyg1i")
 default_spot_upgrade = ExtResource("1_el31m")
 event_id = "hollow_heart"
 event_name = "The Hollow Heart"
+season_filter = 8
 steps = Array[ExtResource("3_3352s")]([SubResource("Resource_m3yus")])
 categories = Array[int]([3])

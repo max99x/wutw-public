@@ -123,5 +123,6 @@ default_probability_weight = 5
 default_spot_upgrade = ExtResource("1_41gpa")
 event_id = "boat_festival"
 event_name = "Boat Festival"
+season_filter = 11
 steps = Array[ExtResource("3_dkqqg")]([SubResource("Resource_06ahh")])
 categories = Array[int]([3])

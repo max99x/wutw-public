@@ -139,6 +139,7 @@ title = "The Hidden Recess"
 biome_types = Array[int]([7])
 spot_types = Array[ExtResource("18_vd4pn")]([ExtResource("19_asxyt")])
 requirement = SubResource("Resource_trtbi")
+season_filter = 11
 text = "The day's trek has exhausted the survey team.
 
 As they stop by a swift waterfall to refill their water, a scout notices a dark recess behind the waterfall.

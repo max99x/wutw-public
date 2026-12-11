@@ -173,5 +173,6 @@ script = ExtResource("2_viu86")
 default_spot_upgrade = ExtResource("1_qemcg")
 event_id = "violent_pillar"
 event_name = "The Painted Wound"
+season_filter = 3
 steps = Array[ExtResource("3_iytt8")]([SubResource("Resource_sdqv8")])
 categories = Array[int]([3])

@@ -78,5 +78,6 @@ repeatability = 0
 event_id = "alekon"
 event_name = "The Enlightened One"
 requirement = SubResource("Resource_3dlde")
+season_filter = 9
 steps = Array[ExtResource("4_ftbgp")]([SubResource("Resource_s4wek")])
 categories = Array[int]([3, 6])

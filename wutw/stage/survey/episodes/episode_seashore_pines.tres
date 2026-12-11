@@ -99,6 +99,7 @@ script = ExtResource("15_caa1e")
 episode_id = "seashore_pines"
 title = "The Gnarled Pines"
 biome_types = Array[int]([1, 10])
+season_filter = 11
 text = "The scouts are gathering reeds when they pass a scattered grove of gnarled pines.
 
 Over the years, the harsh coastal winds have twisted the branches into wild shapes, and the sea spray has crusted the bark with layers of salt."

@@ -124,5 +124,6 @@ default_spot_upgrade = ExtResource("1_dacta")
 event_id = "companion_cat_3"
 event_name = "The Windowsill Cat"
 requirement = SubResource("Resource_16ua8")
+season_filter = 6
 steps = Array[ExtResource("7_65f64")]([SubResource("Resource_uedco")])
 categories = Array[int]([0, 4])

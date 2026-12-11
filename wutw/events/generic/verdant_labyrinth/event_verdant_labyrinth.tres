@@ -596,5 +596,6 @@ script = ExtResource("2_smk76")
 default_spot_upgrade = ExtResource("1_1ywyd")
 event_id = "verdant_labyrinth"
 event_name = "The Verdant Labyrinth"
+season_filter = 11
 steps = Array[ExtResource("3_br3hg")]([SubResource("Resource_qap65"), SubResource("Resource_1ekye"), SubResource("Resource_8441f"), SubResource("Resource_7w45d"), SubResource("Resource_dmj6w"), SubResource("Resource_bkxh3"), SubResource("Resource_b6r23"), SubResource("Resource_tnw5c"), SubResource("Resource_c0th5"), SubResource("Resource_oq5cu"), SubResource("Resource_fnvju"), SubResource("Resource_e8dbi")])
 categories = Array[int]([3])

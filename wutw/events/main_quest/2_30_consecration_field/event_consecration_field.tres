@@ -204,5 +204,6 @@ default_spot_upgrade = ExtResource("1_u3i56")
 event_id = "consecration_field"
 event_name = "Consecration: Endless Blossoms"
 requirement = SubResource("Resource_5gsv8")
+season_filter = 9
 steps = Array[ExtResource("4_bomh3")]([SubResource("Resource_vww8x"), SubResource("Resource_fi5r8"), SubResource("Resource_d5ak5"), SubResource("Resource_v6y3b"), SubResource("Resource_caj30")])
 categories = Array[int]([1])

@@ -161,5 +161,6 @@ default_spot_upgrade = ExtResource("1_356mq")
 event_id = "companion_dog_1"
 event_name = "Lumber Yard Assistant"
 requirement = SubResource("Resource_ghb2s")
+season_filter = 11
 steps = Array[ExtResource("6_0u2kj")]([SubResource("Resource_1ea03")])
 categories = Array[int]([0, 4])

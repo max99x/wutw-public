@@ -138,6 +138,7 @@ script = ExtResource("19_eoor7")
 episode_id = "river_bridge"
 title = "The Old Bridge"
 spot_types = Array[ExtResource("20_26wmd")]([ExtResource("21_a8b1y")])
+season_filter = 2
 text = "As the scouts travel along the riverbank, they come across a beautiful old bridge spanning the quiet water.
 
 Moss clings to the railing, and years of rain and sun have weathered the boards. Though decayed now, it is clear that it was once made with great care."

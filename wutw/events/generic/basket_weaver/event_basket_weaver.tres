@@ -126,5 +126,6 @@ script = ExtResource("2_xptb0")
 default_spot_upgrade = ExtResource("1_0tug2")
 event_id = "basket_weaver"
 event_name = "An Ominous Basket"
+season_filter = 8
 steps = Array[ExtResource("3_r7hca")]([SubResource("Resource_nsyyc")])
 categories = Array[int]([3])

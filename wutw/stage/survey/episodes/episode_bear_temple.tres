@@ -101,6 +101,7 @@ episode_id = "bear_temple"
 title = "The Abandoned Temple"
 biome_types = Array[int]([9])
 spot_types = Array[ExtResource("15_fd2fi")]([ExtResource("16_ng6ip")])
+season_filter = 11
 text = "After a tiring all-day hike, the survey team stumbles upon an old, pre-Shattering temple, abandoned but in surprisingly good repair.
 
 The scouts are happy to find shelter for the night, especially knowing that boars and bears frequent the area.

@@ -161,5 +161,6 @@ script = ExtResource("2_x0mc1")
 default_spot_upgrade = ExtResource("1_gnpat")
 event_id = "charcoal_theft"
 event_name = "Charcoal Theft"
+season_filter = 11
 steps = Array[ExtResource("3_ysu3o")]([SubResource("Resource_iw2jf")])
 categories = Array[int]([3])

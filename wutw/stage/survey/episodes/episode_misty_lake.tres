@@ -86,6 +86,7 @@ script = ExtResource("9_wqu4s")
 episode_id = "misty_lake"
 title = "The Foggy Lake"
 spot_types = Array[ExtResource("10_fg41g")]([ExtResource("11_50yjm")])
+season_filter = 11
 text = "A thick fog has rolled in as the team is crossing a lake. It won't be long before the shores are lost in the whiteout.
 
 The scouts are worried that they will end up rowing in circles if they don't take countermeasures."

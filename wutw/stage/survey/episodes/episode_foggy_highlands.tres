@@ -102,6 +102,7 @@ episode_id = "foggy_highlands"
 title = "The Foggy Highlands"
 biome_types = Array[int]([7])
 spot_types = Array[ExtResource("16_r52oc")]([ExtResource("17_dspvr"), ExtResource("18_ikgao")])
+season_filter = 11
 text = "The temperature is dropping as the surveyors march through a steep pass across the highlands.
 
 Ahead, a thick cloud of fog has descended over the slopes. Soon, they will find themselves swallowed up by it if they continue on the same path."

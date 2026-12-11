@@ -121,5 +121,6 @@ script = ExtResource("2_qes2l")
 default_spot_upgrade = ExtResource("1_0r88p")
 event_id = "ropeways"
 event_name = "The Flying Baskets"
+season_filter = 11
 steps = Array[ExtResource("3_onmye")]([SubResource("Resource_ntft6")])
 categories = Array[int]([3])

@@ -90,5 +90,6 @@ default_spot_upgrade = ExtResource("1_22n80")
 event_id = "cicada_2"
 event_name = "An Empty Husk"
 requirement = SubResource("Resource_f2op8")
+season_filter = 11
 steps = Array[ExtResource("4_2wxp5")]([SubResource("Resource_06ahh")])
 categories = Array[int]([3, 4])

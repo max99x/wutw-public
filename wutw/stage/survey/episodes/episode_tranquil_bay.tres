@@ -125,6 +125,7 @@ script = ExtResource("16_vudsb")
 episode_id = "tranquil_bay"
 title = "The Tranquil Bay"
 biome_types = Array[int]([10, 1])
+season_filter = 9
 text = "The scouts find themselves under a sunset sky full of pink clouds. A tranquil bay spreads before their eyes.
 
 Two of the surveyors get into a small boat and row towards a tiny pine-covered tidal islet, where a weathered gate stands solemnly in the cooling sand.

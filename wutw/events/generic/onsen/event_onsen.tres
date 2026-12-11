@@ -165,5 +165,6 @@ default_spot_upgrade = ExtResource("1_llvdu")
 event_id = "onsen"
 event_name = "The Onsen Visit"
 requirement = SubResource("Resource_4t4n7")
+season_filter = 11
 steps = Array[ExtResource("4_5spi0")]([SubResource("Resource_i8dwd")])
 categories = Array[int]([3])

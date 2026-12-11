@@ -93,6 +93,7 @@ script = ExtResource("14_mg7t2")
 episode_id = "deep_forest"
 title = "Deep in the Forest"
 biome_types = Array[int]([9])
+season_filter = 11
 text = "The survey team has found itself deep in the forest. The trees grow close here, the canopy blocking all but a few rays of sunshine.
 
 They decide to rest for a while, but a few of the members want to make better use of their time."

@@ -13,6 +13,7 @@ const UNRECENCY_BIAS := Vector2(0.0, 0.5)
 @export var biome_types: Array[MapBiomes.Biome]
 @export var spot_types: Array[SpotType]
 @export var requirement: EventRequirement
+@export_flags('Summer', 'Autumn', 'Winter', 'Spring') var season_filter := 0b1111
 @export_multiline var text: String
 ## Ideal size: 2026x1128
 @export var background_image: LazyTextureResource
@@ -53,8 +54,11 @@ static func choose_episodes(run: Run, map_location: Vector2) -> Dictionary[Surve
 		spot_type_counts[spot_type] = spot_type_counts.get(spot_type, 0) + 1
 		total_spot_types += 1
 
+	var current_season := run.get_run_data().current_season
 	var used_episodes := run.get_run_data().used_episodes
 	for episode: SurveyEpisode in get_all_episodes().values():
+		if (2 ** current_season) & episode.season_filter == 0:
+			continue
 		if episode.requirement and not episode.requirement.is_satisfied(run, null):
 			continue
 		var weight := 0.0

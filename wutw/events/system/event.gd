@@ -12,6 +12,7 @@ const TRIGGERED_EVER_VAR := 'EVER_TRIGGERED'
 @export var event_id: String
 @export var event_name: String
 @export var requirement: EventRequirement
+@export_flags('Summer', 'Autumn', 'Winter', 'Spring') var season_filter := 0b1111
 @export var steps: Array[EventStep]
 @export var categories: Array[Category]
 @export var start_dialogue: Dialogue
@@ -44,6 +45,8 @@ func get_step_by_id(step_id: String) -> EventStep:
 	return null
 
 func is_requirement_satisfied(run: Run) -> bool:
+	if (2 ** run.get_run_data().current_season) & season_filter == 0:
+		return false
 	return not requirement or requirement.is_satisfied(run, self)
 
 func has_triggered(run_data: RunData) -> bool:

@@ -132,5 +132,6 @@ script = ExtResource("2_oiy0n")
 default_spot_upgrade = ExtResource("1_t7xae")
 event_id = "moistened_sleeves"
 event_name = "The Tale of Moistened Sleeves"
+season_filter = 11
 steps = Array[ExtResource("3_ey7pm")]([SubResource("Resource_dpp3j")])
 categories = Array[int]([3])

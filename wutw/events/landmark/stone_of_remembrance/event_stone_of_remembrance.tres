@@ -164,5 +164,6 @@ repeatability = 2
 event_id = "stone_of_remembrance"
 event_name = "Stone of Remembrance"
 requirement = SubResource("Resource_555sl")
+season_filter = 11
 steps = Array[ExtResource("3_wafbl")]([SubResource("Resource_ymvbb")])
 categories = Array[int]([2])

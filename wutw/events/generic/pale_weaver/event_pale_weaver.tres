@@ -110,5 +110,6 @@ script = ExtResource("2_8cubl")
 default_spot_upgrade = ExtResource("1_1gkl0")
 event_id = "pale_weaver"
 event_name = "The Pale Weaver"
+season_filter = 2
 steps = Array[ExtResource("3_fgmqv")]([SubResource("Resource_anbcg")])
 categories = Array[int]([3])

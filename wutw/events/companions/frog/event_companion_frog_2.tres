@@ -144,5 +144,6 @@ default_spot_upgrade = ExtResource("1_jvvw7")
 event_id = "companion_frog_2"
 event_name = "Nothing Goes to Waste"
 requirement = SubResource("Resource_pa3f7")
+season_filter = 11
 steps = Array[ExtResource("4_bh3y5")]([SubResource("Resource_nfn3c")])
 categories = Array[int]([0, 4])

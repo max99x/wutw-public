@@ -170,5 +170,6 @@ default_spot_upgrade = ExtResource("1_jrikr")
 event_id = "companion_frog_1"
 event_name = "Riverside Sorrow"
 requirement = SubResource("Resource_3dyre")
+season_filter = 11
 steps = Array[ExtResource("7_nm0ft")]([SubResource("Resource_0b4ng")])
 categories = Array[int]([0, 4])

@@ -124,6 +124,7 @@ They hear the goat struggling and splashing in the waves below.
 script = ExtResource("16_egse5")
 episode_id = "water_goat"
 title = "The Goat"
+season_filter = 11
 text = "As the scouts round a narrow bend in the trail, they come face to face with a shaggy goat.
 
 It startles and jumps away, its hooves scraping against loose stones. With a sharp bleat, it falls into the water below.

@@ -154,5 +154,6 @@ repeatability = 0
 event_id = "listen_rocks_reply"
 event_name = "The Canyon Spirit"
 requirement = SubResource("Resource_3dyre")
+season_filter = 11
 steps = Array[ExtResource("4_r7vji")]([SubResource("Resource_o44fc")])
 categories = Array[int]([1])
