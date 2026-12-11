@@ -48,6 +48,7 @@ func _recreate() -> void:
 		(%Illustration as TextureRect).visible = false
 		(%CreditsIcon as CreditsIcon).art_piece = episode.background_credit  # To avoid warning.
 
+	var hint: String
 	var location_names := episode.get_location_names()
 	if location_names:
 		var location_discription: String
@@ -59,7 +60,20 @@ func _recreate() -> void:
 				location_discription += location_name
 				location_discription += '\n'
 			location_discription += '[/ul]'
-		(%HintText as MarkedUpLabel).set_markedup_text(location_discription, MarkedUpLabel.LinkMode.LINK)
+		hint = location_discription
 	else:
-		(%HintText as MarkedUpLabel).set_markedup_text(
-			tr('This <term_lower:encounter> can occur anywhere.'), MarkedUpLabel.LinkMode.LINK)
+		hint = tr('This <term_lower:encounter> can occur anywhere.')
+
+	if episode.season_filter != 0b1111:
+		var available_seasons: Array[String]
+		if episode.season_filter & (2 ** SeasonManager.SeasonType.SPRING):
+			available_seasons.append(tr('Spring', 'SEASON'))
+		if episode.season_filter & (2 ** SeasonManager.SeasonType.SUMMER):
+			available_seasons.append(tr('Summer', 'SEASON'))
+		if episode.season_filter & (2 ** SeasonManager.SeasonType.AUTUMN):
+			available_seasons.append(tr('Autumn', 'SEASON'))
+		if episode.season_filter & (2 ** SeasonManager.SeasonType.WINTER):
+			available_seasons.append(tr('Winter', 'SEASON'))
+		hint += tr(' It can occur in %s.') % Utils.format_conjunction(available_seasons)
+
+	(%HintText as MarkedUpLabel).set_markedup_text(hint, MarkedUpLabel.LinkMode.LINK)

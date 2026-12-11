@@ -71,6 +71,18 @@ func _recreate() -> void:
 			if landmark:
 				description += tr('\nUnlocks Landmark: <shop:%s>') % landmark.shop_id
 
+		if event.season_filter != 0b1111:
+			var available_seasons: Array[String]
+			if event.season_filter & (2 ** SeasonManager.SeasonType.SPRING):
+				available_seasons.append(tr('Spring', 'SEASON'))
+			if event.season_filter & (2 ** SeasonManager.SeasonType.SUMMER):
+				available_seasons.append(tr('Summer', 'SEASON'))
+			if event.season_filter & (2 ** SeasonManager.SeasonType.AUTUMN):
+				available_seasons.append(tr('Autumn', 'SEASON'))
+			if event.season_filter & (2 ** SeasonManager.SeasonType.WINTER):
+				available_seasons.append(tr('Winter', 'SEASON'))
+			description += tr('\nAvailable in %s') % Utils.format_conjunction(available_seasons)
+
 		if Event.Category.MAIN_STORY in event.categories:
 			description += tr('\nMain Story Event')
 		elif Event.Category.COMPANION in event.categories:
