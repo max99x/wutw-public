@@ -478,7 +478,7 @@ vec4 fragment_generic(vec2 full_uv, vec4 atlas_frame_rect, int atlas_type, bool 
 							   atlas_frame_rect.z / float(building_atlas_size.x),
 							   atlas_frame_rect.w / float(building_atlas_size.y));
 			vec2 uv = remap2(full_uv, vec2(0), vec2(1), uv_rect.xy, uv_rect.xy + uv_rect.zw);
-			color = sample_with_transition(vegetation_atlas, vegetation_atlas_transition, uv);
+			color = sample_with_transition(building_atlas, building_atlas_transition, uv);
 			break;
 		case ATLAS_TYPE_MOUNTAIN:
 			vec4 uv_rect = vec4(atlas_frame_rect.x / float(mountain_atlas_size.x),
