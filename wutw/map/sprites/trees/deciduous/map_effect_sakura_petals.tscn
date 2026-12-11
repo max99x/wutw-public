@@ -54,6 +54,7 @@ turbulence_influence_max = 0.038
 
 [node name="SakuraPetals" type="Node2D" unique_id=131336058]
 script = ExtResource("1_6l5sr")
+allowed_seasons = Array[int]([3])
 
 [node name="ParticleSystem" type="GPUParticles2D" parent="." unique_id=2017857531]
 unique_name_in_owner = true

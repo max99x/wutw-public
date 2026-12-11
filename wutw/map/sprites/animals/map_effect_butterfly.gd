@@ -15,6 +15,10 @@ const MAX_ATTRACTORS: int = 20
 @export var arrive_time: float = 5  # Time to spend hovering when close.
 @export var noise_scale := 10.0  # How wiggly the noise is.
 @export var attractor_sprites: Array[MapSpriteType] = []
+@export var allowed_seasons: Array[SeasonManager.SeasonType] = [
+	SeasonManager.SeasonType.SPRING,
+	SeasonManager.SeasonType.SUMMER,
+]
 
 var _attractors: Array[MapSpritePlacement] = []
 
@@ -44,6 +48,10 @@ func start(map: Map) -> void:
 	if not _attractors:
 		visible = false
 		set_process(false)
+
+	Utils.get_active_run().signals.season_changed.connect(_on_season_changed)
+	var current_season := Utils.get_active_run().get_run_data().current_season
+	modulate.a = float(current_season in allowed_seasons)
 
 func animate_destroy() -> void:
 	var tween := create_tween()
@@ -121,3 +129,9 @@ func _animate(delta: float) -> void:
 		next_frame = frame_count - 1
 		_frame_dir = -1
 	(%Sprite2D as Sprite2D).frame = next_frame
+
+func _on_season_changed() -> void:
+	var current_season := Utils.get_active_run().get_run_data().current_season
+	var tween := create_tween()
+	tween.tween_property(self, 'modulate:a', float(current_season in allowed_seasons), 4.0)
+	tween.play()

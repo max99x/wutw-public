@@ -47,6 +47,7 @@ turbulence_noise_speed = Vector3(1, 0, 0)
 
 [node name="Ants" type="Node2D" unique_id=19583879]
 script = ExtResource("1_mpji5")
+allowed_seasons = [0, 1, 3]
 
 [node name="ParticleSystem" type="GPUParticles2D" parent="." unique_id=1295716697]
 unique_name_in_owner = true
