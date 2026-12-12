@@ -143,6 +143,6 @@ script = ExtResource("2_wpb01")
 default_spot_upgrade = ExtResource("1_r7hxj")
 event_id = "kite_fight"
 event_name = "The Kite Fight"
-season_filter = 11
+season_filter = 9
 steps = Array[ExtResource("3_4c8pp")]([SubResource("Resource_u5rfg")])
 categories = Array[int]([3])
