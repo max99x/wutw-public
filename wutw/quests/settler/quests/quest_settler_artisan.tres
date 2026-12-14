@@ -48,7 +48,7 @@ metadata/_custom_type_script = "uid://ku752yv8p8ur"
 
 [resource]
 script = ExtResource("18_gpm8m")
-intro_text = "I feel true mastery is disappearing day by day. Modern craftspeople have no standards. They use whatever materials they have on hand and don't even bother checking their work. I yearn for the returen of real, traditional artisanship."
+intro_text = "I feel true mastery is disappearing day by day. Modern craftspeople have no standards. They use whatever materials they have on hand and don't even bother checking their work. I yearn for the return of real, traditional artisanship."
 challenges = Array[ExtResource("1_ec3w2")]([SubResource("Resource_wwbgj")])
 settler_goals = Array[ExtResource("19_aml10")]([SubResource("Resource_3jl16")])
 rewards = Array[ExtResource("15_t7now")]([SubResource("Resource_tbvql")])
