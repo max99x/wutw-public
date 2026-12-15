@@ -1,7 +1,5 @@
 [gd_resource type="Resource" script_class="Relic_AncientBark" format=3 uid="uid://dlbvvrpfogwx6"]
 
-[ext_resource type="Resource" uid="uid://13wana4nb67" path="res://aspects/types/life/aspect_life.tres" id="1_fa05a"]
-[ext_resource type="Resource" uid="uid://cy2dl2p38ij23" path="res://bonuses/types/bonus_safety.tres" id="2_0615l"]
 [ext_resource type="Texture2D" uid="uid://naugi5y4ql0b" path="res://relics/common/ancient_bark/ancient_bark.png" id="3_40ysb"]
 [ext_resource type="Script" uid="uid://dn70foyvbtm2i" path="res://relics/common/ancient_bark/relic_ancient_bark.gd" id="4_4ncac"]
 [ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="5_mvs86"]
@@ -9,12 +7,9 @@
 
 [resource]
 script = ExtResource("4_4ncac")
-aspect_type = ExtResource("1_fa05a")
-bonus_type = ExtResource("2_0615l")
-amount_added = 5
 relic_id = "ancient_bark"
 default_name = "Timeworn Bark"
-default_description = "Whenever you <term_lower:slot_card> a <term_lower:glyph> with %s <term_lower:aspect>, gain %d %s."
+default_description = "In %s, gains of <term_lower:bonus>s which are part of the <term_lower:stage_goal> is increased by %d%%."
 flavor_text = "The memory of a giant, felled to make room for new life."
 icon = ExtResource("3_40ysb")
 default_starting_state = 1

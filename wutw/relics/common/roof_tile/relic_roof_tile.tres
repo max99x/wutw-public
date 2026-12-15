@@ -7,12 +7,10 @@
 
 [resource]
 script = ExtResource("3_4mgif")
-min_upgrades = 3
 relic_id = "roof_tile"
 default_name = "Roof Tile"
-default_description = "If you activate at least %d <term_lower:spot_upgrade>s in each <term_lower:spot> during a <term_lower:foray>, add one more <term_lower:glyph> choice when selecting a reward."
-flavor_text = "A roof only holds when there are enough tiles."
+default_description = "In %s, lose %d%% less <term:inspiration>."
+flavor_text = "Take a moment to appreciate having a roof above your head."
 icon = ExtResource("2_rwfqa")
-default_starting_state = 1
 term_categories = Array[ExtResource("4_jb7ia")]([ExtResource("5_4mgif")])
 metadata/_custom_type_script = "uid://cocdm5ulvrs8m"

@@ -96,6 +96,7 @@ func _get_damage_estimate() -> float:
 			if map_object is Settlement:
 				var num_lacks := (map_object as Settlement).get_unsatisfied_lacks().size()
 				damage_estimate += run.get_var(RunVars.Var.INSPIRATION_LOSS_PER_LACK) * num_lacks
+	damage_estimate = roundi(damage_estimate * run.get_var(RunVars.Var.INSPIRATION_LOSS_PERCENT) / 100.0)
 	return damage_estimate
 
 func _make_tooltip_text() -> String:

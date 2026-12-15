@@ -2,50 +2,30 @@
 class_name Relic_SpringRune
 extends Relic
 
-@export var aspect: AspectType
-
-@export var num_to_trigger: int = 2
-@export var heal_amount: int = 10
-
-var _activations_left_to_trigger: int
+@export var required_season: SeasonManager.SeasonType = SeasonManager.SeasonType.SPRING
+@export var hand_size_increase: int = 2
 
 func on_added(run: Run, apply_modifiers: bool) -> void:
 	super.on_added(run, apply_modifiers)
-	_run.signals.aspect_slot_filled.connect(_on_slot_filled)
-	_activations_left_to_trigger = num_to_trigger
+	_run.signals.season_changed.connect(_on_season_changed)
+	_on_season_changed()
 
 func on_removed() -> void:
-	_run.signals.aspect_slot_filled.disconnect(_on_slot_filled)
+	_run.signals.season_changed.disconnect(_on_season_changed)
 	super.on_removed()
 
-func get_current_counter() -> int:
-	return num_to_trigger - _activations_left_to_trigger
-
-func get_max_counter() -> int:
-	return num_to_trigger
-
-func save_data() -> Dictionary:
-	var result := super.save_data()
-	result['counter'] = _activations_left_to_trigger
-	return result
-
-func load_data(encoded_data: Dictionary) -> void:
-	super.load_data(encoded_data)
-	_activations_left_to_trigger = encoded_data.get('counter', num_to_trigger)
-
-func _on_slot_filled(aspect_slot: AspectSlot) -> void:
-	if aspect_slot.aspect_type == aspect:
-		_activations_left_to_trigger -= 1
-		if _activations_left_to_trigger == 0:
-			_activations_left_to_trigger = num_to_trigger
-			_run.run_or_queue_action(func() -> void:
-				triggered.emit()
-				_run.modify_inspiration(heal_amount, Run.InspirationChangeReason.RELIC)
-				await _brief_wait()
-			)
+func _on_season_changed() -> void:
+	if required_season == _run.get_run_data().current_season:
+		_state = State.ACTIVE
+		_run.run_or_queue_action(func() -> void:
+			triggered.emit()
+			_run.get_vars().add_modifier(RunVars.Var.HAND_SIZE, hand_size_increase, _get_modifier_tag())
+			await _brief_wait()
+		)
 	else:
-		_activations_left_to_trigger = num_to_trigger
-	counter_changed.emit()
+		_run.get_vars().remove_modifier(_get_modifier_tag())
+		_state = State.PASSIVE
 
 func get_description() -> String:
-	return tr(default_description) % [num_to_trigger, heal_amount]
+	return tr(default_description) % [
+		SeasonManager.get_season_name(required_season).to_lower(), hand_size_increase]

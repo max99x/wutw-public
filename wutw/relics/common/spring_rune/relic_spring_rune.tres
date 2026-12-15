@@ -1,6 +1,5 @@
 [gd_resource type="Resource" script_class="Relic_SpringRune" format=3 uid="uid://s2g1kejry2yr"]
 
-[ext_resource type="Resource" uid="uid://13wana4nb67" path="res://aspects/types/life/aspect_life.tres" id="1_41v1y"]
 [ext_resource type="Texture2D" uid="uid://bej0vidvlonvg" path="res://relics/common/spring_rune/spring_rune.png" id="1_w4qy5"]
 [ext_resource type="Script" uid="uid://d02gvn2i7irt" path="res://relics/common/spring_rune/relic_spring_rune.gd" id="2_ryqu0"]
 [ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="3_ryqu0"]
@@ -8,13 +7,10 @@
 
 [resource]
 script = ExtResource("2_ryqu0")
-aspect = ExtResource("1_41v1y")
-heal_amount = 5
 relic_id = "spring_rune"
 default_name = "Spring Rune"
-default_description = "Whenever you <term_lower:fill> %d <term:aspect.life> <term_lower:aspect_slot>s in a row, restore %d <term:inspiration>."
+default_description = "In %s, increase <term_lower:hand_size> by %d."
 flavor_text = "Glows when life blooms across the lands."
 icon = ExtResource("1_w4qy5")
-default_starting_state = 1
 term_categories = Array[ExtResource("3_ryqu0")]([ExtResource("5_xiwra")])
 metadata/_custom_type_script = "uid://cocdm5ulvrs8m"
