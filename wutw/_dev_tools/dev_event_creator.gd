@@ -14,6 +14,7 @@ var _reset_tool := _reset
 @export var probability: Event_Stage.Probability = Event_Stage.Probability.NORMAL
 @export var repeatability: Event_Stage.Repeatability = Event_Stage.Repeatability.ONCE_PER_RUN
 @export var requirement: String
+@export_flags('Summer', 'Autumn', 'Winter', 'Spring') var season_filter := 0b1111
 
 @export_group('Content')
 @export var event_name: String
@@ -77,6 +78,7 @@ func _reset() -> void:
 	background = null
 	background_credit = null
 	requirement = ''
+	season_filter = 0b1111
 	main_text = ''
 	choice1 = ''
 	choice1_requirement = ''
@@ -131,6 +133,8 @@ func _create_preview() -> Event:
 	if requirement:
 		event.requirement = EventRequirementParser.parse(requirement)
 		assert(event.requirement)
+
+	event.season_filter = season_filter
 
 	var step := EventStep.new()
 	event.steps.append(step)

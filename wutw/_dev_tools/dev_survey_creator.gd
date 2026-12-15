@@ -10,6 +10,7 @@ var _reset_tool := _reset
 @export var biome_types: Array[MapBiomes.Biome]
 @export var spot_types: Array[SpotType]
 @export var requirement: String
+@export_flags('Summer', 'Autumn', 'Winter', 'Spring') var season_filter := 0b1111
 
 @export_group('Content')
 @export var title: String
@@ -65,6 +66,7 @@ func _reset() -> void:
 	background = null
 	background_credit = null
 	requirement = ''
+	season_filter = 0b1111
 	main_text = ''
 	choice1 = ''
 	choice1_requirement = ''
@@ -111,6 +113,8 @@ func _create_preview() -> SurveyEpisode:
 		result.requirement = EventRequirementParser.parse(requirement)
 		assert(result.requirement, 'Failed to parse requirement: ' + requirement)
 
+	result.season_filter = season_filter
+
 	assert(main_text, 'Missing main text')
 	result.text = main_text
 
@@ -145,6 +149,7 @@ func _create_choice(debug_index: int, text: String, c_requirement: String, c_asp
 func _parse_aspects(aspects_string: String) -> Array[AspectType]:
 	var result: Array[AspectType]
 	for aspect_type_id in aspects_string.to_lower().split(','):
+		aspect_type_id = aspect_type_id.strip_edges()
 		if aspect_type_id == 'universal':
 			result.append(null)
 			continue
