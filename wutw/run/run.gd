@@ -479,6 +479,8 @@ func _resume_from_data(resumed_data: RunData) -> void:
 	var starting_state := _data.state
 	_data.state = RunData.State.INITIAL
 
+	get_map().get_season_manager().instant_transition(self)
+
 	_show_loading()
 	await _generate_map()
 
