@@ -27,6 +27,9 @@ const BIOME_AMBIENTS: Dictionary[MapBiomes.Biome, int] = {  # Ak Event IDs
 	MapBiomes.Biome.FOREST: AK.EVENTS.AMB_ZONE_FOREST_LOOP,
 	MapBiomes.Biome.SEASHORE: AK.EVENTS.AMB_ZONE_SEASHORE_BASE_LOOP,
 }
+const WEATHER_AMBIENTS: Dictionary[SeasonManager.SeasonType, int] = {  # Ak Event IDs
+	SeasonManager.SeasonType.AUTUMN: AK.EVENTS.AMB_RAIN_LOOP,
+}
 const MAP_AMBIENT_RADIUS_INNER := 20
 const MAP_AMBIENT_RADIUS_OUTER := 60
 const MAP_AMBIENT_SAMPLE_RADIUS := 50
@@ -99,8 +102,9 @@ var is_in_audio_settings: bool = false:
 
 var active_menus: Array[Node]
 
-# Ambient stuff
 var _audio_stubbed_out := false
+
+# Ambient stuff
 var _listener: AkListener3D
 var _ambient_curve: Curve
 var _ambient_timer: Timer
@@ -110,6 +114,7 @@ var _biome_emitters: Dictionary[MapBiomes.Biome, Node]
 var _ambient_tracker: MapAmbianceTracker
 var _sprite_emitters: Dictionary[WwiseEvent, Node]
 var _sprite_locations: Dictionary[WwiseEvent, Array]  # Array[Vector2]
+var _weather_emitter: Node
 var _debug_biome_markers: Array[ColorRect]
 var _debug_sprite_markers: Array[ColorRect]
 # Hub
@@ -330,6 +335,9 @@ func _start_map_ambient() -> void:
 		_ambient_playing_ids[emitter] = Wwise.post_event_id(BIOME_AMBIENTS[biome], emitter)
 		_biome_emitters[biome] = emitter
 
+	_update_weather_ambient()
+	Utils.get_active_run().signals.season_changed.connect(_update_weather_ambient)
+
 	_ambient_timer = Timer.new()
 	_ambient_timer.autostart = true
 	_ambient_timer.ignore_time_scale = true
@@ -386,6 +394,20 @@ func _stop_map_ambient() -> void:
 			marker.queue_free()
 		_debug_biome_markers.clear()
 		_debug_sprite_markers.clear()
+
+func _update_weather_ambient() -> void:
+	if _weather_emitter:
+		Wwise.stop_event(_ambient_playing_ids[_weather_emitter], 500, AkUtils.AK_CURVE_LINEAR)
+		Wwise.unregister_game_obj(_weather_emitter)
+		_weather_emitter.queue_free()
+		_weather_emitter = null
+
+	var current_season := Utils.get_active_run().get_run_data().current_season
+	var weather_ambient := WEATHER_AMBIENTS.get(current_season, 0) as int
+	if weather_ambient:
+		_weather_emitter = Node.new()
+		Wwise.register_game_obj(_weather_emitter, 'weather_emitter')
+		_ambient_playing_ids[_weather_emitter] = Wwise.post_event_id(weather_ambient, _weather_emitter)
 
 func _tick_map_ambient() -> void:
 	_ambient_tracker.update(map.get_camera_location())
