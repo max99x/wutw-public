@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Relic_SlitGoggles" format=3 uid="uid://bwhi02irjjlkv"]
+
+[ext_resource type="Script" uid="uid://dcl3i411kev47" path="res://relics/common/slit_goggles/relic_slit_goggles.gd" id="1_5d1sk"]
+[ext_resource type="Texture2D" uid="uid://dcfa7dhionp08" path="res://relics/common/slit_goggles/slit_goggles.png" id="1_lf6rr"]
+[ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="2_lf6rr"]
+[ext_resource type="Resource" uid="uid://5q63svcbmx37" path="res://glossary/categories/termcategory_relic.tres" id="3_fiyct"]
+
+[resource]
+script = ExtResource("1_5d1sk")
+relic_id = "slit_goggles"
+default_name = "Slit Goggles"
+default_description = "The first time you <term_lower:cast_card> <term:card_ability.divine> in a <term_lower:foray>, <term_lower:pacify> a random <term_lower:haunting>."
+flavor_text = "Always keep protective gear on hand."
+icon = ExtResource("1_lf6rr")
+term_categories = Array[ExtResource("2_lf6rr")]([ExtResource("3_fiyct")])
+metadata/_custom_type_script = "uid://dcl3i411kev47"

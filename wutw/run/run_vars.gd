@@ -70,6 +70,7 @@ enum Var {
 	EXTRA_HAUNTING_SLOTS,
 	SUPPORT_ENABLED,
 	EXTRA_SPOTS,
+	EXTRA_SURVEY_EPISODES,
 }
 
 const DEFAULTS: Dictionary[Var, int] = {
@@ -133,6 +134,7 @@ const DEFAULTS: Dictionary[Var, int] = {
 	Var.EXTRA_HAUNTING_SLOTS: 0,
 	Var.SUPPORT_ENABLED: 1,
 	Var.EXTRA_SPOTS: 0,
+	Var.EXTRA_SURVEY_EPISODES: 0,
 }
 
 var _base_values: Dictionary[Var, int] = DEFAULTS.duplicate()

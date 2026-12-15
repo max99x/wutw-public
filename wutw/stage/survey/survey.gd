@@ -88,7 +88,9 @@ func _ready() -> void:
 	_available_episodes = SurveyEpisode.choose_episodes(run, map_location)
 	if not Utils.ensure(not _available_episodes.is_empty()):
 		_available_episodes = {SurveyEpisode.get_all_episodes().values()[0]: 1}
-	_max_episodes = run.scaling.survey_episode_count_base + Skill.get_skill_var(Skill.Var.SURVEY_EXTRA_EPISODES)
+	_max_episodes = (run.scaling.survey_episode_count_base
+				   + Skill.get_skill_var(Skill.Var.SURVEY_EXTRA_EPISODES)
+				   + run.get_var(RunVars.Var.EXTRA_SURVEY_EPISODES))
 	_max_episodes = mini(_max_episodes, _available_episodes.size())
 
 	# Start the first episode.

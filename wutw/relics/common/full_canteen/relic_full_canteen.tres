@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Relic" format=3 uid="uid://0d0jvqsweqdy"]
+
+[ext_resource type="Script" uid="uid://cocdm5ulvrs8m" path="res://relics/relic.gd" id="1_7ehi3"]
+[ext_resource type="Texture2D" uid="uid://k1mp5deeysv8" path="res://relics/common/full_canteen/full_canteen.png" id="1_854ht"]
+[ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="2_854ht"]
+[ext_resource type="Resource" uid="uid://5q63svcbmx37" path="res://glossary/categories/termcategory_relic.tres" id="3_i7tf8"]
+
+[resource]
+script = ExtResource("1_7ehi3")
+relic_id = "full_canteen"
+default_name = "Full Canteen"
+default_description = "Add 1 extra <term_lower:encounter> to each <term_lower:survey>."
+flavor_text = "Indispensible on a long journey."
+icon = ExtResource("1_854ht")
+var_modifiers = Dictionary[int, int]({
+61: 1
+})
+term_categories = Array[ExtResource("2_854ht")]([ExtResource("3_i7tf8")])
+metadata/_custom_type_script = "uid://cocdm5ulvrs8m"

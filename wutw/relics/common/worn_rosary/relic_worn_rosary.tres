@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Relic_WornRosary" format=3 uid="uid://bhjykmaygcc32"]
+
+[ext_resource type="Script" uid="uid://cvv11pp7qr2j6" path="res://relics/common/worn_rosary/relic_worn_rosary.gd" id="1_0yxxq"]
+[ext_resource type="Texture2D" uid="uid://bxhv45p6g54r3" path="res://relics/common/worn_rosary/worn_rosary.png" id="1_t3s32"]
+[ext_resource type="Resource" uid="uid://dgd4xg64jr3k0" path="res://aspects/types/spirit/aspect_spirit.tres" id="2_c35dn"]
+[ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="2_dss1r"]
+[ext_resource type="Resource" uid="uid://5q63svcbmx37" path="res://glossary/categories/termcategory_relic.tres" id="3_t3s32"]
+
+[resource]
+script = ExtResource("1_0yxxq")
+related_aspect = ExtResource("2_c35dn")
+relic_id = "worn_rosary"
+default_name = "Worn Rosary"
+default_description = "If you have no <term_lower:glyph> with a %s <term:aspect> in <term_lower:hand> at the start of a <term_lower:turn>, <term_lower:draw> one if available."
+flavor_text = "The beads are smoothed by decades of handling."
+icon = ExtResource("1_t3s32")
+default_starting_state = 1
+term_categories = Array[ExtResource("2_dss1r")]([ExtResource("3_t3s32")])
+metadata/_custom_type_script = "uid://cvv11pp7qr2j6"
