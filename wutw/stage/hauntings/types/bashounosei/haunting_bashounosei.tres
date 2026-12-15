@@ -39,6 +39,7 @@ image_credit = ExtResource("5_by3uq")
 image_small_realistic = ExtResource("6_6d1im")
 image_realistic_credit = ExtResource("6_4u3yx")
 spot_type = ExtResource("8_r51qq")
+season_filter = 11
 base_aspect_types = Array[ExtResource("1_ujxa7")]([ExtResource("2_by3uq")])
 extra_aspect_type = ExtResource("2_by3uq")
 scaling_bonus_type = ExtResource("9_j8d07")

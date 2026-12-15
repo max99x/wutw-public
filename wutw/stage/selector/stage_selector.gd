@@ -264,7 +264,8 @@ func _process_foray(map_location: Vector2) -> void:
 	# Predict hauntings.
 	Utils.clear_node(%HauntingsList, 1)
 	var hauntigs_roll_result := HauntingType.choose_spot_hauntings(
-		unsorted_spot_types, events_rng, run.get_run_data().haunting_leftover_roll)
+		unsorted_spot_types, events_rng,
+		run.get_run_data().haunting_leftover_roll, run.get_run_data().current_season)
 	for haunting_type in hauntigs_roll_result.hauntings:
 		if haunting_type:
 			var entry := HAUNTING_LIST_ENTRY_SCENE.instantiate_loaded_scene() as HauntingListEntry

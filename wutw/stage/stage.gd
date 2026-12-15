@@ -385,7 +385,8 @@ func _setup_foray() -> void:
 	Utils.clear_node(%SpotsList)
 	var added_types: Array[SpotType]
 	var hauntings_roll_result := HauntingType.choose_spot_hauntings(
-		settlement.state.spot_types, run.get_events_random(), run.get_run_data().haunting_leftover_roll)
+		settlement.state.spot_types, run.get_events_random(),
+		run.get_run_data().haunting_leftover_roll, run.get_run_data().current_season)
 	for spot_type in settlement.state.spot_types:
 		var container := HBoxContainer.new()
 		container.size_flags_horizontal = Control.SIZE_SHRINK_CENTER | Control.SIZE_EXPAND

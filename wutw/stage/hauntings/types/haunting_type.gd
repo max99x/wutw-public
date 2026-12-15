@@ -22,6 +22,7 @@ enum SettlementAttachMode { NONE, GLOBAL, SETTLEMENT }
 @export var image_realistic_credit: ArtPiece
 @export_category('Gameplay')
 @export var spot_type: SpotType
+@export_flags('Summer', 'Autumn', 'Winter', 'Spring') var season_filter := 0b1111
 @export var base_aspect_types: Array[AspectType]
 @export var extra_aspect_type: AspectType
 @export var scaling_bonus_type: BonusType
@@ -62,7 +63,7 @@ static func get_base_haunt_probability(run: Run) -> float:
 	base_probability += (float(total_bonuses) / run.scaling.haunting_bonus_per_extra_chance) / 100.0
 	return base_probability
 
-static func choose_spot_hauntings(spot_types: Array[SpotType], rng: RandomState, leftover_roll: float) -> HauntingsRollResult:
+static func choose_spot_hauntings(spot_types: Array[SpotType], rng: RandomState, leftover_roll: float, season: SeasonManager.SeasonType) -> HauntingsRollResult:
 	var result := HauntingsRollResult.new()
 	if not Utils.are_hauntings_unlocked():
 		for _i in spot_types:
@@ -79,15 +80,20 @@ static func choose_spot_hauntings(spot_types: Array[SpotType], rng: RandomState,
 			base_probability * (1.0 + run.scaling.haunting_variance))
 		haunting_roll *= run.get_var(RunVars.Var.HAUNTING_CHANCE_PERCENT) / 100.0
 
+
 		# Accumulate and choose haunting if at cutoff.
 		cumulative_roll += haunting_roll
 		if cumulative_roll >= 1.0:
 			var options: Dictionary[HauntingType, float]
 			var universal_hauntings := HauntingType.get_haunting_types_by_spot_type(null)
 			for haunting_type in universal_hauntings:
+				if (2 ** season) & haunting_type.season_filter == 0:
+					continue
 				options[haunting_type] = (run.scaling.haunting_standalone_probability) / universal_hauntings.size()
 			var specific_hauntings := HauntingType.get_haunting_types_by_spot_type(target_spot_type)
 			for haunting_type in specific_hauntings:
+				if (2 ** season) & haunting_type.season_filter == 0:
+					continue
 				options[haunting_type] = (1.0 - run.scaling.haunting_standalone_probability) / specific_hauntings.size()
 			for banned in GlobalSaveGame.get_banned_hauntings():
 				options.erase(banned)
