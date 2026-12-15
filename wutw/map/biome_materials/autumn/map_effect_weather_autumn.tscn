@@ -37,6 +37,7 @@ metadata/_custom_type_script = "uid://dan0184p63jos"
 [node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=284414092]
 unique_name_in_owner = true
 process_mode = 3
+self_modulate = Color(1, 1, 1, 0.70980394)
 z_index = 1
 texture_filter = 6
 material = SubResource("CanvasItemMaterial_uxpbt")
