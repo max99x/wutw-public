@@ -1,0 +1,97 @@
+[gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://b56ibi6w326p3"]
+
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_hpu62"]
+[ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_k1mdq"]
+[ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_a25p4"]
+[ext_resource type="Resource" uid="uid://begvnkwoyu3nf" path="res://aspects/types/craft/aspect_craft.tres" id="4_0phkd"]
+[ext_resource type="Resource" uid="uid://dgd4xg64jr3k0" path="res://aspects/types/spirit/aspect_spirit.tres" id="5_olye0"]
+[ext_resource type="Script" uid="uid://doingr4y56xed" path="res://events/system/outcomes/remove_card/event_outcome_remove_card.gd" id="6_wllx7"]
+[ext_resource type="Script" uid="uid://gu7gcielbwdr" path="res://events/system/outcomes/choose_card/event_outcome_choose_card.gd" id="7_m2iik"]
+[ext_resource type="Script" uid="uid://gay6daqawghm" path="res://cards/card_type.gd" id="8_7gcqa"]
+[ext_resource type="Resource" uid="uid://bvf0fdy10l400" path="res://bonuses/types/bonus_productivity.tres" id="9_hhnhx"]
+[ext_resource type="Script" uid="uid://dkas1jvkeluf4" path="res://events/system/outcomes/bonus/event_outcome_bonus.gd" id="10_gqtxk"]
+[ext_resource type="Resource" uid="uid://cer6b18uutqkb" path="res://cards/tier6/card_refuse.tres" id="11_1vr3h"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="12_j3iig"]
+[ext_resource type="Script" uid="uid://xa1k8k6o7j78" path="res://stage/survey/survey_episode.gd" id="13_by0n4"]
+[ext_resource type="Script" uid="uid://dwtqh0ebqpsk3" path="res://stage/spots/spot_type.gd" id="14_3jhlq"]
+[ext_resource type="Resource" uid="uid://cmbyg0gub8sum" path="res://stage/spots/river/spot_river.tres" id="15_puqb7"]
+
+[sub_resource type="Resource" id="Resource_kcpb3"]
+script = ExtResource("1_hpu62")
+_texture_path = "res://stage/survey/episodes/episode_repurposed_shrine.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ye0jo"]
+script = ExtResource("6_wllx7")
+aspect = ExtResource("5_olye0")
+metadata/_custom_type_script = "uid://doingr4y56xed"
+
+[sub_resource type="Resource" id="Resource_trj1l"]
+script = ExtResource("2_k1mdq")
+label = "Make the sled."
+aspects = Array[ExtResource("3_a25p4")]([ExtResource("4_0phkd")])
+aspects_per_phase = Array[ExtResource("3_a25p4")]([null])
+outcome = SubResource("Resource_ye0jo")
+outcome_text = "The scouts are unhappy, but they obey their leader.
+
+The shrine is swiftly broken down into planks and reassembled into a sled.
+
+Despite their talk of ill omens, spiritual vengeance fails to come down, and the journey continues uneventfully."
+
+[sub_resource type="Resource" id="Resource_bjrl3"]
+script = ExtResource("7_m2iik")
+aspect = ExtResource("5_olye0")
+metadata/_custom_type_script = "uid://gu7gcielbwdr"
+
+[sub_resource type="Resource" id="Resource_23g6c"]
+script = ExtResource("2_k1mdq")
+label = "Leave an offering."
+aspects = Array[ExtResource("3_a25p4")]([ExtResource("5_olye0")])
+aspects_per_phase = Array[ExtResource("3_a25p4")]([null])
+outcome = SubResource("Resource_bjrl3")
+outcome_text = "All the scouts object to their leader's plan, and instead leave a cup of sake as an offering.
+
+They are convinced that the spirits' favor is bound to be worth more than an extra sled."
+
+[sub_resource type="Resource" id="Resource_4v6td"]
+script = ExtResource("10_gqtxk")
+bonus_type = ExtResource("9_hhnhx")
+amount = -10
+extra_per_phase = -10
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_ixw7l"]
+script = ExtResource("2_k1mdq")
+label = "Use alternative materials."
+aspects = Array[ExtResource("3_a25p4")]([ExtResource("4_0phkd")])
+aspects_per_phase = Array[ExtResource("3_a25p4")]([null])
+outcome = SubResource("Resource_4v6td")
+outcome_text = "Seeing that there's no dissuading the leader from his idea of making another sled, the scouts offer to find alternative materials instead of destroying the shrine.
+
+They spend the rest of the day chopping down branches and shaping them into planks. The shrine is saved, but valuable time is lost."
+
+[sub_resource type="Resource" id="Resource_a6ufw"]
+script = ExtResource("12_j3iig")
+card_type = ExtResource("11_1vr3h")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_ycelp"]
+script = ExtResource("2_k1mdq")
+label = "Leave it undisturbed."
+aspects = Array[ExtResource("3_a25p4")]([null])
+aspects_per_phase = Array[ExtResource("3_a25p4")]([null])
+outcome = SubResource("Resource_a6ufw")
+outcome_text = "The scouts manage to convince their leader to leave the shrine alone, but he's clearly unhappy about their disobedience."
+
+[resource]
+script = ExtResource("13_by0n4")
+episode_id = "repurposed_shrine"
+title = "A Repurposed Shrine"
+biome_types = Array[int]([5, 6])
+spot_types = Array[ExtResource("14_3jhlq")]([ExtResource("15_puqb7")])
+season_filter = 4
+text = "The scouts pass by a tiny old shrine on the bank of a stream, its paint still crimson under layers of snow.
+
+The leader of the group wants to break it down to make another sled for carrying supplies, but the rest of the scouts are aghast at the idea."
+background_image = SubResource("Resource_kcpb3")
+choices = Array[ExtResource("2_k1mdq")]([SubResource("Resource_trj1l"), SubResource("Resource_23g6c"), SubResource("Resource_ixw7l"), SubResource("Resource_ycelp")])

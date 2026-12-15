@@ -1,0 +1,95 @@
+[gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://brnt0uoubk4g5"]
+
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_fjvwu"]
+[ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_4d0oe"]
+[ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_rf3mp"]
+[ext_resource type="Resource" uid="uid://dgd4xg64jr3k0" path="res://aspects/types/spirit/aspect_spirit.tres" id="4_6n78y"]
+[ext_resource type="Script" uid="uid://c23hf0l6630h1" path="res://events/system/outcomes/inspiration/event_outcome_inspiration.gd" id="5_lo5uv"]
+[ext_resource type="Resource" uid="uid://bvftq8aivni7l" path="res://aspects/types/stability/aspect_stability.tres" id="6_xwm2d"]
+[ext_resource type="Script" uid="uid://dadces6knf8fj" path="res://events/system/outcomes/run_var/event_outcome_run_var.gd" id="7_erwnx"]
+[ext_resource type="Resource" uid="uid://begvnkwoyu3nf" path="res://aspects/types/craft/aspect_craft.tres" id="8_ia3q1"]
+[ext_resource type="Resource" uid="uid://c5xo0cfu3q6c0" path="res://cards/tier6/card_frozen.tres" id="9_h1a86"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="10_36omm"]
+[ext_resource type="Script" uid="uid://xa1k8k6o7j78" path="res://stage/survey/survey_episode.gd" id="11_2kydv"]
+[ext_resource type="Script" uid="uid://dwtqh0ebqpsk3" path="res://stage/spots/spot_type.gd" id="12_d1gva"]
+[ext_resource type="Resource" uid="uid://cmbyg0gub8sum" path="res://stage/spots/river/spot_river.tres" id="13_e2vm5"]
+
+[sub_resource type="Resource" id="Resource_08dhh"]
+script = ExtResource("1_fjvwu")
+_texture_path = "res://stage/survey/episodes/episode_frozen_river.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_c6o5w"]
+script = ExtResource("5_lo5uv")
+delta = -3
+metadata/_custom_type_script = "uid://c23hf0l6630h1"
+
+[sub_resource type="Resource" id="Resource_cc1q6"]
+script = ExtResource("2_4d0oe")
+label = "Cross the ice."
+aspects = Array[ExtResource("3_rf3mp")]([ExtResource("4_6n78y")])
+aspects_per_phase = Array[ExtResource("3_rf3mp")]([null])
+outcome = SubResource("Resource_c6o5w")
+outcome_text = "The scouts decide to take their chances and walk across the ice.
+
+They eventually make it across, but the winds slide them back up the river, resulting in the team being scattered all along the bank."
+
+[sub_resource type="Resource" id="Resource_dre5m"]
+script = ExtResource("7_erwnx")
+run_var = 6
+delta = 1
+preview_description = "Gain 1 maximum <term:inspiration>"
+outcome_description = "Gained 1 maximum <term:inspiration>."
+metadata/_custom_type_script = "uid://dadces6knf8fj"
+
+[sub_resource type="Resource" id="Resource_h7vqp"]
+script = ExtResource("2_4d0oe")
+label = "Set up camp here."
+aspects = Array[ExtResource("3_rf3mp")]([ExtResource("6_xwm2d")])
+aspects_per_phase = Array[ExtResource("3_rf3mp")]([null])
+outcome = SubResource("Resource_dre5m")
+outcome_text = "The scouts huddle together and manage to get a small fire going.
+
+It's barely enough warmth to keep away frostbite, but it proves sufficient to survive the blizzard."
+
+[sub_resource type="Resource" id="Resource_dm4x8"]
+script = ExtResource("7_erwnx")
+run_var = 6
+delta = 2
+preview_description = "Gain 2 maximum <term:inspiration>"
+outcome_description = "Gained 2 maximum <term:inspiration>."
+metadata/_custom_type_script = "uid://dadces6knf8fj"
+
+[sub_resource type="Resource" id="Resource_1vipy"]
+script = ExtResource("2_4d0oe")
+label = "Make a shelter out of snow."
+aspects = Array[ExtResource("3_rf3mp")]([ExtResource("8_ia3q1")])
+aspects_per_phase = Array[ExtResource("3_rf3mp")]([null])
+outcome = SubResource("Resource_dm4x8")
+outcome_text = "The scouts find a large snowdrift, pile even more snow onto it, and dig a hollow to hide from the wind.
+
+It's a temporary solution, but it's surprisingly cozy, and more than enough to survive the blizzard."
+
+[sub_resource type="Resource" id="Resource_qfsgo"]
+script = ExtResource("10_36omm")
+card_type = ExtResource("9_h1a86")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_5gs0s"]
+script = ExtResource("2_4d0oe")
+label = "Continue to the bridge."
+aspects = Array[ExtResource("3_rf3mp")]([null])
+outcome = SubResource("Resource_qfsgo")
+outcome_text = "The scouts keep walking against the wind, but by the time they reach the bridge, their toes are showing clear signs of frostbite."
+
+[resource]
+script = ExtResource("11_2kydv")
+episode_id = "frozen_river"
+title = "The Frozen River"
+spot_types = Array[ExtResource("12_d1gva")]([ExtResource("13_e2vm5")])
+season_filter = 4
+text = "The scouts are walking along the bank of a frozen river when a blizzard hits, biting at their limbs and slowing their progress to a crawl.
+
+On the other bank is a copse of trees, enough to provide a bit of shelter from the freezing winds. The explorers could try crossing the ice, or keep going in hope of reaching the ancient bridge visible on the horizon."
+background_image = SubResource("Resource_08dhh")
+choices = Array[ExtResource("2_4d0oe")]([SubResource("Resource_cc1q6"), SubResource("Resource_h7vqp"), SubResource("Resource_1vipy"), SubResource("Resource_5gs0s")])

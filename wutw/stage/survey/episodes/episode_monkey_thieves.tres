@@ -1,0 +1,88 @@
+[gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://cu5wte1uc2e2m"]
+
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_kel6k"]
+[ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_7tvxv"]
+[ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_sr8na"]
+[ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="4_0li42"]
+[ext_resource type="Script" uid="uid://c23hf0l6630h1" path="res://events/system/outcomes/inspiration/event_outcome_inspiration.gd" id="5_sjqsf"]
+[ext_resource type="Resource" uid="uid://bs3kd38ehlkw" path="res://aspects/types/illumination/aspect_illumination.tres" id="6_1vvnf"]
+[ext_resource type="Resource" uid="uid://c66puv2koldp1" path="res://bonuses/types/bonus_food.tres" id="7_0v606"]
+[ext_resource type="Script" uid="uid://dkas1jvkeluf4" path="res://events/system/outcomes/bonus/event_outcome_bonus.gd" id="8_o71uf"]
+[ext_resource type="Resource" uid="uid://ddp3f5lll121p" path="res://aspects/types/connection/aspect_connection.tres" id="9_erxr2"]
+[ext_resource type="Script" uid="uid://foju0o4i75rv" path="res://events/system/outcomes/choose_remove_card/event_outcome_choose_remove_card.gd" id="10_468b0"]
+[ext_resource type="Script" uid="uid://xa1k8k6o7j78" path="res://stage/survey/survey_episode.gd" id="11_a563l"]
+[ext_resource type="Script" uid="uid://dwtqh0ebqpsk3" path="res://stage/spots/spot_type.gd" id="12_qjdae"]
+
+[sub_resource type="Resource" id="Resource_2t0k8"]
+script = ExtResource("1_kel6k")
+_texture_path = "res://stage/survey/episodes/episode_monkey_thieves.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bgisj"]
+script = ExtResource("5_sjqsf")
+delta = -2
+metadata/_custom_type_script = "uid://c23hf0l6630h1"
+
+[sub_resource type="Resource" id="Resource_dxej0"]
+script = ExtResource("2_7tvxv")
+label = "Take the supplies by force."
+aspects = Array[ExtResource("3_sr8na")]([ExtResource("4_0li42")])
+aspects_per_phase = Array[ExtResource("3_sr8na")]([null])
+outcome = SubResource("Resource_bgisj")
+outcome_text = "The scouts scramble up the tree towards the hollow, intent on taking back their stolen goods.
+
+Unfortunately, they are met with a shower of twigs and snowballs. After several failed attempts, they cut their losses and walk away."
+
+[sub_resource type="Resource" id="Resource_b7llu"]
+script = ExtResource("8_o71uf")
+bonus_type = ExtResource("7_0v606")
+amount = 10
+extra_per_phase = 10
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_unljh"]
+script = ExtResource("2_7tvxv")
+label = "Lure the monkeys away."
+aspects = Array[ExtResource("3_sr8na")]([ExtResource("6_1vvnf")])
+aspects_per_phase = Array[ExtResource("3_sr8na")]([null])
+outcome = SubResource("Resource_b7llu")
+outcome_text = "The team leaves one of the scouts not far from the tree, while the rest move away and set up a campfire. They scatter a handful of rice nearby and throw their most fragrant miso into a boiling pot.
+
+Soon, the monkeys, unable to restrain their curiosity, come down from the tree and approach the campfire, giving the waiting scout the opening she needs to climb up and retrieve the supplies."
+
+[sub_resource type="Resource" id="Resource_q837o"]
+script = ExtResource("10_468b0")
+metadata/_custom_type_script = "uid://foju0o4i75rv"
+
+[sub_resource type="Resource" id="Resource_4w8im"]
+script = ExtResource("2_7tvxv")
+label = "Trade for the supplies."
+aspects = Array[ExtResource("3_sr8na")]([ExtResource("9_erxr2")])
+aspects_per_phase = Array[ExtResource("3_sr8na")]([null])
+outcome = SubResource("Resource_q837o")
+outcome_text = "Recognizing the folly in facing the monkeys on their home turf, the scouts leave an offering of shiny pebbles and beads by the tree, hoping to trade for the stolen supplies.
+
+One monkey comes down, snatches away the offering, and retreats back up the branches.
+
+It seems this troop is yet unfamiliar with commerce."
+
+[sub_resource type="Resource" id="Resource_qgs6d"]
+script = ExtResource("2_7tvxv")
+label = "Leave the supplies."
+aspects = Array[ExtResource("3_sr8na")]([null, null])
+outcome_text = "The scouts are uneasy about climbing the bare, ice-slicked trunk and leave the supplies behind."
+
+[resource]
+script = ExtResource("11_a563l")
+episode_id = "monkey_thieves"
+title = "Monkey Thieves"
+biome_types = Array[int]([4, 6, 7, 9])
+season_filter = 4
+text = "The explorers wake up to find a good deal of their rations missing.
+
+Before their argument gets too heated, they notice their supplies stuffed into a hollow in a nearby tree.
+
+The hollow is surrounded by a troop of monkeys guarding their loot.
+"
+background_image = SubResource("Resource_2t0k8")
+choices = Array[ExtResource("2_7tvxv")]([SubResource("Resource_dxej0"), SubResource("Resource_unljh"), SubResource("Resource_4w8im"), SubResource("Resource_qgs6d")])

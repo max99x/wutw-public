@@ -1,0 +1,84 @@
+[gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://4s2wkvvwetqm"]
+
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_0kfms"]
+[ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_6xy7k"]
+[ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_x5wqn"]
+[ext_resource type="Resource" uid="uid://begvnkwoyu3nf" path="res://aspects/types/craft/aspect_craft.tres" id="4_s3tda"]
+[ext_resource type="Resource" uid="uid://lxwn4kblwgk5" path="res://cards/tier3/card_blaze.tres" id="5_yg1lh"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="6_oabjb"]
+[ext_resource type="Resource" uid="uid://13wana4nb67" path="res://aspects/types/life/aspect_life.tres" id="7_05xq6"]
+[ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="8_pnew1"]
+[ext_resource type="Resource" uid="uid://c5xo0cfu3q6c0" path="res://cards/tier6/card_frozen.tres" id="9_1503j"]
+[ext_resource type="Script" uid="uid://c23hf0l6630h1" path="res://events/system/outcomes/inspiration/event_outcome_inspiration.gd" id="10_f4xwj"]
+[ext_resource type="Script" uid="uid://xa1k8k6o7j78" path="res://stage/survey/survey_episode.gd" id="11_uswtb"]
+[ext_resource type="Script" uid="uid://dwtqh0ebqpsk3" path="res://stage/spots/spot_type.gd" id="12_iwmdp"]
+
+[sub_resource type="Resource" id="Resource_s4gys"]
+script = ExtResource("1_0kfms")
+_texture_path = "res://stage/survey/episodes/episode_damp_wood.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_7fgbd"]
+script = ExtResource("6_oabjb")
+card_type = ExtResource("5_yg1lh")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_icrk3"]
+script = ExtResource("2_6xy7k")
+label = "Carve sodden logs."
+aspects = Array[ExtResource("3_x5wqn")]([ExtResource("4_s3tda")])
+outcome = SubResource("Resource_7fgbd")
+outcome_text = "The scouts split sodden logs and shave thin strips of dry wood from the inside.
+
+Those are enough to start a fire, and once it gets going, it proves sufficient to dry out the remaining, waterlogged wood and get a blaze going."
+
+[sub_resource type="Resource" id="Resource_dskii"]
+script = ExtResource("2_6xy7k")
+label = "Find resin."
+aspects = Array[ExtResource("3_x5wqn")]([ExtResource("7_05xq6")])
+outcome = SubResource("Resource_7fgbd")
+outcome_text = "The scouts collect hardened resin from nearby trees and bushes.
+
+It takes a while to collect enough resin to start a fire, but once it gets going, they manage to dry out the waterlogged wood and get a blaze going."
+
+[sub_resource type="Resource" id="Resource_p0qck"]
+script = ExtResource("6_oabjb")
+card_type = ExtResource("9_1503j")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_wqinu"]
+script = ExtResource("2_6xy7k")
+label = "Burn clothes."
+aspects = Array[ExtResource("3_x5wqn")]([ExtResource("8_pnew1")])
+outcome = SubResource("Resource_p0qck")
+outcome_text = "Desperate, the scouts tear strips from their clothes and use them to start a fire.
+
+They are successful, but they pay for it the next day, when the wind bites into their newly-uncovered parts of their body."
+
+[sub_resource type="Resource" id="Resource_82brc"]
+script = ExtResource("10_f4xwj")
+delta = -3
+metadata/_custom_type_script = "uid://c23hf0l6630h1"
+
+[sub_resource type="Resource" id="Resource_sg43m"]
+script = ExtResource("2_6xy7k")
+label = "Wait for wood to dry."
+aspects = Array[ExtResource("3_x5wqn")]([null])
+outcome = SubResource("Resource_82brc")
+outcome_text = "The scouts decide to forego the fire tonight and wait for their kindling to dry.
+
+They spend the night shivering, but perhaps tomorrow they'll be more lucky."
+
+[resource]
+script = ExtResource("11_uswtb")
+episode_id = "damp_wood"
+title = "The Damp Wood"
+biome_types = Array[int]([4, 6, 5, 8])
+season_filter = 4
+text = "A sudden snowmelt has left the team's supplies waterlogged.
+
+They manage to save the food, but all their kindling is soggy, and so is all the wood they can find nearby.
+
+The scouts still need to find a way to light a fire."
+background_image = SubResource("Resource_s4gys")
+choices = Array[ExtResource("2_6xy7k")]([SubResource("Resource_icrk3"), SubResource("Resource_dskii"), SubResource("Resource_wqinu"), SubResource("Resource_sg43m")])

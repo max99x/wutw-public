@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://bkyd8b52cm2jd"]
+
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_alj52"]
+[ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_amvru"]
+[ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_vt7iq"]
+[ext_resource type="Resource" uid="uid://dgd4xg64jr3k0" path="res://aspects/types/spirit/aspect_spirit.tres" id="4_6l2ec"]
+[ext_resource type="Script" uid="uid://us3vhbuc1tdq" path="res://events/system/outcomes/all/event_outcome_all.gd" id="5_nwjtr"]
+[ext_resource type="Script" uid="uid://djcv8lbjfjg6e" path="res://events/system/outcomes/event_outcome.gd" id="6_o6bka"]
+[ext_resource type="Resource" uid="uid://b6mr077ab0rp7" path="res://cards/tier2/card_dare.tres" id="7_kdrcn"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="8_fglii"]
+[ext_resource type="Resource" uid="uid://cy2dl2p38ij23" path="res://bonuses/types/bonus_safety.tres" id="9_cp6v1"]
+[ext_resource type="Script" uid="uid://dkas1jvkeluf4" path="res://events/system/outcomes/bonus/event_outcome_bonus.gd" id="10_1kjfu"]
+[ext_resource type="Resource" uid="uid://bvftq8aivni7l" path="res://aspects/types/stability/aspect_stability.tres" id="11_4rwy7"]
+[ext_resource type="Script" uid="uid://gu7gcielbwdr" path="res://events/system/outcomes/choose_card/event_outcome_choose_card.gd" id="12_hjk63"]
+[ext_resource type="Script" uid="uid://gay6daqawghm" path="res://cards/card_type.gd" id="13_jfe38"]
+[ext_resource type="Resource" uid="uid://ddp3f5lll121p" path="res://aspects/types/connection/aspect_connection.tres" id="14_q1cub"]
+[ext_resource type="Script" uid="uid://doingr4y56xed" path="res://events/system/outcomes/remove_card/event_outcome_remove_card.gd" id="15_b7bcd"]
+[ext_resource type="Script" uid="uid://c23hf0l6630h1" path="res://events/system/outcomes/inspiration/event_outcome_inspiration.gd" id="16_p35do"]
+[ext_resource type="Script" uid="uid://xa1k8k6o7j78" path="res://stage/survey/survey_episode.gd" id="17_ndbwf"]
+[ext_resource type="Script" uid="uid://dwtqh0ebqpsk3" path="res://stage/spots/spot_type.gd" id="18_1dkvw"]
+[ext_resource type="Resource" uid="uid://cfuqwl06ioxwd" path="res://stage/spots/hill/spot_hill.tres" id="19_d2a5b"]
+[ext_resource type="Resource" uid="uid://bom6dwl3t2obc" path="res://stage/spots/cliff/spot_cliff.tres" id="20_2csc5"]
+
+[sub_resource type="Resource" id="Resource_rqed2"]
+script = ExtResource("1_alj52")
+_texture_path = "res://stage/survey/episodes/episode_snowy_peaks.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_0eiya"]
+script = ExtResource("8_fglii")
+card_type = ExtResource("7_kdrcn")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_d174p"]
+script = ExtResource("10_1kjfu")
+bonus_type = ExtResource("9_cp6v1")
+amount = -10
+extra_per_phase = -10
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_trtbi"]
+script = ExtResource("5_nwjtr")
+suboutcomes = Array[ExtResource("6_o6bka")]([SubResource("Resource_0eiya"), SubResource("Resource_d174p")])
+metadata/_custom_type_script = "uid://us3vhbuc1tdq"
+
+[sub_resource type="Resource" id="Resource_mg8t0"]
+script = ExtResource("2_amvru")
+label = "Sled down."
+aspects = Array[ExtResource("3_vt7iq")]([ExtResource("4_6l2ec")])
+aspects_per_phase = Array[ExtResource("3_vt7iq")]([null])
+outcome = SubResource("Resource_trtbi")
+outcome_text = "The scouts assemble sleds and mount them.
+
+In twos and threes they launch themselves down the slope, immediately gaining incredible speed.
+
+By the time everyone arrives at the foot of the slope, they've collected a wide variety of scrapes and bruises, but no one is seriously hurt, and they save a great deal of time."
+
+[sub_resource type="Resource" id="Resource_pakit"]
+script = ExtResource("12_hjk63")
+aspect = ExtResource("11_4rwy7")
+metadata/_custom_type_script = "uid://gu7gcielbwdr"
+
+[sub_resource type="Resource" id="Resource_6vvhe"]
+script = ExtResource("2_amvru")
+label = "Walk down slowly."
+aspects = Array[ExtResource("3_vt7iq")]([ExtResource("11_4rwy7")])
+aspects_per_phase = Array[ExtResource("3_vt7iq")]([null])
+outcome = SubResource("Resource_pakit")
+outcome_text = "The scouts lash extra bamboo strips around their boots and slowly, carefully walk through the deep snow.
+
+The descent takes all day, and they have to rest and refuel several times, but they get to the bottom safely."
+
+[sub_resource type="Resource" id="Resource_e7hfo"]
+script = ExtResource("15_b7bcd")
+aspect = ExtResource("14_q1cub")
+metadata/_custom_type_script = "uid://doingr4y56xed"
+
+[sub_resource type="Resource" id="Resource_5f6m6"]
+script = ExtResource("2_amvru")
+label = "Descend with a rope."
+aspects = Array[ExtResource("3_vt7iq")]([ExtResource("11_4rwy7"), ExtResource("11_4rwy7")])
+outcome = SubResource("Resource_e7hfo")
+outcome_text = "The explorers tie a rope around the frozen shrubbery at the top of the slope and walk down holding onto it, then repeat this again and again with more rope.
+
+They arrive safely, but all of their rope has been left behind."
+
+[sub_resource type="Resource" id="Resource_kd355"]
+script = ExtResource("16_p35do")
+delta = -3
+metadata/_custom_type_script = "uid://c23hf0l6630h1"
+
+[sub_resource type="Resource" id="Resource_4lqg3"]
+script = ExtResource("2_amvru")
+label = "Turn back."
+aspects = Array[ExtResource("3_vt7iq")]([null])
+aspects_per_phase = Array[ExtResource("3_vt7iq")]([null])
+outcome = SubResource("Resource_kd355")
+outcome_text = "The scouts decide to turn back and trudge back down the stairs.
+
+They eventually find a roundabout path through, but this aborted climb can't be good for their morale."
+
+[resource]
+script = ExtResource("17_ndbwf")
+episode_id = "snowy_peak"
+title = "The Stair To Nowhere"
+biome_types = Array[int]([7])
+spot_types = Array[ExtResource("18_1dkvw")]([ExtResource("19_d2a5b"), ExtResource("20_2csc5")])
+season_filter = 4
+text = "The scouts have been climbing an ancient stair through a mountain pass all day. Now that they are at the top, they are greeted with an unwelcome sight.
+
+Ahead is nothing but an expanse of white snow carpeting the slope. Some among the group argue that the slope is gentle enough to descend using sleds, while the others consider it far too dangerous."
+background_image = SubResource("Resource_rqed2")
+choices = Array[ExtResource("2_amvru")]([SubResource("Resource_mg8t0"), SubResource("Resource_6vvhe"), SubResource("Resource_5f6m6"), SubResource("Resource_4lqg3")])

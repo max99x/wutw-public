@@ -1,0 +1,109 @@
+[gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://o7tl1xph68ru"]
+
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_6u2dh"]
+[ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_er852"]
+[ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_a2g35"]
+[ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="4_5iouj"]
+[ext_resource type="Resource" uid="uid://cy2dl2p38ij23" path="res://bonuses/types/bonus_safety.tres" id="5_2l66y"]
+[ext_resource type="Script" uid="uid://dkas1jvkeluf4" path="res://events/system/outcomes/bonus/event_outcome_bonus.gd" id="6_k7wfi"]
+[ext_resource type="Resource" uid="uid://bvftq8aivni7l" path="res://aspects/types/stability/aspect_stability.tres" id="7_r2fb8"]
+[ext_resource type="Script" uid="uid://us3vhbuc1tdq" path="res://events/system/outcomes/all/event_outcome_all.gd" id="8_ii41y"]
+[ext_resource type="Script" uid="uid://djcv8lbjfjg6e" path="res://events/system/outcomes/event_outcome.gd" id="9_kiduy"]
+[ext_resource type="Resource" uid="uid://re4yaykhosqv" path="res://cards/tier3/card_charcoal.tres" id="10_jvfuw"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="11_ute2l"]
+[ext_resource type="Resource" uid="uid://dmfsflijcgrtr" path="res://cards/tier6/card_blind.tres" id="12_wm6n1"]
+[ext_resource type="Resource" uid="uid://begvnkwoyu3nf" path="res://aspects/types/craft/aspect_craft.tres" id="13_4f7d1"]
+[ext_resource type="Resource" uid="uid://bwhi02irjjlkv" path="res://relics/common/slit_goggles/relic_slit_goggles.tres" id="14_273tb"]
+[ext_resource type="Script" uid="uid://c72da5id7avtu" path="res://events/system/outcomes/add_relic/event_outcome_add_relic.gd" id="15_4mpux"]
+[ext_resource type="Script" uid="uid://xa1k8k6o7j78" path="res://stage/survey/survey_episode.gd" id="16_u076q"]
+[ext_resource type="Script" uid="uid://dwtqh0ebqpsk3" path="res://stage/spots/spot_type.gd" id="17_81r5u"]
+[ext_resource type="Resource" uid="uid://cmbyg0gub8sum" path="res://stage/spots/river/spot_river.tres" id="18_wides"]
+
+[sub_resource type="Resource" id="Resource_2qldh"]
+script = ExtResource("1_6u2dh")
+_texture_path = "res://stage/survey/episodes/episode_snow_blindness.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_4pfps"]
+script = ExtResource("6_k7wfi")
+bonus_type = ExtResource("5_2l66y")
+amount = 10
+extra_per_phase = 5
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_l6qcf"]
+script = ExtResource("2_er852")
+label = "Follow shaded paths."
+aspects = Array[ExtResource("3_a2g35")]([ExtResource("4_5iouj")])
+aspects_per_phase = Array[ExtResource("3_a2g35")]([null])
+outcome = SubResource("Resource_4pfps")
+outcome_text = "The scouts choose a path leading them from one copse of trees to another, resting their eyes for a few minutes each time before continuing.
+
+It makes for very slow progress, but at least their vision remains undamaged."
+
+[sub_resource type="Resource" id="Resource_dya4v"]
+script = ExtResource("11_ute2l")
+card_type = ExtResource("10_jvfuw")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_on2dl"]
+script = ExtResource("11_ute2l")
+card_type = ExtResource("12_wm6n1")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_80sb6"]
+script = ExtResource("8_ii41y")
+suboutcomes = Array[ExtResource("9_kiduy")]([SubResource("Resource_dya4v"), SubResource("Resource_on2dl")])
+metadata/_custom_type_script = "uid://us3vhbuc1tdq"
+
+[sub_resource type="Resource" id="Resource_17fh8"]
+script = ExtResource("2_er852")
+label = "Darken faces with charcoal."
+aspects = Array[ExtResource("3_a2g35")]([ExtResource("7_r2fb8")])
+aspects_per_phase = Array[ExtResource("3_a2g35")]([null])
+outcome = SubResource("Resource_80sb6")
+outcome_text = "The scouts smear charcoal over their noses and under their eyes, hoping to reduce the blinding glare.
+
+Although it does help a little, the effect seems marginal, and by sunset their eyes are sore and their vision is full of afterimages."
+
+[sub_resource type="Resource" id="Resource_ly8mf"]
+script = ExtResource("15_4mpux")
+relic = ExtResource("14_273tb")
+metadata/_custom_type_script = "uid://c72da5id7avtu"
+
+[sub_resource type="Resource" id="Resource_tha7n"]
+script = ExtResource("2_er852")
+label = "Craft goggles."
+aspects = Array[ExtResource("3_a2g35")]([ExtResource("13_4f7d1")])
+aspects_per_phase = Array[ExtResource("3_a2g35")]([null])
+outcome = SubResource("Resource_ly8mf")
+outcome_text = "The scouts craft simple wooden goggles, with a slit for each eye carved to let just enough light through to see ahead.
+
+They hold these goggles up to their eyes whenever they have to look up from the ground, shielding their eyes from the blinding reflections off the snow."
+
+[sub_resource type="Resource" id="Resource_i2y7d"]
+script = ExtResource("11_ute2l")
+card_type = ExtResource("12_wm6n1")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_dntow"]
+script = ExtResource("2_er852")
+label = "Ignore the issue."
+aspects = Array[ExtResource("3_a2g35")]([null])
+outcome = SubResource("Resource_i2y7d")
+outcome_text = "The scouts decide to bear the pain, but by sunset their eyes are sore and their vision is full of afterimages."
+
+[resource]
+script = ExtResource("16_u076q")
+episode_id = "blinding_snow"
+title = "The Blinding Snow"
+biome_types = Array[int]([4, 6, 8])
+spot_types = Array[ExtResource("17_81r5u")]([ExtResource("18_wides")])
+season_filter = 4
+text = "The scouts wake up to find the landscape covered with a fresh layer of shiny snow.
+
+Every surface around them is sparkling, making their eyes water with the unbearable brightness.
+
+Despite the beauty, they are nearly blinded, and find it challenging to look anywhere but down."
+background_image = SubResource("Resource_2qldh")
+choices = Array[ExtResource("2_er852")]([SubResource("Resource_l6qcf"), SubResource("Resource_17fh8"), SubResource("Resource_tha7n"), SubResource("Resource_dntow")])

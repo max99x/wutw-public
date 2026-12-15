@@ -1,0 +1,89 @@
+[gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://dqwo0qbwn00ld"]
+
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_njx2g"]
+[ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_d837q"]
+[ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_kp4fx"]
+[ext_resource type="Resource" uid="uid://dgd4xg64jr3k0" path="res://aspects/types/spirit/aspect_spirit.tres" id="4_m0yqy"]
+[ext_resource type="Resource" uid="uid://cs5ymmx1crlbr" path="res://cards/tier3/card_bathe.tres" id="5_o57co"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="6_l6inm"]
+[ext_resource type="Resource" uid="uid://13wana4nb67" path="res://aspects/types/life/aspect_life.tres" id="7_pspot"]
+[ext_resource type="Resource" uid="uid://c66puv2koldp1" path="res://bonuses/types/bonus_food.tres" id="8_l5fqe"]
+[ext_resource type="Script" uid="uid://dkas1jvkeluf4" path="res://events/system/outcomes/bonus/event_outcome_bonus.gd" id="9_jpb7f"]
+[ext_resource type="Resource" uid="uid://begvnkwoyu3nf" path="res://aspects/types/craft/aspect_craft.tres" id="10_fcekm"]
+[ext_resource type="Resource" uid="uid://0d0jvqsweqdy" path="res://relics/common/full_canteen/relic_full_canteen.tres" id="11_kk5sh"]
+[ext_resource type="Script" uid="uid://c72da5id7avtu" path="res://events/system/outcomes/add_relic/event_outcome_add_relic.gd" id="12_txxre"]
+[ext_resource type="Script" uid="uid://xa1k8k6o7j78" path="res://stage/survey/survey_episode.gd" id="13_jkutw"]
+[ext_resource type="Script" uid="uid://dwtqh0ebqpsk3" path="res://stage/spots/spot_type.gd" id="14_18nif"]
+[ext_resource type="Resource" uid="uid://cmbyg0gub8sum" path="res://stage/spots/river/spot_river.tres" id="15_50dow"]
+[ext_resource type="Resource" uid="uid://cfuqwl06ioxwd" path="res://stage/spots/hill/spot_hill.tres" id="16_41cal"]
+
+[sub_resource type="Resource" id="Resource_6kyn1"]
+script = ExtResource("1_njx2g")
+_texture_path = "res://stage/survey/episodes/episode_steaming_pool.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_trtbi"]
+script = ExtResource("6_l6inm")
+card_type = ExtResource("5_o57co")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_gtqy1"]
+script = ExtResource("2_d837q")
+label = "Take a bath."
+aspects = Array[ExtResource("3_kp4fx")]([ExtResource("4_m0yqy")])
+aspects_per_phase = Array[ExtResource("3_kp4fx")]([null])
+outcome = SubResource("Resource_trtbi")
+outcome_text = "The scouts leave their clothes on the rocks and wade into the pool.
+
+The water is warm, healing to the body and nourishing to the spirit.
+
+After their bath, they laze around a campfire, taking in the snow-covered landscape surrounding them. They agree that it's important to dry out before venturing forth, but it's mostly an excuse."
+
+[sub_resource type="Resource" id="Resource_0eiya"]
+script = ExtResource("9_jpb7f")
+bonus_type = ExtResource("8_l5fqe")
+amount = 15
+extra_per_phase = 10
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_tpp34"]
+script = ExtResource("2_d837q")
+label = "Examine the moss."
+aspects = Array[ExtResource("3_kp4fx")]([ExtResource("7_pspot")])
+aspects_per_phase = Array[ExtResource("3_kp4fx")]([null])
+outcome = SubResource("Resource_0eiya")
+outcome_text = "The scouts cut off tufts from the moss, wash it in the warm pool, and take tentative nibbles. The moss has little taste, but it emits a wonderful, earthy aroma that could rival the best of teas.
+
+Having ascertained no ill effects, they harvest a bundle's worth off the moss and pack it up to brew at their campsites."
+
+[sub_resource type="Resource" id="Resource_d174p"]
+script = ExtResource("12_txxre")
+relic = ExtResource("11_kk5sh")
+metadata/_custom_type_script = "uid://c72da5id7avtu"
+
+[sub_resource type="Resource" id="Resource_v5xqb"]
+script = ExtResource("2_d837q")
+label = "Refill canteens."
+aspects = Array[ExtResource("3_kp4fx")]([ExtResource("10_fcekm")])
+aspects_per_phase = Array[ExtResource("3_kp4fx")]([null])
+outcome = SubResource("Resource_d174p")
+outcome_text = "The scouts are too afraid to soak their clothes, so rather than wading in, they refill their canteens and move on."
+
+[sub_resource type="Resource" id="Resource_s7b4s"]
+script = ExtResource("2_d837q")
+label = "Move on."
+aspects = Array[ExtResource("3_kp4fx")]([null])
+outcome_text = "The scouts decide that they have no time to rest and continue their journey, throwing longing glances at the puffs of steam retreating into the distance behind them."
+
+[resource]
+script = ExtResource("13_jkutw")
+episode_id = "steaming_pool"
+title = "The Steaming Pool"
+biome_types = Array[int]([7])
+spot_types = Array[ExtResource("14_18nif")]([ExtResource("15_50dow"), ExtResource("16_41cal")])
+season_filter = 4
+text = "The team comes upon a little steaming pool nestled among the snowy landscape.
+
+The crystal-clear water is pleasantly warm, and the surrounding rocks are covered with vibrant orange moss."
+background_image = SubResource("Resource_6kyn1")
+choices = Array[ExtResource("2_d837q")]([SubResource("Resource_gtqy1"), SubResource("Resource_tpp34"), SubResource("Resource_v5xqb"), SubResource("Resource_s7b4s")])
