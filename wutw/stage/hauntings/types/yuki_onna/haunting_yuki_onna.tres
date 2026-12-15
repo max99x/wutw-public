@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="HauntingType" format=3 uid="uid://c7euw3c6dwqm"]
+
+[ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="1_donxd"]
+[ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="2_bl2lg"]
+[ext_resource type="Resource" uid="uid://c5xo0cfu3q6c0" path="res://cards/tier6/card_frozen.tres" id="3_cdy46"]
+[ext_resource type="Script" uid="uid://777usfqcjmox" path="res://stage/hauntings/effects/haunting_effect_add_card.gd" id="4_x60t0"]
+[ext_resource type="Texture2D" uid="uid://7iqbo3jvtd7" path="res://stage/hauntings/types/yuki_onna/haunting_yuki_onna.png" id="5_mbopg"]
+[ext_resource type="Texture2D" uid="uid://chw24qn6jfmxh" path="res://stage/hauntings/types/yuki_onna/haunting_yuki_onna_realistic_extreme_cold.png" id="6_pv1ug"]
+[ext_resource type="Script" uid="uid://ckufokw5lk1yq" path="res://cards/abilities/card_ability_draw.gd" id="9_48kjm"]
+[ext_resource type="Resource" uid="uid://j5k23kvamui4" path="res://bonuses/types/bonus_adventure.tres" id="9_k6glu"]
+[ext_resource type="Script" uid="uid://cjsbl05vupd2y" path="res://stage/hauntings/types/haunting_type.gd" id="10_s1cgw"]
+[ext_resource type="Script" uid="uid://dum2eb4b3vbos" path="res://stage/hauntings/triggers/haunting_trigger_ability_cast.gd" id="10_ub3y7"]
+
+[sub_resource type="Resource" id="Resource_sf3kk"]
+script = ExtResource("4_x60t0")
+card_type = ExtResource("3_cdy46")
+metadata/_custom_type_script = "uid://777usfqcjmox"
+
+[sub_resource type="Resource" id="Resource_muyqa"]
+script = ExtResource("9_48kjm")
+metadata/_custom_type_script = "uid://ckufokw5lk1yq"
+
+[sub_resource type="Resource" id="Resource_akd76"]
+script = ExtResource("10_ub3y7")
+abillity_class = SubResource("Resource_muyqa")
+metadata/_custom_type_script = "uid://dum2eb4b3vbos"
+
+[resource]
+script = ExtResource("10_s1cgw")
+haunting_id = "yuki_onna"
+name = "Yuki Onna"
+name_japanese = "雪女"
+name_realistic = "Extreme Cold"
+name_translation = "Snow Woman"
+description = "The snowstorms hide the Yuki Onna, beautiful pale maidens who lure travelers and suck the warmth from their breaths."
+description_realistic = "Extreme cold has all but stopped work here. People straying away from a fire or a warm shelter risk developing frostbite."
+description_long = "Settlers wandering into the blizzard report meeting Yuki Onna, beautiful women with snow-white skin and long black hair. They lead people deeper and deeper into the snowstorm, then turn on them, freezing them in place with their embrace and sucking the warmth from their breath. The victims of a Yuki Onna are found turned into lifeless husks, with blackened flesh and blank, staring eyes."
+image_small = ExtResource("5_mbopg")
+image_small_realistic = ExtResource("6_pv1ug")
+season_filter = 4
+base_aspect_types = Array[ExtResource("1_donxd")]([ExtResource("2_bl2lg")])
+extra_aspect_type = ExtResource("2_bl2lg")
+scaling_bonus_type = ExtResource("9_k6glu")
+trigger = SubResource("Resource_akd76")
+effect = SubResource("Resource_sf3kk")
+spot_attach_mode = 1
+settlement_attach_mode = 1
+metadata/_custom_type_script = "uid://cjsbl05vupd2y"
