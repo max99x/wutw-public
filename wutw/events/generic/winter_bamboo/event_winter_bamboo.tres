@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="Event_Stage" format=3 uid="uid://n3k3mikwmkal"]
+
+[ext_resource type="Resource" uid="uid://c7u2mcuw020le" path="res://stage/spots/hill/upgrade_hill_1_bamboo_grove.tres" id="1_ytqtf"]
+[ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_4suun"]
+[ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_nvate"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_h0srw"]
+[ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_i88ca"]
+[ext_resource type="Resource" uid="uid://c66puv2koldp1" path="res://bonuses/types/bonus_food.tres" id="6_s8g1p"]
+[ext_resource type="Script" uid="uid://dkas1jvkeluf4" path="res://events/system/outcomes/bonus/event_outcome_bonus.gd" id="7_ok1mc"]
+[ext_resource type="Resource" uid="uid://13wana4nb67" path="res://aspects/types/life/aspect_life.tres" id="8_lp3y0"]
+[ext_resource type="Script" uid="uid://cjdop1iab2efw" path="res://events/system/requirements/event_requirement_num_aspects.gd" id="9_ca52a"]
+[ext_resource type="Resource" uid="uid://cw7psu6tdqpqe" path="res://cards/tier3/card_fertility.tres" id="10_diccu"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="11_0r10u"]
+[ext_resource type="Resource" uid="uid://bs3kd38ehlkw" path="res://aspects/types/illumination/aspect_illumination.tres" id="12_213cy"]
+[ext_resource type="Resource" uid="uid://dgd4xg64jr3k0" path="res://aspects/types/spirit/aspect_spirit.tres" id="13_evcy0"]
+[ext_resource type="Script" uid="uid://gu7gcielbwdr" path="res://events/system/outcomes/choose_card/event_outcome_choose_card.gd" id="14_p2w06"]
+[ext_resource type="Script" uid="uid://gay6daqawghm" path="res://cards/card_type.gd" id="15_3jrxn"]
+[ext_resource type="Resource" uid="uid://c6itkj7qwdavt" path="res://bonuses/types/bonus_harmony.tres" id="16_ti871"]
+[ext_resource type="Script" uid="uid://dfaio0ey0wbra" path="res://events/system/requirements/event_requirement_run_bonus.gd" id="17_02dso"]
+[ext_resource type="Resource" uid="uid://bvf0fdy10l400" path="res://bonuses/types/bonus_productivity.tres" id="18_t67tf"]
+
+[sub_resource type="Resource" id="Resource_0wbtk"]
+script = ExtResource("4_h0srw")
+_texture_path = "res://events/generic/winter_bamboo/winter_bamboo.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_lyk3o"]
+script = ExtResource("7_ok1mc")
+bonus_type = ExtResource("6_s8g1p")
+amount = 15
+extra_per_phase = 10
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_cwnw3"]
+script = ExtResource("9_ca52a")
+aspect_type = ExtResource("8_lp3y0")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_acvel"]
+script = ExtResource("5_i88ca")
+markedup_text = "Cook the bamboo shoots into a feast."
+requirement = SubResource("Resource_cwnw3")
+outcome = SubResource("Resource_lyk3o")
+markedup_result_text = "The grove keeper gathers the tender shoots and prepares them into a feast, frying the most tender tips, and braising the rest in a savory miso broth.
+
+Perhaps there was more to this miracle, but a delicious dinner in lean times is its own kind of magic."
+
+[sub_resource type="Resource" id="Resource_3c781"]
+script = ExtResource("11_0r10u")
+card_type = ExtResource("10_diccu")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_t1mf0"]
+script = ExtResource("9_ca52a")
+aspect_type = ExtResource("12_213cy")
+min_count = 2
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_a48qq"]
+script = ExtResource("5_i88ca")
+markedup_text = "Find out the reason for the unseasonal appearance."
+requirement = SubResource("Resource_t1mf0")
+outcome = SubResource("Resource_3c781")
+markedup_result_text = "The grove keeper recruits farmers to examine the shoots.
+
+As they dig through the snow and layers of decayed bamboo leaves, they find a thriving colony of earthworms and beetle larvae thriving underneath.
+
+It seems that the decay helped keep the soil from freezing, while the worms turned the soil fertile enough for bamboo to grow even in winter."
+
+[sub_resource type="Resource" id="Resource_r5aft"]
+script = ExtResource("14_p2w06")
+aspect = ExtResource("13_evcy0")
+metadata/_custom_type_script = "uid://gu7gcielbwdr"
+
+[sub_resource type="Resource" id="Resource_26db2"]
+script = ExtResource("17_02dso")
+bonus_type = ExtResource("16_ti871")
+min_count = 30
+max_count = -1
+extra_per_phase = 15
+
+[sub_resource type="Resource" id="Resource_hd5kt"]
+script = ExtResource("5_i88ca")
+markedup_text = "Declare the site sacred."
+requirement = SubResource("Resource_26db2")
+outcome = SubResource("Resource_r5aft")
+markedup_result_text = "The grove keeper summons the local priest and demonstrates the miraculous shoots.
+
+Together, they pound stakes into the ground surrounding the shoots, and hang between them heavy ropes festooned with paper streamers.
+
+The shoots do not survive the winter, but the settlers continue to come, offering prayers to the spirits of the grove."
+
+[sub_resource type="Resource" id="Resource_axxei"]
+script = ExtResource("7_ok1mc")
+bonus_type = ExtResource("18_t67tf")
+amount = 15
+extra_per_phase = 10
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_h2fl6"]
+script = ExtResource("5_i88ca")
+markedup_text = "Leave the shoots undisturbed."
+outcome = SubResource("Resource_axxei")
+markedup_result_text = "The grove keeper, in awe of the miracle, decides to leave the shoots undisturbed, but clears the snow from the area each day.
+
+By spring the shoots are already fully grown, enough to provide an extra harvest."
+
+[sub_resource type="Resource" id="Resource_uat82"]
+script = ExtResource("3_nvate")
+markedup_text = "The grove keeper is clearing debris from a recent storm, swinging her mattock and humming to herself, when she notices something strange: a reddish-brown shoot poking through the white snow.
+
+As she clears the snow further, she manages to uncover more shoots breaking through the ground nearby. To find bamboo sprouting in the middle of winter is surely a miracle."
+background_image = SubResource("Resource_0wbtk")
+choices = Array[ExtResource("5_i88ca")]([SubResource("Resource_acvel"), SubResource("Resource_a48qq"), SubResource("Resource_hd5kt")])
+exit_choice = SubResource("Resource_h2fl6")
+
+[resource]
+script = ExtResource("2_4suun")
+default_spot_upgrade = ExtResource("1_ytqtf")
+event_id = "winter_bamboo"
+event_name = "The Unseasonal Shoots"
+season_filter = 4
+steps = Array[ExtResource("3_nvate")]([SubResource("Resource_uat82")])
+categories = Array[int]([3])

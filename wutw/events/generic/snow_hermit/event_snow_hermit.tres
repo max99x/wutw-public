@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="Event_Stage" format=3 uid="uid://re0aw4j0yxbg"]
+
+[ext_resource type="Resource" uid="uid://bxfsnqpj2fir0" path="res://stage/spots/forest/upgrade_forest_2_hermit.tres" id="1_41ic0"]
+[ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_5uclp"]
+[ext_resource type="Script" uid="uid://c50bhh4sr0g8o" path="res://events/system/requirements/event_requirement_main_quest_progress.gd" id="2_tcpas"]
+[ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_tcpas"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_dd87x"]
+[ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_jq568"]
+[ext_resource type="Resource" uid="uid://d6d62exol8mf" path="res://cards/tier6/card_isolate.tres" id="6_4dixr"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="7_iu6p5"]
+[ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="8_713if"]
+[ext_resource type="Script" uid="uid://cjdop1iab2efw" path="res://events/system/requirements/event_requirement_num_aspects.gd" id="9_q2tdf"]
+[ext_resource type="Resource" uid="uid://ddp3f5lll121p" path="res://aspects/types/connection/aspect_connection.tres" id="10_67p7p"]
+[ext_resource type="Script" uid="uid://gu7gcielbwdr" path="res://events/system/outcomes/choose_card/event_outcome_choose_card.gd" id="11_3ario"]
+[ext_resource type="Script" uid="uid://gay6daqawghm" path="res://cards/card_type.gd" id="12_53c3r"]
+[ext_resource type="Resource" uid="uid://bvftq8aivni7l" path="res://aspects/types/stability/aspect_stability.tres" id="13_5i7km"]
+[ext_resource type="Resource" uid="uid://dog6baakvktg8" path="res://cards/tier2/card_instruct.tres" id="14_255us"]
+[ext_resource type="Resource" uid="uid://c6itkj7qwdavt" path="res://bonuses/types/bonus_harmony.tres" id="15_jvm5p"]
+[ext_resource type="Script" uid="uid://dfaio0ey0wbra" path="res://events/system/requirements/event_requirement_run_bonus.gd" id="16_7nr4h"]
+[ext_resource type="Script" uid="uid://us3vhbuc1tdq" path="res://events/system/outcomes/all/event_outcome_all.gd" id="17_gu7ke"]
+[ext_resource type="Script" uid="uid://djcv8lbjfjg6e" path="res://events/system/outcomes/event_outcome.gd" id="18_hd3c2"]
+[ext_resource type="Resource" uid="uid://bhjykmaygcc32" path="res://relics/common/worn_rosary/relic_worn_rosary.tres" id="19_tykmv"]
+[ext_resource type="Script" uid="uid://c72da5id7avtu" path="res://events/system/outcomes/add_relic/event_outcome_add_relic.gd" id="20_q63ld"]
+[ext_resource type="Script" uid="uid://dkas1jvkeluf4" path="res://events/system/outcomes/bonus/event_outcome_bonus.gd" id="21_lq62h"]
+
+[sub_resource type="Resource" id="Resource_varq7"]
+script = ExtResource("2_tcpas")
+min_progress = 130
+metadata/_custom_type_script = "uid://c50bhh4sr0g8o"
+
+[sub_resource type="Resource" id="Resource_mvpvm"]
+script = ExtResource("4_dd87x")
+_texture_path = "res://events/generic/snow_hermit/snow_hermit.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_kd3o2"]
+script = ExtResource("7_iu6p5")
+card_type = ExtResource("6_4dixr")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_at0sb"]
+script = ExtResource("9_q2tdf")
+aspect_type = ExtResource("8_713if")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_5d4g2"]
+script = ExtResource("5_jq568")
+markedup_text = "Bring him back to the settlement."
+requirement = SubResource("Resource_at0sb")
+outcome = SubResource("Resource_kd3o2")
+markedup_result_text = "Concerned for the old man's health, the loggers bring him back to the settlement and assign him a house and a food ration.
+
+The hermit gains strength in time, but years of solitude and shame have left him ill-equipped to live among other people.
+
+He spends his days clutching his rosary and gazing longingly towards the woods."
+
+[sub_resource type="Resource" id="Resource_deps0"]
+script = ExtResource("11_3ario")
+aspect = ExtResource("10_67p7p")
+metadata/_custom_type_script = "uid://gu7gcielbwdr"
+
+[sub_resource type="Resource" id="Resource_yog68"]
+script = ExtResource("9_q2tdf")
+aspect_type = ExtResource("13_5i7km")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_hjvko"]
+script = ExtResource("5_jq568")
+markedup_text = "Establish regular visits."
+requirement = SubResource("Resource_yog68")
+outcome = SubResource("Resource_deps0")
+markedup_result_text = "The settlers respect the hermit's desire to remain in the wilderness, but send someone out every few days to bring food and share news.
+
+It takes a while for the hermit to warm up to this connection to the community, but soon he greets his visitors with bundles of wild herbs and baskets of mushrooms in thanks."
+
+[sub_resource type="Resource" id="Resource_loayu"]
+script = ExtResource("7_iu6p5")
+card_type = ExtResource("14_255us")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_qhwlh"]
+script = ExtResource("16_7nr4h")
+bonus_type = ExtResource("15_jvm5p")
+min_count = 30
+max_count = -1
+extra_per_phase = 20
+
+[sub_resource type="Resource" id="Resource_2vbg7"]
+script = ExtResource("5_jq568")
+markedup_text = "Assign him a helper."
+requirement = SubResource("Resource_qhwlh")
+outcome = SubResource("Resource_loayu")
+markedup_result_text = "The settlers fear for the hermit's wellbeing, and send a young orphan girl to live with him and help him around his hut.
+
+The old man refuses help, but lets the girl stay. In time, he starts teaching her the ways of the forest, pointing out medicinal herbs and teaching her to identify edible mushrooms.
+
+Before long, she will be the town's expert on wilderness survival."
+
+[sub_resource type="Resource" id="Resource_jfrnh"]
+script = ExtResource("20_q63ld")
+relic = ExtResource("19_tykmv")
+metadata/_custom_type_script = "uid://c72da5id7avtu"
+
+[sub_resource type="Resource" id="Resource_gwmw1"]
+script = ExtResource("21_lq62h")
+bonus_type = ExtResource("15_jvm5p")
+amount = -20
+extra_per_phase = -15
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_h1krw"]
+script = ExtResource("17_gu7ke")
+suboutcomes = Array[ExtResource("18_hd3c2")]([SubResource("Resource_jfrnh"), SubResource("Resource_gwmw1")])
+metadata/_custom_type_script = "uid://us3vhbuc1tdq"
+
+[sub_resource type="Resource" id="Resource_305p4"]
+script = ExtResource("5_jq568")
+markedup_text = "Leave him be."
+outcome = SubResource("Resource_h1krw")
+markedup_result_text = "The settlers respect the old man's desire for solitude, and leave him alone.
+
+As the blizzards grow harsher, they watch smoke continue to rise from his hut for a time.
+
+When the snows melt, a passing forager will find the hut grown cold, the hermit peacefully seated inside, his rosary still clasped in his hands."
+
+[sub_resource type="Resource" id="Resource_p1kuu"]
+script = ExtResource("3_tcpas")
+markedup_text = "Loggers out in the woods are astounded to come across a tiny hut, nearly buried under a thick canopy of snow.
+
+Inside they find an old hermit, who wasn't part of the expedition. Frail and worn, he is too overwhelmed at seeing people to even speak.
+
+When he finally opens his mouth, the words tumble out in an avalanche, as he admits to fleeing his shard and leaving his family behind to escape a plague that had consumed his town. He seems to believe it had been a punishment for his sins, and considers his exile a repentance."
+background_image = SubResource("Resource_mvpvm")
+choices = Array[ExtResource("5_jq568")]([SubResource("Resource_5d4g2"), SubResource("Resource_hjvko"), SubResource("Resource_2vbg7")])
+exit_choice = SubResource("Resource_305p4")
+
+[resource]
+script = ExtResource("2_5uclp")
+default_spot_upgrade = ExtResource("1_41ic0")
+event_id = "snow_hermit"
+event_name = "The Hermit"
+requirement = SubResource("Resource_varq7")
+season_filter = 4
+steps = Array[ExtResource("3_tcpas")]([SubResource("Resource_p1kuu")])
+categories = Array[int]([3])

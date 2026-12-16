@@ -1,0 +1,88 @@
+[gd_resource type="Resource" script_class="Event_Stage" format=3 uid="uid://uby446eib7ce"]
+
+[ext_resource type="Resource" uid="uid://dlecugxwnhc15" path="res://stage/spots/lake/upgrade_lake_2_island_shrine.tres" id="1_ifya7"]
+[ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_jq45u"]
+[ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_aw0am"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_jbxsw"]
+[ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_fb3o6"]
+[ext_resource type="Resource" uid="uid://dgd4xg64jr3k0" path="res://aspects/types/spirit/aspect_spirit.tres" id="6_a0cyg"]
+[ext_resource type="Script" uid="uid://doingr4y56xed" path="res://events/system/outcomes/remove_card/event_outcome_remove_card.gd" id="7_dspo5"]
+[ext_resource type="Resource" uid="uid://b7k6q8e8cdl8r" path="res://cards/tier2/card_smoke.tres" id="8_b1k32"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="9_dsvlp"]
+[ext_resource type="Resource" uid="uid://duy6ia3l23igp" path="res://cards/tier2/card_worship.tres" id="10_arhbl"]
+[ext_resource type="Resource" uid="uid://hb7mnrh3x1dk" path="res://cards/tier2/card_reality.tres" id="11_2gmnp"]
+
+[sub_resource type="Resource" id="Resource_xmgqx"]
+script = ExtResource("4_jbxsw")
+_texture_path = "res://events/generic/dead_husband/dead_husband.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_jwav3"]
+script = ExtResource("7_dspo5")
+aspect = ExtResource("6_a0cyg")
+metadata/_custom_type_script = "uid://doingr4y56xed"
+
+[sub_resource type="Resource" id="Resource_jq7e8"]
+script = ExtResource("5_fb3o6")
+markedup_text = "The will of the heavens is beyond comprehension."
+outcome = SubResource("Resource_jwav3")
+markedup_result_text = "The priest explains that mortals can't always comprehend the ways of the Enlightened One. Her husband's death may have been in service of a greater purpose, beyond human understanding.
+
+The widow can't find much comfort in his words. It will probably be her last visit to a shrine."
+
+[sub_resource type="Resource" id="Resource_srs6a"]
+script = ExtResource("9_dsvlp")
+card_type = ExtResource("8_b1k32")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_0068p"]
+script = ExtResource("5_fb3o6")
+markedup_text = "Her husband lives on as the lake's spirit."
+outcome = SubResource("Resource_srs6a")
+markedup_result_text = "The priest suggests that perhaps her husband's spirit now dwells within the lake, protecting others from the fate he suffered. Though she can no longer see him, part of him remains, watching over them all.
+
+He helps her burn an offering, and together they watch as the smoke drifts across the lake. The gesture allows her to feel a moment of closeness to the one she loved so dearly."
+
+[sub_resource type="Resource" id="Resource_pnx0c"]
+script = ExtResource("9_dsvlp")
+card_type = ExtResource("10_arhbl")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_4koia"]
+script = ExtResource("5_fb3o6")
+markedup_text = "The settlement angered the lake spirit."
+outcome = SubResource("Resource_pnx0c")
+markedup_result_text = "The priest suggests that the settlers may have offended the spirit of the lake, and her husband was the unfortunate victim of that anger.
+
+Within days, word spreads throughout the settlement, and few dare to approach the lake without first making an offering and receiving a protective talisman."
+
+[sub_resource type="Resource" id="Resource_8qael"]
+script = ExtResource("9_dsvlp")
+card_type = ExtResource("11_2gmnp")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_4c5p4"]
+script = ExtResource("5_fb3o6")
+markedup_text = "Death and grief are part of nature."
+outcome = SubResource("Resource_8qael")
+markedup_result_text = "The priest explains that sooner or later, death is inevitable. If the heavens decided who would live or die, he suggests, then we wouldn't all be mortal. Grief is likewise a natural consequence of the love they shared, and the pain will subside in time.
+
+The widow takes little comfort in these words."
+
+[sub_resource type="Resource" id="Resource_3gc7x"]
+script = ExtResource("3_aw0am")
+markedup_text = "The snowfall is heavy this winter, and the lake shrine hasn't seen many visitors in recent times. Today the priest notices a lone woman approaching beneath a snow-covered umbrella. 
+
+He recognizes her as a widow whose husband drowned in a recent storm. In her grief, she rages against the heavens. She demands to know why the Enlightened One has allowed her loved one to die."
+background_image = SubResource("Resource_xmgqx")
+choices = Array[ExtResource("5_fb3o6")]([SubResource("Resource_jq7e8"), SubResource("Resource_0068p"), SubResource("Resource_4koia")])
+exit_choice = SubResource("Resource_4c5p4")
+
+[resource]
+script = ExtResource("2_jq45u")
+default_spot_upgrade = ExtResource("1_ifya7")
+event_id = "dead_husband"
+event_name = "Dealing with Grief"
+season_filter = 4
+steps = Array[ExtResource("3_aw0am")]([SubResource("Resource_3gc7x")])
+categories = Array[int]([3])

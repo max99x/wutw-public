@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="Event_Stage" format=3 uid="uid://c2qhoqvfk5oij"]
+
+[ext_resource type="Resource" uid="uid://bv5uoj724kc1o" path="res://stage/spots/forest/upgrade_forest_2_logging_mill.tres" id="1_bwkhs"]
+[ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_np6yk"]
+[ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_nvmys"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_fm08t"]
+[ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_r0b7o"]
+[ext_resource type="Resource" uid="uid://be18doyt0j73d" path="res://relics/common/paddle_fan/relic_paddle_fan.tres" id="6_m1pql"]
+[ext_resource type="Script" uid="uid://c72da5id7avtu" path="res://events/system/outcomes/add_relic/event_outcome_add_relic.gd" id="7_i7ph3"]
+[ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="8_puuej"]
+[ext_resource type="Script" uid="uid://cjdop1iab2efw" path="res://events/system/requirements/event_requirement_num_aspects.gd" id="9_k7lbd"]
+[ext_resource type="Resource" uid="uid://c4acfuarxwnki" path="res://relics/common/chopsticks/relic_chopsticks.tres" id="10_b5eje"]
+[ext_resource type="Resource" uid="uid://13wana4nb67" path="res://aspects/types/life/aspect_life.tres" id="11_36xsm"]
+[ext_resource type="Resource" uid="uid://cbyuye3lyqwac" path="res://relics/common/cart_wheel/relic_cart_wheel.tres" id="12_uaxt8"]
+[ext_resource type="Resource" uid="uid://begvnkwoyu3nf" path="res://aspects/types/craft/aspect_craft.tres" id="13_hwo5f"]
+[ext_resource type="Resource" uid="uid://dnvewrkjfmx6y" path="res://relics/common/uncarved_block/relic_uncarved_block.tres" id="14_5ndv2"]
+
+[sub_resource type="Resource" id="Resource_htpl4"]
+script = ExtResource("4_fm08t")
+_texture_path = "res://events/generic/winter_carpenters/winter_carpenters.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_trtbi"]
+script = ExtResource("7_i7ph3")
+relic = ExtResource("6_m1pql")
+metadata/_custom_type_script = "uid://c72da5id7avtu"
+
+[sub_resource type="Resource" id="Resource_xhjqj"]
+script = ExtResource("9_k7lbd")
+aspect_type = ExtResource("8_puuej")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_eiv1w"]
+script = ExtResource("5_r0b7o")
+markedup_text = "It should be a fan."
+requirement = SubResource("Resource_xhjqj")
+outcome = SubResource("Resource_trtbi")
+markedup_result_text = "\"It should be a fan,\" argues one of the attendees.
+
+He explains that one must look beyond the present. Although the weather is cold now, when summer comes, there may only be enough wood for essentials, and carving a fan now will bring comfort in the future.
+
+The master nods, but does not seem convinced."
+
+[sub_resource type="Resource" id="Resource_0eiya"]
+script = ExtResource("7_i7ph3")
+relic = ExtResource("10_b5eje")
+metadata/_custom_type_script = "uid://c72da5id7avtu"
+
+[sub_resource type="Resource" id="Resource_6xpjt"]
+script = ExtResource("9_k7lbd")
+aspect_type = ExtResource("11_36xsm")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_kqawx"]
+script = ExtResource("5_r0b7o")
+markedup_text = "It should be a pair of chopsticks."
+requirement = SubResource("Resource_6xpjt")
+outcome = SubResource("Resource_0eiya")
+markedup_result_text = "\"It should be a pair of chopsticks,\" argues one of the attendees.
+
+Eating is the most essential of human needs, she explains, and people will always need chopsticks, so the work will never go to waste.
+
+The master nods, but does not seem convinced."
+
+[sub_resource type="Resource" id="Resource_d174p"]
+script = ExtResource("7_i7ph3")
+relic = ExtResource("12_uaxt8")
+metadata/_custom_type_script = "uid://c72da5id7avtu"
+
+[sub_resource type="Resource" id="Resource_kvuoj"]
+script = ExtResource("9_k7lbd")
+aspect_type = ExtResource("13_hwo5f")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_rkutv"]
+script = ExtResource("5_r0b7o")
+markedup_text = "It should be a wheel."
+requirement = SubResource("Resource_kvuoj")
+outcome = SubResource("Resource_d174p")
+markedup_result_text = "\"It should be a wheel,\" argues one of the attendees.
+
+One must always seek the highest challenge to improve, he explains, and a wheel requires the most precise balance of accuracy, sturdiness, and lightness.
+
+The master nods, but does not seem convinced."
+
+[sub_resource type="Resource" id="Resource_a6ufw"]
+script = ExtResource("7_i7ph3")
+relic = ExtResource("14_5ndv2")
+metadata/_custom_type_script = "uid://c72da5id7avtu"
+
+[sub_resource type="Resource" id="Resource_sx4aj"]
+script = ExtResource("5_r0b7o")
+markedup_text = "It should remain uncarved."
+outcome = SubResource("Resource_a6ufw")
+markedup_result_text = "\"It should remain uncarved,\" argues one of the attendees.
+
+Once carved, the block will only ever serve one purpose, she explains. By keeping the wood untouched, it maintains unlimited potential to adapt to whatever needs may arise in the future.
+
+The master only smiles in response."
+
+[sub_resource type="Resource" id="Resource_m78ut"]
+script = ExtResource("3_nvmys")
+markedup_text = "The sawyers are finishing up their orders for the winter, and decide to dedicate the rest of the season to learning.
+
+Today, they invite a master wood carver to share his insight. Rather than giving a lecture, he takes a block of wood and sets it down, solemnly.
+
+\"What is the perfect shape for this block?\" he asks."
+background_image = SubResource("Resource_htpl4")
+choices = Array[ExtResource("5_r0b7o")]([SubResource("Resource_eiv1w"), SubResource("Resource_kqawx"), SubResource("Resource_rkutv")])
+exit_choice = SubResource("Resource_sx4aj")
+
+[resource]
+script = ExtResource("2_np6yk")
+default_spot_upgrade = ExtResource("1_bwkhs")
+event_id = "winter_carpenters"
+event_name = "The Shape of Wood"
+season_filter = 4
+steps = Array[ExtResource("3_nvmys")]([SubResource("Resource_m78ut")])
+categories = Array[int]([3])

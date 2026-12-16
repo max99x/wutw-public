@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="Event_Stage" format=3 uid="uid://dhwo18luqxvqy"]
+
+[ext_resource type="Resource" uid="uid://bphp08b0lalpe" path="res://stage/spots/forest/upgrade_forest_2_wildlife_sanctuary.tres" id="1_4pxp4"]
+[ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_3qds6"]
+[ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_k7kfg"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_cmqcv"]
+[ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_a2ttv"]
+[ext_resource type="Resource" uid="uid://c66puv2koldp1" path="res://bonuses/types/bonus_food.tres" id="6_xtkkw"]
+[ext_resource type="Script" uid="uid://dkas1jvkeluf4" path="res://events/system/outcomes/bonus/event_outcome_bonus.gd" id="7_2t0et"]
+[ext_resource type="Script" uid="uid://dfaio0ey0wbra" path="res://events/system/requirements/event_requirement_run_bonus.gd" id="8_knsmn"]
+[ext_resource type="Resource" uid="uid://bm6fcwsdttfg5" path="res://cards/tier0/card_escape.tres" id="9_xbq5b"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="10_m1vfy"]
+[ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="11_3a4n5"]
+[ext_resource type="Script" uid="uid://cjdop1iab2efw" path="res://events/system/requirements/event_requirement_num_aspects.gd" id="12_xoen5"]
+[ext_resource type="Resource" uid="uid://ceismq0ioep4k" path="res://cards/tier3/card_rescue.tres" id="13_awlcl"]
+[ext_resource type="Resource" uid="uid://13wana4nb67" path="res://aspects/types/life/aspect_life.tres" id="14_7a6h5"]
+[ext_resource type="Resource" uid="uid://c2i3h1icfy3d7" path="res://cards/tier2/card_starve.tres" id="15_sdlif"]
+
+[sub_resource type="Resource" id="Resource_o703y"]
+script = ExtResource("4_cmqcv")
+_texture_path = "res://events/generic/bird_berries/bird_berries.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_nd44d"]
+script = ExtResource("7_2t0et")
+bonus_type = ExtResource("6_xtkkw")
+amount = -20
+extra_per_phase = -10
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_d7ql4"]
+script = ExtResource("8_knsmn")
+bonus_type = ExtResource("6_xtkkw")
+min_count = 30
+max_count = -1
+extra_per_phase = 20
+
+[sub_resource type="Resource" id="Resource_yy33d"]
+script = ExtResource("5_a2ttv")
+markedup_text = "Give the birds seeds from the granaries."
+requirement = SubResource("Resource_d7ql4")
+outcome = SubResource("Resource_nd44d")
+markedup_result_text = "The caretakers scatter an assortment of dried grains and seeds on the fresh snow by the berry bushes.
+
+The birds flock to the offering, eating hungrily. 
+
+This will save some from perishing before spring, but by then they will all learn to rely on the caregivers."
+
+[sub_resource type="Resource" id="Resource_tm7ei"]
+script = ExtResource("10_m1vfy")
+card_type = ExtResource("9_xbq5b")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_jasa4"]
+script = ExtResource("12_xoen5")
+aspect_type = ExtResource("11_3a4n5")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_e4u0r"]
+script = ExtResource("5_a2ttv")
+markedup_text = "Remove the berries."
+requirement = SubResource("Resource_jasa4")
+outcome = SubResource("Resource_tm7ei")
+markedup_result_text = "Unwilling to risk any more birds dying, the caretakers cut the clusters of berries off the bushes.
+
+The birds, unable to find other food sources, soon leave the reserve. Who knows how this will affect the rest of the wildlife."
+
+[sub_resource type="Resource" id="Resource_8a1x2"]
+script = ExtResource("10_m1vfy")
+card_type = ExtResource("13_awlcl")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_wiauj"]
+script = ExtResource("12_xoen5")
+aspect_type = ExtResource("14_7a6h5")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_bvdnt"]
+script = ExtResource("5_a2ttv")
+markedup_text = "Transplant other fruiting plants."
+requirement = SubResource("Resource_wiauj")
+outcome = SubResource("Resource_8a1x2")
+markedup_result_text = "After a thorough search, the caretakers realize that some settlers grow roses as decorations. By winter their flowers are long gone, but the rose hips could serve as food for the birds.
+
+The caretakers recruit help and spend weeks transplanting the roses into the forest, close to the nandina bushes.
+
+Their plan proves successful, and soon the birds learn to augment their diet, making it through the winter successfully."
+
+[sub_resource type="Resource" id="Resource_7r458"]
+script = ExtResource("10_m1vfy")
+card_type = ExtResource("15_sdlif")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_nxral"]
+script = ExtResource("5_a2ttv")
+markedup_text = "Leave them be."
+outcome = SubResource("Resource_7r458")
+markedup_result_text = "The caretakers decide to allow nature to take its course.
+
+Some birds do not survive the winter, but in time the flock learns to be more discerning of their food sources."
+
+[sub_resource type="Resource" id="Resource_1kj14"]
+script = ExtResource("3_k7kfg")
+markedup_text = "It has been a harsh winter, and the caretakers of the wildlife sanctuary are concerned. Food has been scarce for many of the animals in their care.
+
+They become especially worried after seeing birds relying on the bright red nandina berries for nourishment. Despite their beauty, the berries are toxic if they are the birds' only food source. Several have already fallen ill."
+background_image = SubResource("Resource_o703y")
+choices = Array[ExtResource("5_a2ttv")]([SubResource("Resource_yy33d"), SubResource("Resource_e4u0r"), SubResource("Resource_bvdnt")])
+exit_choice = SubResource("Resource_nxral")
+
+[resource]
+script = ExtResource("2_3qds6")
+default_spot_upgrade = ExtResource("1_4pxp4")
+event_id = "bird_berries"
+event_name = "Bird Food"
+season_filter = 4
+steps = Array[ExtResource("3_k7kfg")]([SubResource("Resource_1kj14")])
+categories = Array[int]([3])
