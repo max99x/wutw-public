@@ -25,7 +25,6 @@ static func get_season_name(season_type: SeasonType) -> String:
 
 func setup_initial_season(run: Run) -> void:
 	if GlobalSaveGame.get_main_quest_progress() < SaveGame.MainQuestProgress.P120_ESTABLISHED_CAPITAL:
-		run.get_events_random().rand_int(0, 1)  # Advance to keep state consistent.
 		run.get_run_data().current_season = SeasonManager.SeasonType.SUMMER
 	else:
 		run.get_run_data().current_season = run.get_events_random().pick_weighted_dict(
