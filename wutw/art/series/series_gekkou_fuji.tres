@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("2_xupug")
 name = "100 Views of Mount Fuji"
-blurb = "This set of 95 known prints continues the long ukiyo-e tradition of depicting mount Fuji from various scenic and interesting locations. The mountain is usually not the focus of the image, but rather a small background detail."
+blurb = "This set of 95 known prints continues the long ukiyo-e tradition of depicting Mount Fuji from various scenic and interesting locations. The mountain is usually not the focus of the image, but rather a small background detail."
 start_year = 1900
 end_year = 1904
 artist = ExtResource("1_5rayg")

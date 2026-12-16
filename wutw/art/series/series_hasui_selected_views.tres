@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ArtSeries" format=3 uid="uid://dv4e50jd7cwmd"]
+
+[ext_resource type="Resource" uid="uid://ct3bagl44ln6h" path="res://art/artists/artist_hasui.tres" id="1_8h1ou"]
+[ext_resource type="Script" uid="uid://dwukodn1s8aar" path="res://art/art_series.gd" id="2_mhheo"]
+
+[resource]
+script = ExtResource("2_mhheo")
+name = "Selected Views of Japan"
+blurb = "This series depicts various landscapes throughout Japan, including both famous places ([url=art_style:meisho-e]meisho-e[/url]) and unknown rural and wilderness scenes."
+start_year = 1922
+end_year = 1926
+artist = ExtResource("1_8h1ou")
+link = "https://moku-hanga.org/kawase-hasui/series/selected-views-of-japan"
+metadata/_custom_type_script = "uid://dwukodn1s8aar"

@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="Artist" format=3 uid="uid://bla7vwr3dvkfm"]
 
 [ext_resource type="Script" uid="uid://dht2n55p5x21w" path="res://art/art_school.gd" id="1_1u0jt"]
+[ext_resource type="Resource" uid="uid://ddq7na42mxkoy" path="res://art/schools/school_utagawa.tres" id="2_hdd0h"]
 [ext_resource type="Script" uid="uid://bxxcxslxqv5g0" path="res://art/artist.gd" id="2_ivfcq"]
 
 [resource]
@@ -12,4 +13,5 @@ In 1882, together with [url=artist:Tsukioka Yoshitoshi]Tsukioka Yoshitoshi[/url]
 birth_year = 1863
 death_year = 1941
 link = "https://en.wikipedia.org/wiki/Arai_Yoshimune"
+schools = Array[ExtResource("1_1u0jt")]([ExtResource("2_hdd0h")])
 metadata/_custom_type_script = "uid://bxxcxslxqv5g0"

@@ -3,6 +3,7 @@
 [ext_resource type="Resource" uid="uid://ct3bagl44ln6h" path="res://art/artists/artist_hasui.tres" id="1_nmwvi"]
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_nmwvi"]
 [ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_61f6w"]
+[ext_resource type="Resource" uid="uid://dv4e50jd7cwmd" path="res://art/series/series_hasui_selected_views.tres" id="4_61f6w"]
 [ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="4_yjnxt"]
 [ext_resource type="Resource" uid="uid://qykm4cyua7ra" path="res://art/styles/style_shin_hanga.tres" id="5_tcqak"]
 [ext_resource type="Resource" uid="uid://dyx8q8iako05e" path="res://art/styles/style_meisho.tres" id="6_61f6w"]
@@ -22,6 +23,7 @@ metadata/_custom_type_script = "uid://c7u2t141hgkj5"
 script = ExtResource("3_61f6w")
 original_image = SubResource("Resource_bcsnl")
 piece_name = "Kujukushima, Shimabara"
+series = ExtResource("4_61f6w")
 artist = ExtResource("1_nmwvi")
 styles = Array[ExtResource("4_yjnxt")]([ExtResource("5_tcqak"), ExtResource("6_61f6w")])
 actual_start_year = 1922

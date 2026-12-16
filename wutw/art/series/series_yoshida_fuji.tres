@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ArtSeries" format=3 uid="uid://wnmt2gxs8fo4"]
+
+[ext_resource type="Resource" uid="uid://da3lmalbxjxhx" path="res://art/artists/artist_yoshida.tres" id="1_orxxe"]
+[ext_resource type="Script" uid="uid://dwukodn1s8aar" path="res://art/art_series.gd" id="2_mje7r"]
+
+[resource]
+script = ExtResource("2_mje7r")
+name = "10 Views of Mount Fuji"
+blurb = "This set of 10 prints revisits the classic subject of Fuji from a variety of perspectives atmospheric conditions, including unusual viewpoints such as from above a sea of clouds."
+start_year = 1926
+end_year = 1928
+artist = ExtResource("1_orxxe")
+link = "https://hiroshiyoshida.art/product-category/ten-views-of-fuji/"
+metadata/_custom_type_script = "uid://dwukodn1s8aar"
