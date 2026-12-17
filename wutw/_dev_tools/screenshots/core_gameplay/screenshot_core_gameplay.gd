@@ -4,6 +4,7 @@ extends Node2D
 
 func _ready() -> void:
 	GlobalGameSettings.read_only = true
+	GlobalSaveGame.read_only = true
 	GameSettings.Interface.tooltip_speed.set_value(.001)
 	GlobalContextHighlight.enabled = false
 	GlobalSaveGame.init_new_game(2)
@@ -15,13 +16,20 @@ func _ready() -> void:
 	run.run_config = RunConfig.new()
 	run.run_config.run_type = RunSetup.get_default_run_type()
 	run.run_config.starting_cards = GlobalSaveGame.get_run_starting_deck()
-	run.run_config.run_seed = 12
+	run.run_config.run_seed = 13
 	GlobalUI.add_layer_content(run, UI.Layer.GAME)
+	run.get_run_data().current_season = SeasonManager.SeasonType.WINTER
+	run.get_map().get_season_manager().instant_transition(run)
 	var map := run.get_map()
 	await map.cloud_generation_finished
 
 	# Start stage.
-	run.debug_create_settlement(Vector2i(90, 70))
+	run.debug_create_settlement(Vector2i(120, 60))
+	run._current_settlement.state.goal.bonus_requirements = {
+		BonusType.get_bonus_type_by_id('adventure'): 30,
+		BonusType.get_bonus_type_by_id('harmony'): 55,
+	}
+	run.get_stage_goal_tracker().goal = run._current_settlement.state.goal
 	run.set_state(RunData.State.STAGE)
 	await get_tree().process_frame
 
@@ -35,9 +43,8 @@ func _ready() -> void:
 		await get_tree().create_timer(0.25).timeout
 	await get_tree().create_timer(3.0).timeout
 
-	map.instant_focus_location(run._current_settlement.state.map_location + Vector2(10, -18), map.max_zoom)
 	await get_tree().create_timer(3.0).timeout
-	var card := run.get_current_stage().get_card_deck().get_hand_cards()[-1]
+	var card := run.get_current_stage().get_card_deck().get_hand_cards()[1]
 	card.is_selected = true
 	card.drag_started.emit()
 	Input.warp_mouse(Vector2(1320, 190))
