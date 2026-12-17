@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Artist" format=3 uid="uid://cs8ngavrteu0x"]
+
+[ext_resource type="Script" uid="uid://dht2n55p5x21w" path="res://art/art_school.gd" id="1_1ctvm"]
+[ext_resource type="Script" uid="uid://bxxcxslxqv5g0" path="res://art/artist.gd" id="2_drgsi"]
+
+[resource]
+script = ExtResource("2_drgsi")
+name = "Uehara Kōnen"
+blurb = "Uehara Kōnen was a painter and print designer from Tōkyo, known for tranquil landscapes.
+
+He studied under Kajita Hanko and Matsumoto Fūko in the Yōsai tradition, and was active in organizing exhibitions.
+
+He is reported to have been prolific, although most of his prints have been lost in the 1923 Great Kantō earthquake."
+birth_year = 1877
+death_year = 1940
+link = "https://printjapan.com/artists/uehara-konen"
+metadata/_custom_type_script = "uid://bxxcxslxqv5g0"

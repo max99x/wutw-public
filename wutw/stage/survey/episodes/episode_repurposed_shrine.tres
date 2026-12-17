@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://b56ibi6w326p3"]
 
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_hpu62"]
+[ext_resource type="Resource" uid="uid://cxb8ceg1lye3p" path="res://art/pieces/piece_takashi_lake_shibayama.tres" id="1_k1mdq"]
 [ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_k1mdq"]
 [ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_a25p4"]
 [ext_resource type="Resource" uid="uid://begvnkwoyu3nf" path="res://aspects/types/craft/aspect_craft.tres" id="4_0phkd"]
@@ -94,4 +95,5 @@ text = "The scouts pass by a tiny old shrine on the bank of a stream, its paint 
 
 The leader of the group wants to break it down to make another sled for carrying supplies, but the rest of the scouts are aghast at the idea."
 background_image = SubResource("Resource_kcpb3")
+background_credit = ExtResource("1_k1mdq")
 choices = Array[ExtResource("2_k1mdq")]([SubResource("Resource_trj1l"), SubResource("Resource_23g6c"), SubResource("Resource_ixw7l"), SubResource("Resource_ycelp")])

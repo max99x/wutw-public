@@ -3,6 +3,7 @@
 [ext_resource type="Resource" uid="uid://c7u2mcuw020le" path="res://stage/spots/hill/upgrade_hill_1_bamboo_grove.tres" id="1_ytqtf"]
 [ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_4suun"]
 [ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_nvate"]
+[ext_resource type="Resource" uid="uid://cgtcrewkq4g40" path="res://art/pieces/piece_harunobu_snow_bamboo.tres" id="4_4suun"]
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_h0srw"]
 [ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_i88ca"]
 [ext_resource type="Resource" uid="uid://c66puv2koldp1" path="res://bonuses/types/bonus_food.tres" id="6_s8g1p"]
@@ -112,6 +113,7 @@ markedup_text = "The grove keeper is clearing debris from a recent storm, swingi
 
 As she clears the snow further, she manages to uncover more shoots breaking through the ground nearby. To find bamboo sprouting in the middle of winter is surely a miracle."
 background_image = SubResource("Resource_0wbtk")
+background_credit = ExtResource("4_4suun")
 choices = Array[ExtResource("5_i88ca")]([SubResource("Resource_acvel"), SubResource("Resource_a48qq"), SubResource("Resource_hd5kt")])
 exit_choice = SubResource("Resource_h2fl6")
 

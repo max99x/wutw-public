@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://cu5wte1uc2e2m"]
 
+[ext_resource type="Resource" uid="uid://ct51lrqbeyaiw" path="res://art/pieces/piece_gekkou_monkeys.tres" id="1_7tvxv"]
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_kel6k"]
 [ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_7tvxv"]
 [ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_sr8na"]
@@ -85,4 +86,5 @@ Before their argument gets too heated, they notice their supplies stuffed into a
 The hollow is surrounded by a troop of monkeys guarding their loot.
 "
 background_image = SubResource("Resource_2t0k8")
+background_credit = ExtResource("1_7tvxv")
 choices = Array[ExtResource("2_7tvxv")]([SubResource("Resource_dxej0"), SubResource("Resource_unljh"), SubResource("Resource_4w8im"), SubResource("Resource_qgs6d")])

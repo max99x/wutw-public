@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://cvd2dtmbnacmo"]
+
+[ext_resource type="Resource" uid="uid://yjfelh4rlkwm" path="res://art/artists/artist_goyou.tres" id="1_7nbj6"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_0688j"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_6xhr1"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="4_flguj"]
+[ext_resource type="Resource" uid="uid://qykm4cyua7ra" path="res://art/styles/style_shin_hanga.tres" id="5_0iwta"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_0688j")
+_texture_path = "uid://chw24qn6jfmxh"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_0688j")
+_texture_path = "uid://d38owukq3twfn"
+_is_horizontal = true
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_6xhr1")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "Mount Ibuki In Snow"
+artist = ExtResource("1_7nbj6")
+styles = Array[ExtResource("4_flguj")]([ExtResource("5_0iwta")])
+actual_start_year = 1920
+actual_end_year = 1920
+edits_description = "Only the copse of trees on the right was used."
+final_image_tex = SubResource("Resource_h6dpt")
+province = 54
+blurb = "Depicts a river zig-zagging through a snowy landscape. Mount Ibuki appears as a silhouette against a gray sky in the background.
+
+The scene was sketched from a halted train between Kōbe and Tōkyo in December, 1919.
+
+Although it is a [url=art_style:shin-hanga]shin-hanga[/url] print, the style is very reminiscent of traditional Edo-period prints."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

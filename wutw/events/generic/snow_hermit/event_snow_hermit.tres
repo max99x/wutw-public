@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_tcpas"]
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_dd87x"]
 [ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_jq568"]
+[ext_resource type="Resource" uid="uid://bbxoty2xirll8" path="res://art/pieces/piece_yoshimune_holy_law.tres" id="5_tcpas"]
 [ext_resource type="Resource" uid="uid://d6d62exol8mf" path="res://cards/tier6/card_isolate.tres" id="6_4dixr"]
 [ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="7_iu6p5"]
 [ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="8_713if"]
@@ -133,6 +134,7 @@ Inside they find an old hermit, who wasn't part of the expedition. Frail and wor
 
 When he finally opens his mouth, the words tumble out in an avalanche, as he admits to fleeing his shard and leaving his family behind to escape a plague that had consumed his town. He seems to believe it had been a punishment for his sins, and considers his exile a repentance."
 background_image = SubResource("Resource_mvpvm")
+background_credit = ExtResource("5_tcpas")
 choices = Array[ExtResource("5_jq568")]([SubResource("Resource_5d4g2"), SubResource("Resource_hjvko"), SubResource("Resource_2vbg7")])
 exit_choice = SubResource("Resource_305p4")
 

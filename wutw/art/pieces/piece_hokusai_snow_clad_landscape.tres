@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://b0jxg08437x7i"]
+
+[ext_resource type="Resource" uid="uid://deawdr5pl5sht" path="res://art/artists/artist_hokusai.tres" id="1_qi6ky"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_yoms1"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_shibc"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="5_21fkb"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_yoms1")
+_texture_path = "uid://cuwvhvdedgo6"
+_is_horizontal = true
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_yoms1")
+_texture_path = "uid://b81u3vnj74mer"
+_is_horizontal = true
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_shibc")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "A Snow–clad Landscape with Gray Clouds"
+artist = ExtResource("1_qi6ky")
+actual_start_year = 1799
+actual_end_year = 1801
+date_type = 1
+edits_description = "The image was cropped."
+final_image_tex = SubResource("Resource_h6dpt")
+blurb = "Depicts a snowy scene featuring a hut next to a stream with a bridge over it, with fog obscuring much of the surrounding landscape.
+
+This print is signed Sōri Aratame, which is a name Hokusai used around 1800."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

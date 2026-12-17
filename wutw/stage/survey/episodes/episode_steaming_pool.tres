@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://dqwo0qbwn00ld"]
 
+[ext_resource type="Resource" uid="uid://dh3lpceqkp8ao" path="res://art/pieces/piece_hasui_kayagafuchi.tres" id="1_d837q"]
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_njx2g"]
 [ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_d837q"]
 [ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_kp4fx"]
@@ -86,4 +87,5 @@ text = "The team comes upon a little steaming pool nestled among the snowy lands
 
 The crystal-clear water is pleasantly warm, and the surrounding rocks are covered with vibrant orange moss."
 background_image = SubResource("Resource_6kyn1")
+background_credit = ExtResource("1_d837q")
 choices = Array[ExtResource("2_d837q")]([SubResource("Resource_gtqy1"), SubResource("Resource_tpp34"), SubResource("Resource_v5xqb"), SubResource("Resource_s7b4s")])

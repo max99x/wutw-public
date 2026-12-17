@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://o7tl1xph68ru"]
 
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_6u2dh"]
+[ext_resource type="Resource" uid="uid://b0jxg08437x7i" path="res://art/pieces/piece_hokusai_snow_clad_landscape.tres" id="1_er852"]
 [ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_er852"]
 [ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_a2g35"]
 [ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="4_5iouj"]
@@ -106,4 +107,5 @@ Every surface around them is sparkling, making their eyes water with the unbeara
 
 Despite the beauty, they are nearly blinded, and find it challenging to look anywhere but down."
 background_image = SubResource("Resource_2qldh")
+background_credit = ExtResource("1_er852")
 choices = Array[ExtResource("2_er852")]([SubResource("Resource_l6qcf"), SubResource("Resource_17fh8"), SubResource("Resource_tha7n"), SubResource("Resource_dntow")])

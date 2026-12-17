@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://bkyd8b52cm2jd"]
 
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_alj52"]
+[ext_resource type="Resource" uid="uid://dvopaadistml7" path="res://art/pieces/piece_hiroshige_wada.tres" id="1_amvru"]
 [ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_amvru"]
 [ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_vt7iq"]
 [ext_resource type="Resource" uid="uid://dgd4xg64jr3k0" path="res://aspects/types/spirit/aspect_spirit.tres" id="4_6l2ec"]
@@ -110,4 +111,5 @@ text = "The scouts have been climbing an ancient stair through a mountain pass a
 
 Ahead is nothing but an expanse of white snow carpeting the slope. Some among the group argue that the slope is gentle enough to descend using sleds, while the others consider it far too dangerous."
 background_image = SubResource("Resource_rqed2")
+background_credit = ExtResource("1_amvru")
 choices = Array[ExtResource("2_amvru")]([SubResource("Resource_mg8t0"), SubResource("Resource_6vvhe"), SubResource("Resource_5f6m6"), SubResource("Resource_4lqg3")])

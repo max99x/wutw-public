@@ -3,6 +3,7 @@
 [ext_resource type="Resource" uid="uid://bphp08b0lalpe" path="res://stage/spots/forest/upgrade_forest_2_wildlife_sanctuary.tres" id="1_4pxp4"]
 [ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_3qds6"]
 [ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_k7kfg"]
+[ext_resource type="Resource" uid="uid://gfj6g4552s0o" path="res://art/pieces/piece_koson_nanten.tres" id="4_3qds6"]
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_cmqcv"]
 [ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_a2ttv"]
 [ext_resource type="Resource" uid="uid://c66puv2koldp1" path="res://bonuses/types/bonus_food.tres" id="6_xtkkw"]
@@ -107,6 +108,7 @@ markedup_text = "It has been a harsh winter, and the caretakers of the wildlife 
 
 They become especially worried after seeing birds relying on the bright red nandina berries for nourishment. Despite their beauty, the berries are toxic if they are the birds' only food source. Several have already fallen ill."
 background_image = SubResource("Resource_o703y")
+background_credit = ExtResource("4_3qds6")
 choices = Array[ExtResource("5_a2ttv")]([SubResource("Resource_yy33d"), SubResource("Resource_e4u0r"), SubResource("Resource_bvdnt")])
 exit_choice = SubResource("Resource_nxral")
 

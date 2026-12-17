@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://brnt0uoubk4g5"]
 
+[ext_resource type="Resource" uid="uid://cmg52usi1gp85" path="res://art/pieces/piece_kounen_towing_boat.tres" id="1_4d0oe"]
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_fjvwu"]
 [ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_4d0oe"]
 [ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_rf3mp"]
@@ -92,4 +93,5 @@ text = "The scouts are walking along the bank of a frozen river when a blizzard 
 
 On the other bank is a copse of trees, enough to provide a bit of shelter from the freezing winds. The explorers could try crossing the ice, or keep going in hope of reaching the ancient bridge visible on the horizon."
 background_image = SubResource("Resource_08dhh")
+background_credit = ExtResource("1_4d0oe")
 choices = Array[ExtResource("2_4d0oe")]([SubResource("Resource_cc1q6"), SubResource("Resource_h7vqp"), SubResource("Resource_1vipy"), SubResource("Resource_5gs0s")])

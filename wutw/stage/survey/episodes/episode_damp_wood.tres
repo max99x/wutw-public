@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="SurveyEpisode" format=3 uid="uid://4s2wkvvwetqm"]
 
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="1_0kfms"]
+[ext_resource type="Resource" uid="uid://dimmjj8emjwjh" path="res://art/pieces/piece_yoshida_lake_kawaguchi.tres" id="1_6xy7k"]
 [ext_resource type="Script" uid="uid://dlmpygdk2j680" path="res://stage/survey/survey_choice.gd" id="2_6xy7k"]
 [ext_resource type="Script" uid="uid://du42tf0sp171d" path="res://aspects/types/aspect_type.gd" id="3_x5wqn"]
 [ext_resource type="Resource" uid="uid://begvnkwoyu3nf" path="res://aspects/types/craft/aspect_craft.tres" id="4_s3tda"]
@@ -81,4 +82,5 @@ They manage to save the food, but all their kindling is soggy, and so is all the
 
 The scouts still need to find a way to light a fire."
 background_image = SubResource("Resource_s4gys")
+background_credit = ExtResource("1_6xy7k")
 choices = Array[ExtResource("2_6xy7k")]([SubResource("Resource_icrk3"), SubResource("Resource_dskii"), SubResource("Resource_wqinu"), SubResource("Resource_sg43m")])

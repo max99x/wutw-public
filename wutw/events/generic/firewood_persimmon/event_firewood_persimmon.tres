@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_ri0qo"]
 [ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_jv6bt"]
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_nvdgo"]
+[ext_resource type="Resource" uid="uid://c1v2ho54jd2wf" path="res://art/pieces/piece_shousou_firewood.tres" id="4_ri0qo"]
 [ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_hmjs1"]
 [ext_resource type="Resource" uid="uid://br87onrn3vqme" path="res://cards/tier0/card_fruit.tres" id="6_3wq5a"]
 [ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="7_uxpn4"]
@@ -104,6 +105,7 @@ markedup_text = "A firewood gatherer took a different route back to the settleme
 
 As she is carrying the unexpected bounty back, she is considering what to do with it. Her family could use the treat, but the winter has been hard for everyone, and other households are struggling to make their provisions last until spring."
 background_image = SubResource("Resource_umkc5")
+background_credit = ExtResource("4_ri0qo")
 choices = Array[ExtResource("5_hmjs1")]([SubResource("Resource_0pim7"), SubResource("Resource_wq14w"), SubResource("Resource_a18yd")])
 exit_choice = SubResource("Resource_dawh5")
 

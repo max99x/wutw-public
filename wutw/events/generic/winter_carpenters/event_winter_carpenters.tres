@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_np6yk"]
 [ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_nvmys"]
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_fm08t"]
+[ext_resource type="Resource" uid="uid://bigswll2hpo6o" path="res://art/pieces/piece_kunisada_ishiyama_temple.tres" id="4_np6yk"]
 [ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_r0b7o"]
 [ext_resource type="Resource" uid="uid://be18doyt0j73d" path="res://relics/common/paddle_fan/relic_paddle_fan.tres" id="6_m1pql"]
 [ext_resource type="Script" uid="uid://c72da5id7avtu" path="res://events/system/outcomes/add_relic/event_outcome_add_relic.gd" id="7_i7ph3"]
@@ -109,6 +110,7 @@ Today, they invite a master wood carver to share his insight. Rather than giving
 
 \"What is the perfect shape for this block?\" he asks."
 background_image = SubResource("Resource_htpl4")
+background_credit = ExtResource("4_np6yk")
 choices = Array[ExtResource("5_r0b7o")]([SubResource("Resource_eiv1w"), SubResource("Resource_kqawx"), SubResource("Resource_rkutv")])
 exit_choice = SubResource("Resource_sx4aj")
 

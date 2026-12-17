@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://cgtcrewkq4g40"]
+
+[ext_resource type="Resource" uid="uid://c2debgpslfbem" path="res://art/artists/artist_harunobu.tres" id="1_dlbaa"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_dlbaa"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_b114g"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="4_3jjy5"]
+[ext_resource type="Resource" uid="uid://b6lf01cf5d0ln" path="res://art/styles/style_mitate.tres" id="5_b114g"]
+[ext_resource type="Resource" uid="uid://dfcj7ii7wl342" path="res://art/styles/style_bijinga.tres" id="6_3jjy5"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_dlbaa")
+_texture_path = "uid://cmgvh8mrw5s8d"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_dlbaa")
+_texture_path = "uid://dum6nv7536ap4"
+_is_horizontal = false
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_b114g")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "Woman Digging Bamboo Shoots in the Snow"
+artist = ExtResource("1_dlbaa")
+styles = Array[ExtResource("4_3jjy5")]([ExtResource("5_b114g"), ExtResource("6_3jjy5")])
+actual_start_year = 1765
+actual_end_year = 1765
+date_type = 1
+final_image_tex = SubResource("Resource_h6dpt")
+blurb = "Depicts a young woman using a mattock to dig up bamboo shoots in a snowy setting.
+
+This was a New Year's calendar print based on the Chinese tale of Meng Zong, from the collection Twenty-Four Paragons of Filial Piety. In the tale, a young man is asked by his sick mother for a bamboo shoot soup, and finding no shoots in the middle of winter, breaks down crying, only for bamboo shoots to miraculously sprout from the frozen ground.
+
+The Mōsō bamboo species is named after this tale."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://cmg52usi1gp85"]
+
+[ext_resource type="Resource" uid="uid://cs8ngavrteu0x" path="res://art/artists/artist_kounen.tres" id="1_11car"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_x7f7w"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_vxyqx"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="4_plh45"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_x7f7w")
+_texture_path = "uid://b12t6dqya567f"
+_is_horizontal = true
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_x7f7w")
+_texture_path = "uid://ds0awrdo0gvqe"
+_is_horizontal = true
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_vxyqx")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "Towing Boats in Winter"
+artist = ExtResource("1_11car")
+actual_start_year = 1922
+actual_end_year = 1922
+edits_description = "The houses were turned into snowdrifts and the image was cropped."
+final_image_tex = SubResource("Resource_h6dpt")
+blurb = "Depicts figures in snow-covered straw coats plodding through a grey, snowy landscape. They stoop forward pulling on lines attached to a boat outside the frame."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

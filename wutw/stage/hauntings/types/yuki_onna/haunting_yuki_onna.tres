@@ -5,6 +5,8 @@
 [ext_resource type="Resource" uid="uid://c5xo0cfu3q6c0" path="res://cards/tier6/card_frozen.tres" id="3_cdy46"]
 [ext_resource type="Script" uid="uid://777usfqcjmox" path="res://stage/hauntings/effects/haunting_effect_add_card.gd" id="4_x60t0"]
 [ext_resource type="Texture2D" uid="uid://7iqbo3jvtd7" path="res://stage/hauntings/types/yuki_onna/haunting_yuki_onna.png" id="5_mbopg"]
+[ext_resource type="Resource" uid="uid://c0nwsv1y0x23m" path="res://art/pieces/piece_bakemono_yuki_onna.tres" id="5_x60t0"]
+[ext_resource type="Resource" uid="uid://cvd2dtmbnacmo" path="res://art/pieces/piece_goyou_mount_ibuki.tres" id="6_mbopg"]
 [ext_resource type="Texture2D" uid="uid://chw24qn6jfmxh" path="res://stage/hauntings/types/yuki_onna/haunting_yuki_onna_realistic_extreme_cold.png" id="6_pv1ug"]
 [ext_resource type="Script" uid="uid://ckufokw5lk1yq" path="res://cards/abilities/card_ability_draw.gd" id="9_48kjm"]
 [ext_resource type="Resource" uid="uid://j5k23kvamui4" path="res://bonuses/types/bonus_adventure.tres" id="9_k6glu"]
@@ -36,7 +38,9 @@ description = "The snowstorms hide the Yuki Onna, beautiful pale maidens who lur
 description_realistic = "Extreme cold has all but stopped work here. People straying away from a fire or a warm shelter risk developing frostbite."
 description_long = "Settlers wandering into the blizzard report meeting Yuki Onna, beautiful women with snow-white skin and long black hair. They lead people deeper and deeper into the snowstorm, then turn on them, freezing them in place with their embrace and sucking the warmth from their breath. The victims of a Yuki Onna are found turned into lifeless husks, with blackened flesh and blank, staring eyes."
 image_small = ExtResource("5_mbopg")
+image_credit = ExtResource("5_x60t0")
 image_small_realistic = ExtResource("6_pv1ug")
+image_realistic_credit = ExtResource("6_mbopg")
 season_filter = 4
 base_aspect_types = Array[ExtResource("1_donxd")]([ExtResource("2_bl2lg")])
 extra_aspect_type = ExtResource("2_bl2lg")

@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_jq45u"]
 [ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_aw0am"]
 [ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_jbxsw"]
+[ext_resource type="Resource" uid="uid://d2htpvfmtw4b5" path="res://art/pieces/piece_hasui_inokashira.tres" id="4_jq45u"]
 [ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_fb3o6"]
 [ext_resource type="Resource" uid="uid://dgd4xg64jr3k0" path="res://aspects/types/spirit/aspect_spirit.tres" id="6_a0cyg"]
 [ext_resource type="Script" uid="uid://doingr4y56xed" path="res://events/system/outcomes/remove_card/event_outcome_remove_card.gd" id="7_dspo5"]
@@ -75,6 +76,7 @@ markedup_text = "The snowfall is heavy this winter, and the lake shrine hasn't s
 
 He recognizes her as a widow whose husband drowned in a recent storm. In her grief, she rages against the heavens. She demands to know why the Enlightened One has allowed her loved one to die."
 background_image = SubResource("Resource_xmgqx")
+background_credit = ExtResource("4_jq45u")
 choices = Array[ExtResource("5_fb3o6")]([SubResource("Resource_jq7e8"), SubResource("Resource_0068p"), SubResource("Resource_4koia")])
 exit_choice = SubResource("Resource_4c5p4")
 

@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://bbxoty2xirll8"]
+
+[ext_resource type="Resource" uid="uid://bla7vwr3dvkfm" path="res://art/artists/artist_yoshimune.tres" id="1_x1682"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_4l0nd"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_sq61i"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="4_eq1vc"]
+[ext_resource type="Resource" uid="uid://cg3uma80dh6ro" path="res://art/styles/style_rekishi.tres" id="5_0tl2s"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_4l0nd")
+_texture_path = "uid://bhfe2i7u3wlwr"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_4l0nd")
+_texture_path = "uid://cnvkvwqxpy2n2"
+_is_horizontal = false
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_sq61i")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "Auspicious Sign of the Wonderful Dharma"
+artist = ExtResource("1_x1682")
+styles = Array[ExtResource("4_eq1vc")]([ExtResource("5_0tl2s")])
+actual_start_year = 1892
+actual_end_year = 1892
+date_type = 1
+final_image_tex = SubResource("Resource_h6dpt")
+blurb = "Depicts the famous 13th-century priest Nichiren seated in a snow-covered hut, presumably reciting the Lotus Sutra.
+
+It is unclear which specific episode of Nichiren's life this prints illustrates. Some online sources cite a miraculously averted assassination attempt, but that does not match any recorded stories."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://gfj6g4552s0o"]
+
+[ext_resource type="Resource" uid="uid://12u6lu1mgtd" path="res://art/artists/artist_koson.tres" id="1_b418i"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_b418i"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_lvlsa"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="4_wyfm2"]
+[ext_resource type="Resource" uid="uid://qykm4cyua7ra" path="res://art/styles/style_shin_hanga.tres" id="5_bmu12"]
+[ext_resource type="Resource" uid="uid://igvcta0ujypy" path="res://art/styles/style_kacho.tres" id="6_lvlsa"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_b418i")
+_texture_path = "uid://cqk1qun80f1j1"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_b418i")
+_texture_path = "uid://dfobpbchy3u1l"
+_is_horizontal = false
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_lvlsa")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "Nanten Bush and Fly-catchers in Snow"
+artist = ExtResource("1_b418i")
+styles = Array[ExtResource("4_wyfm2")]([ExtResource("5_bmu12"), ExtResource("6_lvlsa")])
+actual_start_year = 1929
+actual_end_year = 1929
+final_image_tex = SubResource("Resource_h6dpt")
+blurb = "Depicts flycatchers perched among bunches of nandina berries covered with a layer of snow.
+
+Nandina, also known as heavenly bamboo despite being unrelated to bamboo, is a traditional symbol of winter in Japan, used in wintertime ikebana arrangements. It also symbolizes fortune, as its Japanese name, nanten, is a homophone for \"turning difficulty around\".
+
+The berries are toxic due to cyanide content, especially when unripe."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

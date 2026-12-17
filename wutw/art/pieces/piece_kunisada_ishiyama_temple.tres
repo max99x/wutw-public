@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://bigswll2hpo6o"]
+
+[ext_resource type="Resource" uid="uid://usget4gidtol" path="res://art/artists/artist_kunisada.tres" id="1_2wf8p"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_o3vbn"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_4687w"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="4_l1uer"]
+[ext_resource type="Resource" uid="uid://cg3uma80dh6ro" path="res://art/styles/style_rekishi.tres" id="5_o3vbn"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_o3vbn")
+_texture_path = "uid://pabm24gr5o61"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_o3vbn")
+_texture_path = "uid://c6u2waedo4muu"
+_is_horizontal = false
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_4687w")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "Ishiyama Temple in Omi Province, No. 13 on the Saikoku Pilgrimage Route"
+artist = ExtResource("1_2wf8p")
+styles = Array[ExtResource("4_l1uer")]([ExtResource("5_o3vbn")])
+actual_start_year = 1858
+actual_end_year = 1858
+date_type = 1
+edits_description = "Only the sitting monk was used."
+final_image_tex = SubResource("Resource_h6dpt")
+province = 54
+blurb = "Depicts the 8th-century monk Rōben meeting a mysterious old man who confirms that their meeting place is an appropriate site for a temple to Nyoirin Kannon.
+
+The top part depicts [url=https://en.wikipedia.org/wiki/Ishiyama-dera]Ishiyama temple[/url] in Ōmi province (present-day Ōtsu, Shiga prefecture), which was built as a result. The temple is the 13th stop on the Saigoku Kannon Pilgrimage route.
+
+The text tells the story of Rōben praying on Emperor Shōmu's behalf to the wrathful deity Zaō Gongen for gold to gilt a Buddha statue. The deity refuses, but directs the monk to Ōmi province to pray to Kannon instead. When Rōben does so, gold is first discovered in Japan.
+
+This print was a collaboration with [url=artist:Utagawa Hiroshige II]Utagawa Hiroshige II[/url]. Kunisada did the human figures, while Hiroshige II did the landscape insets."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

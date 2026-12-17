@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://dh3lpceqkp8ao"]
+
+[ext_resource type="Resource" uid="uid://ct3bagl44ln6h" path="res://art/artists/artist_hasui.tres" id="1_pcbqv"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_cxgnq"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_k10h0"]
+[ext_resource type="Resource" uid="uid://dv4e50jd7cwmd" path="res://art/series/series_hasui_selected_views.tres" id="4_h7upv"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="5_nclqm"]
+[ext_resource type="Resource" uid="uid://qykm4cyua7ra" path="res://art/styles/style_shin_hanga.tres" id="7_de8lb"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_cxgnq")
+_texture_path = "uid://c5lh5jeh43xag"
+_is_horizontal = true
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_cxgnq")
+_texture_path = "uid://biciro5780b1x"
+_is_horizontal = true
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_k10h0")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "The Kayagafuchi Rapids in Nagato Gorge"
+series = ExtResource("4_h7upv")
+artist = ExtResource("1_pcbqv")
+styles = Array[ExtResource("5_nclqm")]([ExtResource("7_de8lb")])
+actual_start_year = 1922
+actual_end_year = 1922
+edits_description = "The image was cropped."
+final_image_tex = SubResource("Resource_h6dpt")
+province = 27
+blurb = "Depicts a pool of water, inexplicably still despite being part of rushing whitewater rapids, surrounded by fiery autumn foliage.
+
+The Kayaga Ravine in Yamaguchi prefecture remains well-maintained and easily accessible to tourists today."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

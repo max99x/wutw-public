@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://c1v2ho54jd2wf"]
+
+[ext_resource type="Resource" uid="uid://bn37ehmuhbro6" path="res://art/artists/artist_shousou.tres" id="1_xx4fi"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_cgidd"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_pjleu"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="4_gqlpq"]
+[ext_resource type="Resource" uid="uid://dfcj7ii7wl342" path="res://art/styles/style_bijinga.tres" id="6_gjoag"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_cgidd")
+_texture_path = "uid://cjxk2vrh30t6a"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_cgidd")
+_texture_path = "uid://bqy1kxeupcgd8"
+_is_horizontal = false
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_pjleu")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "Selling Firewood"
+artist = ExtResource("1_xx4fi")
+styles = Array[ExtResource("4_gqlpq")]([ExtResource("6_gjoag")])
+actual_start_year = 1908
+actual_end_year = 1908
+date_type = 1
+final_image_tex = SubResource("Resource_h6dpt")
+blurb = "Depicts a woman carrying bundles of brushwood on her back and a string of persimmons in her hand. Such firewood sellers were a staple of Edo-period villages, and often sold the wood on roadsides or brought it to town.
+
+This print served as the frontispiece for the magazine Bungei Kurabu, vol. 14 no. 15."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

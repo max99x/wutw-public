@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://ct51lrqbeyaiw"]
+
+[ext_resource type="Resource" uid="uid://cbw2e4ja2vgj1" path="res://art/artists/artist_gekkou.tres" id="1_ouoa4"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_ouoa4"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_23nf2"]
+[ext_resource type="Resource" uid="uid://bq270ls30sdj3" path="res://art/series/series_gekkou_fuji.tres" id="4_23nf2"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="5_y4qwt"]
+[ext_resource type="Resource" uid="uid://dyx8q8iako05e" path="res://art/styles/style_meisho.tres" id="6_asc84"]
+[ext_resource type="Resource" uid="uid://qykm4cyua7ra" path="res://art/styles/style_shin_hanga.tres" id="7_hmr4v"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_ouoa4")
+_texture_path = "uid://da4jh3bjwuufr"
+_is_horizontal = true
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_ouoa4")
+_texture_path = "uid://c8e7qtqsf2hrw"
+_is_horizontal = true
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_23nf2")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "Monkeys"
+series = ExtResource("4_23nf2")
+artist = ExtResource("1_ouoa4")
+styles = Array[ExtResource("5_y4qwt")]([ExtResource("6_asc84"), ExtResource("7_hmr4v")])
+actual_start_year = 1900
+actual_end_year = 1900
+date_type = 1
+edits_description = "The image was cropped."
+final_image_tex = SubResource("Resource_h6dpt")
+blurb = "Depicts a troop of monkeys hanging off the gnarled branches of a pine tree framing Mount Fuji in the background."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"
