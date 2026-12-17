@@ -116,7 +116,23 @@ func _on_ban_haunting_pressed(button: RunSetupHauntingButton) -> void:
 	dialog.title = (
 		tr('Choose a Challenge to Prevent') if Utils.is_realistic_era()
 		else tr('Choose a Haunting to Ward Against'))
+
+	var empty_choice := HAUNTING_BUTTON_SCENE.instantiate_loaded_scene() as RunSetupHauntingButton
+	empty_choice.empty_state_text = tr('None')
+	empty_choice.pressed.connect(func() -> void:
+		button.haunting_type = null
+		dialog.close()
+	)
+	dialog.buttons.append(empty_choice)
+
+	var skipped_hauntings: Array[HauntingType]
+	for other_button: RunSetupHauntingButton in %BannedHauntingsList.get_children():
+		if other_button != button and other_button.haunting_type:
+			skipped_hauntings.append(other_button.haunting_type)
+
 	for haunting_type in GlobalSaveGame.get_seen_hauntings():
+		if haunting_type in skipped_hauntings:
+			continue
 		var choice := HAUNTING_BUTTON_SCENE.instantiate_loaded_scene() as RunSetupHauntingButton
 		choice.empty_state_text = tr('None')
 		choice.haunting_type = haunting_type
@@ -125,13 +141,6 @@ func _on_ban_haunting_pressed(button: RunSetupHauntingButton) -> void:
 			dialog.close()
 		)
 		dialog.buttons.append(choice)
-	var empty_choice := HAUNTING_BUTTON_SCENE.instantiate_loaded_scene() as RunSetupHauntingButton
-	empty_choice.empty_state_text = tr('None')
-	empty_choice.pressed.connect(func() -> void:
-		button.haunting_type = null
-		dialog.close()
-	)
-	dialog.buttons.append(empty_choice)
 	GlobalUI.add_layer_content(dialog, UI.Layer.GAME_MENU_SUBMENU)
 
 func _on_pin_event_pressed(button: RunSetupEventButton) -> void:
@@ -146,7 +155,14 @@ func _on_pin_event_pressed(button: RunSetupEventButton) -> void:
 	)
 	dialog.buttons.append(empty_choice)
 
+	var skipped_events: Array[Event]
+	for other_button: RunSetupEventButton in %PinnedEventsList.get_children():
+		if other_button != button and other_button.event:
+			skipped_events.append(other_button.event)
+
 	for event: Event in Event.get_all_events().values():
+		if event in skipped_events:
+			continue
 		if not GlobalSaveGame.has_seen_event(event):
 			continue
 		if Event.Category.SECRET in event.categories:
