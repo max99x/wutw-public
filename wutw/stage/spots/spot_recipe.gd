@@ -5,7 +5,9 @@ extends Recipe
 enum State { AVAILABLE, ACTIVE, UNAVAILABLE, LOCKED_OUT }
 
 signal activated
+signal state_changed
 signal clicked  # Used only in the museum.
+signal middle_clicked  # For pinning plans.
 
 static var ASPECT_SLOT_SCENE := AsyncLoadedResource.new('res://aspects/slot/aspect_slot.tscn')
 
@@ -19,6 +21,7 @@ static var ASPECT_SLOT_SCENE := AsyncLoadedResource.new('res://aspects/slot/aspe
 		if state == value:
 			return
 		state = value
+		state_changed.emit()
 		if is_node_ready():
 			_update_state_style()
 @export var faded_out: bool = false:
@@ -303,3 +306,5 @@ func _gui_input(input_event: InputEvent) -> void:
 				if not GlobalSaveGame.has_seen_upgrade(spot_upgrade):
 					GlobalSaveGame.mark_upgrade_seen(spot_upgrade)  # We're looking at it now.
 				MuseumBrowser.open_museum_entry(spot_upgrade, GlobalUI.choose_dynamic_menu_layer())
+	elif mouse_event.button_index == MOUSE_BUTTON_MIDDLE:
+		middle_clicked.emit()

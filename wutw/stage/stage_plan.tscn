@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://btg2in7b0etfb"]
+
+[ext_resource type="Material" uid="uid://dx3qmo2m6ybh4" path="res://theme/panel/ukiyoe_panel_container_material.tres" id="1_xv7ub"]
+[ext_resource type="Theme" uid="uid://bneu0powe6n80" path="res://theme/theme_ukiyoe.tres" id="2_yh0l4"]
+[ext_resource type="StyleBox" uid="uid://d07v5v8gcmg2c" path="res://theme/panel/ukiyoe_panel_container_stylebox.tres" id="3_7o4bk"]
+[ext_resource type="Script" uid="uid://uy1qd3wqidse" path="res://stage/stage_plan.gd" id="4_3srpn"]
+[ext_resource type="FontVariation" uid="uid://b3smiw8fmrdc5" path="res://theme/fonts/presets/font_normal_spaced.tres" id="4_buedo"]
+[ext_resource type="PackedScene" uid="uid://njdji4l7s1q0" path="res://bonuses/bonus_counter.tscn" id="5_3srpn"]
+[ext_resource type="Resource" uid="uid://c66puv2koldp1" path="res://bonuses/types/bonus_food.tres" id="6_5xnv0"]
+[ext_resource type="Resource" uid="uid://cy2dl2p38ij23" path="res://bonuses/types/bonus_safety.tres" id="7_s5f8a"]
+[ext_resource type="Resource" uid="uid://c1q7ycgoyodvr" path="res://bonuses/types/bonus_beauty.tres" id="8_xv7ub"]
+[ext_resource type="Resource" uid="uid://c6itkj7qwdavt" path="res://bonuses/types/bonus_harmony.tres" id="9_yh0l4"]
+[ext_resource type="Resource" uid="uid://rysapqd7fyjl" path="res://bonuses/types/bonus_knowledge.tres" id="10_7o4bk"]
+[ext_resource type="Resource" uid="uid://j5k23kvamui4" path="res://bonuses/types/bonus_adventure.tres" id="11_3evbh"]
+[ext_resource type="Resource" uid="uid://bvf0fdy10l400" path="res://bonuses/types/bonus_productivity.tres" id="12_yi3vx"]
+
+[node name="StagePlan" type="PanelContainer" unique_id=1866286692]
+material = ExtResource("1_xv7ub")
+offset_right = 211.0
+offset_bottom = 124.0
+theme = ExtResource("2_yh0l4")
+theme_override_styles/panel = ExtResource("3_7o4bk")
+script = ExtResource("4_3srpn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=82266941]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=732980428]
+layout_mode = 2
+size_flags_horizontal = 6
+mouse_filter = 1
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_buedo")
+theme_override_font_sizes/font_size = 16
+text = "Plan"
+horizontal_alignment = 1
+
+[node name="Counters" type="HFlowContainer" parent="VBoxContainer" unique_id=2040532293]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+last_wrap_alignment = 2
+
+[node name="Counter_Food" parent="VBoxContainer/Counters" unique_id=1404437256 instance=ExtResource("5_3srpn")]
+custom_minimum_size = Vector2(62.18, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+bonus_type = ExtResource("6_5xnv0")
+current_value = 999
+emit_request = true
+
+[node name="Counter_Safety" parent="VBoxContainer/Counters" unique_id=615539690 instance=ExtResource("5_3srpn")]
+custom_minimum_size = Vector2(62.18, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+bonus_type = ExtResource("7_s5f8a")
+current_value = 999
+emit_request = true
+
+[node name="Counter_Beauty" parent="VBoxContainer/Counters" unique_id=1272471991 instance=ExtResource("5_3srpn")]
+custom_minimum_size = Vector2(62.18, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+bonus_type = ExtResource("8_xv7ub")
+current_value = 999
+emit_request = true
+
+[node name="Counter_Harmony" parent="VBoxContainer/Counters" unique_id=334384562 instance=ExtResource("5_3srpn")]
+custom_minimum_size = Vector2(62.18, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+bonus_type = ExtResource("9_yh0l4")
+current_value = 999
+emit_request = true
+
+[node name="Counter_Knowledge" parent="VBoxContainer/Counters" unique_id=1170407720 instance=ExtResource("5_3srpn")]
+custom_minimum_size = Vector2(62.18, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+bonus_type = ExtResource("10_7o4bk")
+current_value = 999
+emit_request = true
+
+[node name="Counter_Adventure" parent="VBoxContainer/Counters" unique_id=2098854632 instance=ExtResource("5_3srpn")]
+custom_minimum_size = Vector2(62.18, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+bonus_type = ExtResource("11_3evbh")
+current_value = 999
+emit_request = true
+
+[node name="Counter_Productivity" parent="VBoxContainer/Counters" unique_id=144965185 instance=ExtResource("5_3srpn")]
+custom_minimum_size = Vector2(62.18, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+bonus_type = ExtResource("12_yi3vx")
+current_value = 999
+emit_request = true

@@ -429,6 +429,9 @@ func _setup_foray() -> void:
 					spot.ensure_upgrade_available(ensured)
 
 		spot.upgrade_activated.connect(_on_spot_upgrade_activated.bind(spot))
+		spot.upgrade_pinned.connect(func(recipe: SpotRecipe) -> void:
+			(%StagePlan as StagePlan).toggle_recipe_tracked(spot, recipe)
+		)
 		container.add_child(spot)
 		_spots.append(spot)
 		spot.animate_unroll()

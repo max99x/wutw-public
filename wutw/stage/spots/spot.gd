@@ -3,6 +3,7 @@ class_name Spot
 extends Control
 
 signal upgrade_activated(recipe: SpotRecipe)
+signal upgrade_pinned(recipe: SpotRecipe)
 
 const CONNECT_MARGIN: float = 10
 static var SPOT_RECIPE_SCENE := AsyncLoadedResource.new('res://stage/spots/spot_recipe.tscn')
@@ -124,6 +125,15 @@ func set_upgrade_event(upgrade: SpotUpgrade, event: Event_Stage) -> void:
 func get_upgrade_event(upgrade: SpotUpgrade) -> Event_Stage:
 	return _events.get(upgrade, null)
 
+func get_recipe(upgrade: SpotUpgrade, even_if_hidden: bool = false) -> SpotRecipe:
+	var node := _all_nodes.get(upgrade) as RecipeNode
+	if not node:
+		return null
+	if (even_if_hidden or node.recipe.is_inside_tree()):
+		return node.recipe
+	else:
+		return null
+
 func get_current_upgrades() -> Array[SpotUpgrade]:
 	return _active_upgrades
 
@@ -166,6 +176,7 @@ func _create_recipe_node(upgrade: SpotUpgrade) -> RecipeNode:
 	recipe.event = _events.get(upgrade, null)
 	recipe.z_index = 1
 	recipe.activated.connect(_on_upgrade_activated.bind(recipe))
+	recipe.middle_clicked.connect(upgrade_pinned.emit.bind(recipe))
 
 	var recipe_node := RecipeNode.new()
 	recipe_node.recipe = recipe

@@ -33,6 +33,7 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	if target and target.is_visible_in_tree():
+		visible = true
 		var target_rect := target.get_global_rect()
 		if direction == RelativeDirection.ABOVE:
 			var tip := target_rect.position + Vector2(target_rect.size.x / 2, 0)
@@ -46,6 +47,8 @@ func _process(_delta: float) -> void:
 		elif direction == RelativeDirection.RIGHT:
 			var tip := target_rect.position + Vector2(target_rect.size.x, target_rect.size.y / 2)
 			orient(tip + Vector2(total_size, 0), tip)
+	else:
+		visible = false
 
 func remove() -> void:
 	var tween := create_tween()
