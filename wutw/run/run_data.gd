@@ -139,7 +139,7 @@ func encode() -> Dictionary:
 		result['shard_type_affecting_map'] = shard_type_affecting_map.shard_type_id
 
 	result['state'] = state as int
-	result['current_season_index'] = current_phase_index
+	result['current_season_index'] = current_phase_index  # Name kept for compatibility.
 	result['current_stage_index'] = current_stage_index
 	result['current_season'] = current_season
 	if current_settlement_state:
@@ -280,7 +280,7 @@ static func decode(encoded_data: Dictionary) -> RunData:
 	result.state = encoded_data['state'] as State
 	result.current_phase_index = encoded_data['current_season_index'] as int
 	result.current_stage_index = encoded_data['current_stage_index'] as int
-	result.current_season = (encoded_data['current_season'] as int) as SeasonManager.SeasonType
+	result.current_season = (encoded_data.get('current_season', 0) as int) as SeasonManager.SeasonType
 	if encoded_data.has('current_settlement'):
 		result.current_settlement_state = SettlementState.new()
 		result.current_settlement_state.decode(encoded_data['current_settlement'] as Dictionary)
