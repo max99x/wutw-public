@@ -421,6 +421,9 @@ func _extract_text(exhibit: Resource) -> Array[String]:
 		var result: Array[String] = [tr(episode.title), tr(episode.text)]
 		for choice in episode.choices:
 			result.append(tr(choice.label))
+		for season in range(4):
+			if (2 ** season) & episode.season_filter > 0:
+				result.append(SeasonManager.get_season_name(season as SeasonManager.SeasonType))
 		return result
 	elif exhibit is HauntingType:
 		var haunting_type := exhibit as HauntingType

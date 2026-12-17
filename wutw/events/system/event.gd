@@ -153,4 +153,7 @@ func get_search_text() -> Array[String]:
 		result.append(tr(steps[0].markedup_text))
 		for choice in steps[0].choices:
 			result.append(tr(choice.markedup_text))
+	for season in range(4):
+		if (2 ** season) & season_filter > 0:
+			result.append(SeasonManager.get_season_name(season as SeasonManager.SeasonType))
 	return result
