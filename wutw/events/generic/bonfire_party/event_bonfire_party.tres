@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="Event_Stage" format=3 uid="uid://dkhqma4de2y2a"]
+
+[ext_resource type="Resource" uid="uid://bmxn7dbokm3sb" path="res://stage/spots/plains/upgrade_plains_1_rest_stop.tres" id="1_paij1"]
+[ext_resource type="Script" uid="uid://2sqheye7ri6u" path="res://events/system/requirements/event_requirement_num_settlements.gd" id="2_7vf1t"]
+[ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="3_5hv6n"]
+[ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="4_3ih1c"]
+[ext_resource type="Resource" uid="uid://vd3wnvq2mxt0" path="res://art/pieces/piece_hiroshige_2_fishing_lake_suwa.tres" id="5_7vf1t"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="5_f72yf"]
+[ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="6_saktg"]
+[ext_resource type="Resource" uid="uid://cd1puhurknfd1" path="res://cards/tier2/card_manure.tres" id="7_x54y3"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="8_o5ha6"]
+[ext_resource type="Resource" uid="uid://ddp3f5lll121p" path="res://aspects/types/connection/aspect_connection.tres" id="9_xbwjy"]
+[ext_resource type="Script" uid="uid://cjdop1iab2efw" path="res://events/system/requirements/event_requirement_num_aspects.gd" id="10_elh86"]
+[ext_resource type="Resource" uid="uid://b37qmpv3m5q7j" path="res://cards/tier6/card_astray.tres" id="11_8dph8"]
+[ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="12_g2cg6"]
+[ext_resource type="Resource" uid="uid://c6itkj7qwdavt" path="res://bonuses/types/bonus_harmony.tres" id="13_8tvvk"]
+[ext_resource type="Script" uid="uid://dkas1jvkeluf4" path="res://events/system/outcomes/bonus/event_outcome_bonus.gd" id="14_djoyx"]
+[ext_resource type="Resource" uid="uid://dgd4xg64jr3k0" path="res://aspects/types/spirit/aspect_spirit.tres" id="15_8vm5m"]
+[ext_resource type="Script" uid="uid://us3vhbuc1tdq" path="res://events/system/outcomes/all/event_outcome_all.gd" id="16_csdre"]
+[ext_resource type="Script" uid="uid://djcv8lbjfjg6e" path="res://events/system/outcomes/event_outcome.gd" id="17_3pas2"]
+[ext_resource type="Script" uid="uid://c23hf0l6630h1" path="res://events/system/outcomes/inspiration/event_outcome_inspiration.gd" id="18_7yqp1"]
+[ext_resource type="Resource" uid="uid://c5xo0cfu3q6c0" path="res://cards/tier6/card_frozen.tres" id="19_k5a7r"]
+
+[sub_resource type="Resource" id="Resource_57k4g"]
+script = ExtResource("2_7vf1t")
+min_count = 3
+
+[sub_resource type="Resource" id="Resource_tx27o"]
+script = ExtResource("5_f72yf")
+_texture_path = "res://events/generic/bonfire_party/bonfire_party.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bgisj"]
+script = ExtResource("8_o5ha6")
+card_type = ExtResource("7_x54y3")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_ae3cc"]
+script = ExtResource("10_elh86")
+aspect_type = ExtResource("9_xbwjy")
+min_count = 2
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_2ms2k"]
+script = ExtResource("6_saktg")
+markedup_text = "Ask locals for firewood."
+requirement = SubResource("Resource_ae3cc")
+outcome = SubResource("Resource_bgisj")
+markedup_result_text = "The sober pilgrims head to the nearby farms to ask for firewood. After several refusal, a farmer finally takes pity on them - she has no wood to spare, but she does offer an alternative.
+
+The group returns with baskets of dried dung. Enough to keep the fire burning, but it is now considerably less fragrant."
+
+[sub_resource type="Resource" id="Resource_pakit"]
+script = ExtResource("8_o5ha6")
+card_type = ExtResource("11_8dph8")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_nxoqx"]
+script = ExtResource("10_elh86")
+aspect_type = ExtResource("12_g2cg6")
+min_count = 3
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_h4xcv"]
+script = ExtResource("6_saktg")
+markedup_text = "Continue moving to stay warm."
+requirement = SubResource("Resource_nxoqx")
+outcome = SubResource("Resource_pakit")
+markedup_result_text = "The pilgrims stay warm until the fire dies, then set off into the night, hoping that the movement will keep them from freezing.
+
+When dawn comes and the cold eases, they discover that they had been turned around and spent much of the night walking in the wrong direction."
+
+[sub_resource type="Resource" id="Resource_e7hfo"]
+script = ExtResource("14_djoyx")
+bonus_type = ExtResource("13_8tvvk")
+amount = 10
+extra_per_phase = 10
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_3l5c2"]
+script = ExtResource("10_elh86")
+aspect_type = ExtResource("15_8vm5m")
+min_count = 2
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_gstpl"]
+script = ExtResource("6_saktg")
+markedup_text = "Huddle together."
+requirement = SubResource("Resource_3l5c2")
+outcome = SubResource("Resource_e7hfo")
+markedup_result_text = "Without a fire to keep them warm, the pilgrims reach for the only other source of heat in the vicinity: their fellow travelers.
+
+They overlap all their mats and sleep huddled in a pile. It isn't as warm as a fire, but in the morning they already feel closer."
+
+[sub_resource type="Resource" id="Resource_b7llu"]
+script = ExtResource("18_7yqp1")
+delta = 5
+metadata/_custom_type_script = "uid://c23hf0l6630h1"
+
+[sub_resource type="Resource" id="Resource_kd355"]
+script = ExtResource("8_o5ha6")
+card_type = ExtResource("19_k5a7r")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_agcm7"]
+script = ExtResource("16_csdre")
+suboutcomes = Array[ExtResource("17_3pas2")]([SubResource("Resource_b7llu"), SubResource("Resource_kd355")])
+metadata/_custom_type_script = "uid://us3vhbuc1tdq"
+
+[sub_resource type="Resource" id="Resource_dg2yw"]
+script = ExtResource("6_saktg")
+markedup_text = "Join the festivities."
+outcome = SubResource("Resource_agcm7")
+markedup_result_text = "The sober pilgrims sigh. It has been a long journey, and they could use some revelry. 
+
+The party continues late into the night, but by morning everyone wakes up shivering."
+
+[sub_resource type="Resource" id="Resource_6hq23"]
+script = ExtResource("4_3ih1c")
+markedup_text = "A large group of pilgrims has arrived to spend the night at the rest stop. Some of them head to the town for water and food, while the rest are to gather firewood.
+
+When the town group returns, they find their companions drinking rice wine and singing merrily around a huge bonfire. A bonfire that has used up all the firewood meant to keep them warm for the night."
+background_image = SubResource("Resource_tx27o")
+background_credit = ExtResource("5_7vf1t")
+choices = Array[ExtResource("6_saktg")]([SubResource("Resource_2ms2k"), SubResource("Resource_h4xcv"), SubResource("Resource_gstpl")])
+exit_choice = SubResource("Resource_dg2yw")
+
+[resource]
+script = ExtResource("3_5hv6n")
+default_spot_upgrade = ExtResource("1_paij1")
+event_id = "bonfire_party"
+event_name = "The Bonfire Party"
+requirement = SubResource("Resource_57k4g")
+season_filter = 4
+steps = Array[ExtResource("4_3ih1c")]([SubResource("Resource_6hq23")])
+categories = Array[int]([3])

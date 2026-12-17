@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://dmwe8w3g84xcs"]
+
+[ext_resource type="Resource" uid="uid://da3lmalbxjxhx" path="res://art/artists/artist_yoshida.tres" id="1_waufo"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_4hwrw"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_waufo"]
+[ext_resource type="Resource" uid="uid://wnmt2gxs8fo4" path="res://art/series/series_yoshida_fuji.tres" id="4_o3soq"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="5_mbj6l"]
+[ext_resource type="Resource" uid="uid://qykm4cyua7ra" path="res://art/styles/style_shin_hanga.tres" id="6_mbj6l"]
+[ext_resource type="Resource" uid="uid://dyx8q8iako05e" path="res://art/styles/style_meisho.tres" id="7_5hpft"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_4hwrw")
+_texture_path = "uid://2lawu863cd43"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_4hwrw")
+_texture_path = "uid://dwgwn4bi548dl"
+_is_horizontal = true
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_waufo")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "Mount Fuji from Musashino"
+series = ExtResource("4_o3soq")
+artist = ExtResource("1_waufo")
+styles = Array[ExtResource("5_mbj6l")]([ExtResource("6_mbj6l"), ExtResource("7_5hpft")])
+actual_start_year = 1928
+actual_end_year = 1928
+edits_description = "EDIT: The image was recolored and cropped."
+final_image_tex = SubResource("Resource_h6dpt")
+province = 74
+blurb = "Depicts fields on the Musashino plateau near Tokyo, stretching to the horizon. A small snow-capped Fuji rises in the far distance."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

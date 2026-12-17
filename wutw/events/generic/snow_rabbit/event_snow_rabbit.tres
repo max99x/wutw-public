@@ -1,0 +1,99 @@
+[gd_resource type="Resource" script_class="Event_Stage" format=3 uid="uid://5headoev6gvj"]
+
+[ext_resource type="Resource" uid="uid://ca1fjn2ctneam" path="res://stage/spots/plains/upgrade_plains_1_wildflower_field.tres" id="1_oaro3"]
+[ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_trvg5"]
+[ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_smaaf"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_fnbsw"]
+[ext_resource type="Resource" uid="uid://5koijjunqthn" path="res://art/pieces/piece_kunisada_snow_garden.tres" id="4_trvg5"]
+[ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_suaxo"]
+[ext_resource type="Resource" uid="uid://cbpcuddnx7ugg" path="res://cards/tier2/card_play.tres" id="6_cmysw"]
+[ext_resource type="Script" uid="uid://cqnoecri6xisf" path="res://events/system/outcomes/add_card/event_outcome_add_card.gd" id="7_f56vm"]
+[ext_resource type="Resource" uid="uid://c2i3h1icfy3d7" path="res://cards/tier2/card_starve.tres" id="8_laxl4"]
+[ext_resource type="Resource" uid="uid://dvb5gfc2powtl" path="res://cards/tier2/card_purity.tres" id="9_6kaih"]
+[ext_resource type="Resource" uid="uid://dpr7otlywkueu" path="res://cards/tier2/card_child.tres" id="10_sot7r"]
+
+[sub_resource type="Resource" id="Resource_pg13p"]
+script = ExtResource("4_fnbsw")
+_texture_path = "res://events/generic/snow_rabbit/snow_rabbit.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_xwyme"]
+script = ExtResource("7_f56vm")
+card_type = ExtResource("6_cmysw")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_wpb12"]
+script = ExtResource("5_suaxo")
+markedup_text = "It symbolizes joy and freedom."
+outcome = SubResource("Resource_xwyme")
+markedup_result_text = "The woman decides that the statue stands for joy and freedom.
+
+\"Let us be free to play and frolic, like a rabbit loose in the wilderness!\" she says.
+
+Her companions decide not to bring up the long list of predators which hunt rabbits."
+
+[sub_resource type="Resource" id="Resource_umyvn"]
+script = ExtResource("7_f56vm")
+card_type = ExtResource("8_laxl4")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_mosor"]
+script = ExtResource("5_suaxo")
+markedup_text = "It symbolizes enduring the cold."
+outcome = SubResource("Resource_umyvn")
+markedup_result_text = "The woman decides that the statue stands for resilience against the cold.
+
+\"Let us endure the cold winter like the hare, who grows thick fur and spends the winter eating twigs!\" she says.
+
+The joy of the activity seems to drain a little as a result."
+
+[sub_resource type="Resource" id="Resource_tasfs"]
+script = ExtResource("7_f56vm")
+card_type = ExtResource("9_6kaih")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_nxqql"]
+script = ExtResource("5_suaxo")
+markedup_text = "It symbolizes innocence."
+outcome = SubResource("Resource_tasfs")
+markedup_result_text = "The woman decides that the statue stands for innocence and purity.
+
+\"Let us be pure and clean, like the snow-white fur of the hare's winter coat!\" she says.
+
+Her companions decide not to bring up the fact that for the rest of the year, the hares aren't white at all."
+
+[sub_resource type="Resource" id="Resource_iqxnc"]
+script = ExtResource("7_f56vm")
+card_type = ExtResource("10_sot7r")
+metadata/_custom_type_script = "uid://cqnoecri6xisf"
+
+[sub_resource type="Resource" id="Resource_5gbc8"]
+script = ExtResource("5_suaxo")
+markedup_text = "It symbolizes fertility."
+outcome = SubResource("Resource_iqxnc")
+markedup_result_text = "The woman decides that the statue stands for fertility.
+
+\"Let us be fertile and multiply, like hares in a winter burrow!\" she says.
+
+Her companions find it hard to suppress laughter."
+
+[sub_resource type="Resource" id="Resource_j7hcr"]
+script = ExtResource("3_smaaf")
+markedup_text = "Three friends have spent all afternoon making an enormous snow rabbit.
+
+Now they are putting on the finishing touches. One woman carefully sculpts the rabbit's long ears with a knife. Another sticks a pair of clay bowls sideways into the rabbit's head to make eyes.
+
+The third woman has the hardest task: she has to decide what the statue is supposed to symbolize."
+background_image = SubResource("Resource_pg13p")
+background_credit = ExtResource("4_trvg5")
+choices = Array[ExtResource("5_suaxo")]([SubResource("Resource_wpb12"), SubResource("Resource_mosor"), SubResource("Resource_nxqql")])
+exit_choice = SubResource("Resource_5gbc8")
+
+[resource]
+script = ExtResource("2_trvg5")
+default_spot_upgrade = ExtResource("1_oaro3")
+event_id = "snow_rabbit"
+event_name = "The Snow Rabbit"
+season_filter = 4
+steps = Array[ExtResource("3_smaaf")]([SubResource("Resource_j7hcr")])
+categories = Array[int]([3])

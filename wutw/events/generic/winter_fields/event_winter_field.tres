@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="Event_Stage" format=3 uid="uid://b76l4sxaukmwh"]
+
+[ext_resource type="Resource" uid="uid://dl31bton8ngdc" path="res://stage/spots/plains/upgrade_plains_1_farm.tres" id="1_jejfq"]
+[ext_resource type="Script" uid="uid://b0ix465cqojf3" path="res://events/system/event_stage.gd" id="2_tqi1s"]
+[ext_resource type="Script" uid="uid://b3ryo56yig0k3" path="res://events/system/event_step.gd" id="3_1g1tj"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="4_bn07l"]
+[ext_resource type="Resource" uid="uid://dmwe8w3g84xcs" path="res://art/pieces/piece_yoshida_musashino.tres" id="4_tqi1s"]
+[ext_resource type="Script" uid="uid://ch6bcu3nqxr1j" path="res://events/system/event_choice.gd" id="5_vtqmc"]
+[ext_resource type="Resource" uid="uid://oywm6pqdoef7" path="res://relics/common/daikon_radish/relic_daikon_radish.tres" id="6_d48qj"]
+[ext_resource type="Script" uid="uid://c72da5id7avtu" path="res://events/system/outcomes/add_relic/event_outcome_add_relic.gd" id="7_4fdef"]
+[ext_resource type="Resource" uid="uid://o80v148lfiri" path="res://aspects/types/change/aspect_change.tres" id="8_kx2lg"]
+[ext_resource type="Script" uid="uid://cjdop1iab2efw" path="res://events/system/requirements/event_requirement_num_aspects.gd" id="9_uejcm"]
+[ext_resource type="Script" uid="uid://us3vhbuc1tdq" path="res://events/system/outcomes/all/event_outcome_all.gd" id="10_q14au"]
+[ext_resource type="Script" uid="uid://djcv8lbjfjg6e" path="res://events/system/outcomes/event_outcome.gd" id="11_6304u"]
+[ext_resource type="Resource" uid="uid://c66puv2koldp1" path="res://bonuses/types/bonus_food.tres" id="12_7k6il"]
+[ext_resource type="Script" uid="uid://dkas1jvkeluf4" path="res://events/system/outcomes/bonus/event_outcome_bonus.gd" id="13_u71es"]
+[ext_resource type="Script" uid="uid://ccdhemnw1w5pf" path="res://events/system/outcomes/insights/event_outcome_insights.gd" id="14_c21qy"]
+[ext_resource type="Resource" uid="uid://bvftq8aivni7l" path="res://aspects/types/stability/aspect_stability.tres" id="15_tnxyo"]
+[ext_resource type="Resource" uid="uid://13wana4nb67" path="res://aspects/types/life/aspect_life.tres" id="16_ve80l"]
+
+[sub_resource type="Resource" id="Resource_krydc"]
+script = ExtResource("4_bn07l")
+_texture_path = "res://events/generic/winter_fields/winter_fields.png"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_gpefu"]
+script = ExtResource("7_4fdef")
+relic = ExtResource("6_d48qj")
+metadata/_custom_type_script = "uid://c72da5id7avtu"
+
+[sub_resource type="Resource" id="Resource_l3x3b"]
+script = ExtResource("9_uejcm")
+aspect_type = ExtResource("8_kx2lg")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_rx5cs"]
+script = ExtResource("5_vtqmc")
+markedup_text = "Plant daikon radishes."
+requirement = SubResource("Resource_l3x3b")
+outcome = SubResource("Resource_gpefu")
+markedup_result_text = "The farmers plant the fields with daikon radishes.
+
+When the roots are harvested, they prove to be an instant success among the settlers. For a month, no meal is eaten without radish playing a role."
+
+[sub_resource type="Resource" id="Resource_p1lbm"]
+script = ExtResource("13_u71es")
+bonus_type = ExtResource("12_7k6il")
+amount = -10
+extra_per_phase = -5
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_kbtub"]
+script = ExtResource("14_c21qy")
+amount = 15
+metadata/_custom_type_script = "uid://ccdhemnw1w5pf"
+
+[sub_resource type="Resource" id="Resource_lvkmn"]
+script = ExtResource("10_q14au")
+suboutcomes = Array[ExtResource("11_6304u")]([SubResource("Resource_p1lbm"), SubResource("Resource_kbtub")])
+metadata/_custom_type_script = "uid://us3vhbuc1tdq"
+
+[sub_resource type="Resource" id="Resource_pff55"]
+script = ExtResource("9_uejcm")
+aspect_type = ExtResource("15_tnxyo")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_o1egv"]
+script = ExtResource("5_vtqmc")
+markedup_text = "Plant barley."
+requirement = SubResource("Resource_pff55")
+outcome = SubResource("Resource_lvkmn")
+markedup_result_text = "The farmers plant the fields with barley.
+
+It will survive the cold, and will help feed the town, but when the next buckwheat season comes, the farmers will find that the soil has been depleted, and its fertility will suffer."
+
+[sub_resource type="Resource" id="Resource_35rtq"]
+script = ExtResource("13_u71es")
+bonus_type = ExtResource("12_7k6il")
+amount = 10
+extra_per_phase = 10
+metadata/_custom_type_script = "uid://dkas1jvkeluf4"
+
+[sub_resource type="Resource" id="Resource_ip6yd"]
+script = ExtResource("14_c21qy")
+amount = 15
+metadata/_custom_type_script = "uid://ccdhemnw1w5pf"
+
+[sub_resource type="Resource" id="Resource_fah14"]
+script = ExtResource("10_q14au")
+suboutcomes = Array[ExtResource("11_6304u")]([SubResource("Resource_35rtq"), SubResource("Resource_ip6yd")])
+metadata/_custom_type_script = "uid://us3vhbuc1tdq"
+
+[sub_resource type="Resource" id="Resource_rl4ki"]
+script = ExtResource("9_uejcm")
+aspect_type = ExtResource("16_ve80l")
+min_count = 4
+extra_per_phase = 1
+
+[sub_resource type="Resource" id="Resource_qlrdg"]
+script = ExtResource("5_vtqmc")
+markedup_text = "Plant peas."
+requirement = SubResource("Resource_rl4ki")
+outcome = SubResource("Resource_fah14")
+markedup_result_text = "The farmers plant the fields with peas. They grow well in the cold, their pods safe under the snow.
+
+When the next buckwheat season comes, the farmers will be surprised to find that this winter crop has enriched the soil."
+
+[sub_resource type="Resource" id="Resource_s2nqj"]
+script = ExtResource("5_vtqmc")
+markedup_text = "Leave them fallow."
+markedup_result_text = "Unable to agree on a crop and afraid to impact future fertility, the farmers leave the fields fallow.
+
+Perhaps it is for the best."
+
+[sub_resource type="Resource" id="Resource_tvjji"]
+script = ExtResource("3_1g1tj")
+markedup_text = "The buckwheat has long been harvested, and the fields tilled. Now they lie empty, awaiting their snow blanket.
+
+The farmers, however, are restless. They want to try planting a winter crop, but they disagree on what to plant."
+background_image = SubResource("Resource_krydc")
+background_credit = ExtResource("4_tqi1s")
+choices = Array[ExtResource("5_vtqmc")]([SubResource("Resource_rx5cs"), SubResource("Resource_o1egv"), SubResource("Resource_qlrdg")])
+exit_choice = SubResource("Resource_s2nqj")
+
+[resource]
+script = ExtResource("2_tqi1s")
+default_spot_upgrade = ExtResource("1_jejfq")
+event_id = "winter_fields"
+event_name = "The Winter Crop"
+season_filter = 4
+steps = Array[ExtResource("3_1g1tj")]([SubResource("Resource_tvjji")])
+categories = Array[int]([3])

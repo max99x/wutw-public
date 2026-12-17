@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="ArtPiece_Single" format=3 uid="uid://5koijjunqthn"]
+
+[ext_resource type="Resource" uid="uid://usget4gidtol" path="res://art/artists/artist_kunisada.tres" id="1_jnbtu"]
+[ext_resource type="Script" uid="uid://c7u2t141hgkj5" path="res://art/lazy_texture.gd" id="2_icf2a"]
+[ext_resource type="Script" uid="uid://ch5ftavw2uwd2" path="res://art/art_piece_single.gd" id="3_7owpr"]
+[ext_resource type="Script" uid="uid://bgguqqmww2r4l" path="res://art/art_style.gd" id="4_1nak1"]
+[ext_resource type="Resource" uid="uid://des2bs4y5uesc" path="res://art/styles/style_genji.tres" id="5_icf2a"]
+
+[sub_resource type="Resource" id="Resource_h6dpt"]
+script = ExtResource("2_icf2a")
+_texture_path = "uid://c6dhrswm4dihk"
+_is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bcsnl"]
+script = ExtResource("2_icf2a")
+_texture_path = "uid://c2ftj7gehlblq"
+_is_horizontal = true
+metadata/_custom_type_script = "uid://c7u2t141hgkj5"
+
+[resource]
+script = ExtResource("3_7owpr")
+original_image = SubResource("Resource_bcsnl")
+piece_name = "Eastern Genji: Garden in Snow"
+artist = ExtResource("1_jnbtu")
+styles = Array[ExtResource("4_1nak1")]([ExtResource("5_icf2a")])
+actual_start_year = 1854
+actual_end_year = 1854
+edits_description = "Only the right panel was used."
+final_image_tex = SubResource("Resource_h6dpt")
+province = 71
+blurb = "Depicts three ladies putting the finishing touches to a snow rabbit in a wintertime garden. The figure on the left is Ashikaga Mitsuuji, the Genji stand-in from the Edo-period adaptation of the Tale of Genji called A Rustic Genji.
+
+The center panel has a [url=artist:Utagawa Hiroshige]Hiroshige[/url] seal, while the side panels have Kunisada ones. Is it like that Kunisada was responsible for the figures while Hiroshige designed the landscape. This collaboration aim for a broader appeal by capturing both artists' audiences."
+metadata/_custom_type_script = "uid://6kpsqyb2pk7a"
