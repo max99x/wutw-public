@@ -47,7 +47,7 @@ color_ramp = SubResource("Gradient_0fvof")
 seamless = true
 seamless_blend_skirt = 0.27
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_sgnqq"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_luild"]
 shader = ExtResource("3_luild")
 shader_parameter/size = Vector2(1305, 49)
 shader_parameter/scroll_offset = 1.0
@@ -102,7 +102,7 @@ shader_parameter/swish_left_tex = ExtResource("16_hp4nb")
 shader_parameter/swish_left_transform = Vector4(0, 0, 106.982, 42.958)
 shader_parameter/hover_distance = 2.0
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_88jim"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_e84a6"]
 shader = ExtResource("3_luild")
 shader_parameter/size = Vector2(1303, 49)
 shader_parameter/scroll_offset = 1.0
@@ -131,7 +131,7 @@ default_roll_duration = 0.75
 default_unroll_duration = 1.0
 
 [node name="TopDowelWood" parent="Control/ScrollPanel/TopDowelContainer" index="0"]
-material = SubResource("ShaderMaterial_sgnqq")
+material = SubResource("ShaderMaterial_luild")
 
 [node name="Scroller" parent="Control/ScrollPanel" index="1"]
 custom_minimum_size = Vector2(0, 850)
@@ -248,7 +248,7 @@ theme_override_styles/pressed = ExtResource("18_pjc2w")
 theme_override_styles/hover = ExtResource("18_pjc2w")
 theme_override_styles/hover_pressed = ExtResource("18_pjc2w")
 theme_override_styles/disabled = ExtResource("18_pjc2w")
-text = "Restore 10 Inspiration"
+text = "Restore 25% Inspiration"
 script = ExtResource("19_1fged")
 metadata/_custom_type_script = "uid://tmvhmuymumhk"
 
@@ -270,6 +270,6 @@ script = ExtResource("19_1fged")
 metadata/_custom_type_script = "uid://tmvhmuymumhk"
 
 [node name="BottomDowelWood" parent="Control/ScrollPanel/BottomDowelContainer" index="0"]
-material = SubResource("ShaderMaterial_88jim")
+material = SubResource("ShaderMaterial_e84a6")
 
 [editable path="Control/ScrollPanel"]
