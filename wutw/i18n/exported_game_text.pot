@@ -162,6 +162,7 @@
 # res://art/artists/artist_koson.tres
 # res://art/artists/artist_koto.tres
 # res://art/artists/artist_kouhou.tres
+# res://art/artists/artist_kounen.tres
 # res://art/artists/artist_kunichika.tres
 # res://art/artists/artist_kunisada.tres
 # res://art/artists/artist_kuniyoshi.tres
@@ -181,6 +182,7 @@
 # res://art/artists/artist_shunshou.tres
 # res://art/artists/artist_shuntei.tres
 # res://art/artists/artist_souzan.tres
+# res://art/artists/artist_takashi.tres
 # res://art/artists/artist_tankei.tres
 # res://art/artists/artist_toshikata.tres
 # res://art/artists/artist_toukou.tres
@@ -276,6 +278,7 @@
 # res://art/pieces/piece_gekkou_incense.tres
 # res://art/pieces/piece_gekkou_masaaki.tres
 # res://art/pieces/piece_gekkou_momotarou.tres
+# res://art/pieces/piece_gekkou_monkeys.tres
 # res://art/pieces/piece_gekkou_morning_glory.tres
 # res://art/pieces/piece_gekkou_onodera_koemon_hidetomi.tres
 # res://art/pieces/piece_gekkou_plum_and_flycatcher.tres
@@ -293,9 +296,11 @@
 # res://art/pieces/piece_gekkou_tiger.tres
 # res://art/pieces/piece_gekkou_yamabushi.tres
 # res://art/pieces/piece_ginkou_mayumi.tres
+# res://art/pieces/piece_goyou_mount_ibuki.tres
 # res://art/pieces/piece_goyou_yabakei_rain.tres
 # res://art/pieces/piece_hanko_karabitsu.tres
 # res://art/pieces/piece_harunobu_leap.tres
+# res://art/pieces/piece_harunobu_snow_bamboo.tres
 # res://art/pieces/piece_harunobu_vinegar_tasters.tres
 # res://art/pieces/piece_harunobu_yamabe.tres
 # res://art/pieces/piece_hasui_arayu_road.tres
@@ -305,9 +310,11 @@
 # res://art/pieces/piece_hasui_deer.tres
 # res://art/pieces/piece_hasui_harbor_at_night.tres
 # res://art/pieces/piece_hasui_hinomisuki.tres
+# res://art/pieces/piece_hasui_inokashira.tres
 # res://art/pieces/piece_hasui_ioridani.tres
 # res://art/pieces/piece_hasui_irises.tres
 # res://art/pieces/piece_hasui_karatsu_ruins.tres
+# res://art/pieces/piece_hasui_kayagafuchi.tres
 # res://art/pieces/piece_hasui_lotus.tres
 # res://art/pieces/piece_hasui_nigatsu_hall.tres
 # res://art/pieces/piece_hasui_nikko_day.tres
@@ -325,6 +332,7 @@
 # res://art/pieces/piece_hiroshige_2_bellflower_field.tres
 # res://art/pieces/piece_hiroshige_2_burdock.tres
 # res://art/pieces/piece_hiroshige_2_enoshima_genji.tres
+# res://art/pieces/piece_hiroshige_2_fishing_lake_suwa.tres
 # res://art/pieces/piece_hiroshige_2_kites.tres
 # res://art/pieces/piece_hiroshige_2_kokura_coast.tres
 # res://art/pieces/piece_hiroshige_2_mount_hirakido.tres
@@ -436,6 +444,7 @@
 # res://art/pieces/piece_hiroshige_tsurumaki.tres
 # res://art/pieces/piece_hiroshige_ushijima.tres
 # res://art/pieces/piece_hiroshige_ushiwakamaru_waterfall.tres
+# res://art/pieces/piece_hiroshige_wada.tres
 # res://art/pieces/piece_hiroshige_yase.tres
 # res://art/pieces/piece_hiroshige_yoemon.tres
 # res://art/pieces/piece_hiroshige_yoshitada.tres
@@ -463,6 +472,7 @@
 # res://art/pieces/piece_hokusai_sara_yashiki.tres
 # res://art/pieces/piece_hokusai_sazai_hall.tres
 # res://art/pieces/piece_hokusai_shimo_meguro.tres
+# res://art/pieces/piece_hokusai_snow_clad_landscape.tres
 # res://art/pieces/piece_hokusai_south_wind_clear_sky.tres
 # res://art/pieces/piece_hokusai_sparrow_cicadas.tres
 # res://art/pieces/piece_hokusai_suruga_street.tres
@@ -489,6 +499,7 @@
 # res://art/pieces/piece_koson_fox.tres
 # res://art/pieces/piece_koson_frog.tres
 # res://art/pieces/piece_koson_monkey_moon.tres
+# res://art/pieces/piece_koson_nanten.tres
 # res://art/pieces/piece_koson_nest.tres
 # res://art/pieces/piece_koson_playing_monkeys.tres
 # res://art/pieces/piece_koson_rabbits.tres
@@ -502,11 +513,14 @@
 # res://art/pieces/piece_kouhou_morning_mist.tres
 # res://art/pieces/piece_kouhou_river_torii.tres
 # res://art/pieces/piece_kouhou_temple_bell.tres
+# res://art/pieces/piece_kounen_towing_boat.tres
 # res://art/pieces/piece_kunichika_pirate_chief.tres
 # res://art/pieces/piece_kunisada_hannya.tres
+# res://art/pieces/piece_kunisada_ishiyama_temple.tres
 # res://art/pieces/piece_kunisada_masatsune.tres
 # res://art/pieces/piece_kunisada_mochi.tres
 # res://art/pieces/piece_kunisada_mushrooms.tres
+# res://art/pieces/piece_kunisada_snow_garden.tres
 # res://art/pieces/piece_kuniyoshi_asakura_togo.tres
 # res://art/pieces/piece_kuniyoshi_banishment_to_sado_island.tres
 # res://art/pieces/piece_kuniyoshi_calligraphy_gathering.tres
@@ -545,6 +559,7 @@
 # res://art/pieces/piece_shinsai_rabbit_scroll.tres
 # res://art/pieces/piece_shinsai_scrolls.tres
 # res://art/pieces/piece_shinsai_treasure_ship.tres
+# res://art/pieces/piece_shousou_firewood.tres
 # res://art/pieces/piece_shousou_tigers.tres
 # res://art/pieces/piece_shoutei_ashitakayama.tres
 # res://art/pieces/piece_shoutei_gamman_ga_fuchi.tres
@@ -556,6 +571,7 @@
 # res://art/pieces/piece_shuntei_oomukade.tres
 # res://art/pieces/piece_shuuun_tanuki.tres
 # res://art/pieces/piece_souzan_tanuki.tres
+# res://art/pieces/piece_takashi_lake_shibayama.tres
 # res://art/pieces/piece_tankei_eruption.tres
 # res://art/pieces/piece_toshikata_hanawa_hokiichi.tres
 # res://art/pieces/piece_toshikata_spring_sea.tres
@@ -584,10 +600,12 @@
 # res://art/pieces/piece_yoshida_gingko.tres
 # res://art/pieces/piece_yoshida_himeji_castle.tres
 # res://art/pieces/piece_yoshida_kurobe_river.tres
+# res://art/pieces/piece_yoshida_lake_kawaguchi.tres
+# res://art/pieces/piece_yoshida_musashino.tres
 # res://art/pieces/piece_yoshida_nigatsudo_temple.tres
 # res://art/pieces/piece_yoshida_nikko.tres
 # res://art/pieces/piece_yoshida_sphinx.tres
-# res://art/pieces/piece_yoshida_stupa.tres
+# res://art/pieces/piece_yoshimune_holy_law.tres
 # res://art/pieces/piece_yoshimune_temple_visit.tres
 # res://art/pieces/piece_yoshitoshi_amaterasu.tres
 # res://art/pieces/piece_yoshitoshi_guns.tres
@@ -617,6 +635,7 @@
 # res://art/series/series_gekkou_genji.tres
 # res://art/series/series_gekkou_shishikiban.tres
 # res://art/series/series_gekkou_women_flowers.tres
+# res://art/series/series_hasui_selected_views.tres
 # res://art/series/series_hirokage_comical_meisho.tres
 # res://art/series/series_hiroshige_2_100_views.tres
 # res://art/series/series_hiroshige_2_48_views_of_edo.tres
@@ -656,6 +675,7 @@
 # res://art/series/series_kuniyoshi_six_rivers.tres
 # res://art/series/series_kuniyoshi_water_margin.tres
 # res://art/series/series_utagawa_tokaido_pairings.tres
+# res://art/series/series_yoshida_fuji.tres
 # res://art/series/series_yoshida_south_alps.tres
 # res://art/styles/style_aizuri.tres
 # res://art/styles/style_bijinga.tres
@@ -1713,11 +1733,13 @@
 # res://events/generic/artisan_bureau/event_artisan_bureau.tres
 # res://events/generic/basket_weaver/event_basket_weaver.tres
 # res://events/generic/big_dry_tree/event_big_dry_tree.tres
+# res://events/generic/bird_berries/event_bird_berries.tres
 # res://events/generic/bird_man/event_bird_man.tres
 # res://events/generic/blossom_study/event_blossom_study.tres
 # res://events/generic/boat_festival/event_boat_festival.tres
 # res://events/generic/bonded_rocks/event_bonded_rocks.tres
 # res://events/generic/bone_girl/event_bone_girl.tres
+# res://events/generic/bonfire_party/event_bonfire_party.tres
 # res://events/generic/book_drying/event_book_drying.tres
 # res://events/generic/broken_bamboo/event_broken_bamboo.tres
 # res://events/generic/census/event_census.tres
@@ -1727,6 +1749,7 @@
 # res://events/generic/clay_basket/event_clay_basket.tres
 # res://events/generic/coral_garden/event_coral_garden.tres
 # res://events/generic/crystallobotany/event_crystallobotany.tres
+# res://events/generic/dead_husband/event_dead_husband.tres
 # res://events/generic/desert_archive/event_desert_archive.tres
 # res://events/generic/desert_cassava/event_desert_cassava.tres
 # res://events/generic/desert_pub/event_desert_pub.tres
@@ -1734,6 +1757,7 @@
 # res://events/generic/dyer_workshop/event_dyer_workshop.tres
 # res://events/generic/ember_monastery/event_ember_monastery.tres
 # res://events/generic/firewood_coppice/event_firewood_coppice.tres
+# res://events/generic/firewood_persimmon/event_firewood_persimmon.tres
 # res://events/generic/forest_monastery/event_forest_monastery.tres
 # res://events/generic/forgotten_pouch/event_forgotten_pouch.tres
 # res://events/generic/giant_butterbur/event_giant_butterbur.tres
@@ -1780,6 +1804,8 @@
 # res://events/generic/silk_weaver/event_silk_weaver.tres
 # res://events/generic/silver_mine/event_silver_mine.tres
 # res://events/generic/singing_quarriers/event_singing_quarriers.tres
+# res://events/generic/snow_hermit/event_snow_hermit.tres
+# res://events/generic/snow_rabbit/event_snow_rabbit.tres
 # res://events/generic/soggy_mill/event_soggy_mill.tres
 # res://events/generic/stone_quarry/event_stone_quarry.tres
 # res://events/generic/stone_soup/event_stone_soup.tres
@@ -1802,6 +1828,9 @@
 # res://events/generic/wedding_veil/event_wedding_veil.tres
 # res://events/generic/whale_shrine/event_whale_shrine.tres
 # res://events/generic/wild_monastery/event_wild_monastery.tres
+# res://events/generic/winter_bamboo/event_winter_bamboo.tres
+# res://events/generic/winter_carpenters/event_winter_carpenters.tres
+# res://events/generic/winter_fields/event_winter_field.tres
 # res://events/landmark/communal_baths/event_communal_baths.tres
 # res://events/landmark/endless_ruin/endless_ruin_relics.tres
 # res://events/landmark/endless_ruin/event_endless_ruin.tres
@@ -1925,6 +1954,7 @@
 # res://glossary/terms/resourcegroup_terms.tres
 # res://glossary/terms/standalone/term_add_card.tres
 # res://glossary/terms/standalone/term_advanced_aspect.tres
+# res://glossary/terms/standalone/term_agricultural_spot_upgrade.tres
 # res://glossary/terms/standalone/term_aspect.tres
 # res://glossary/terms/standalone/term_aspect_slot.tres
 # res://glossary/terms/standalone/term_basic_aspect.tres
@@ -1953,12 +1983,14 @@
 # res://glossary/terms/standalone/term_harmonization_recipe.tres
 # res://glossary/terms/standalone/term_haunting.tres
 # res://glossary/terms/standalone/term_hub.tres
+# res://glossary/terms/standalone/term_industrial_spot_upgrade.tres
 # res://glossary/terms/standalone/term_inherit_card.tres
 # res://glossary/terms/standalone/term_innate.tres
 # res://glossary/terms/standalone/term_insight.tres
 # res://glossary/terms/standalone/term_inspiration.tres
 # res://glossary/terms/standalone/term_lack.tres
 # res://glossary/terms/standalone/term_location.tres
+# res://glossary/terms/standalone/term_natural_spot_upgrade.tres
 # res://glossary/terms/standalone/term_negative_glyph.tres
 # res://glossary/terms/standalone/term_pacify.tres
 # res://glossary/terms/standalone/term_phase.tres
@@ -1980,6 +2012,7 @@
 # res://glossary/terms/standalone/term_simple.tres
 # res://glossary/terms/standalone/term_skill.tres
 # res://glossary/terms/standalone/term_slot_card.tres
+# res://glossary/terms/standalone/term_spiritual_spot_upgrade.tres
 # res://glossary/terms/standalone/term_spot.tres
 # res://glossary/terms/standalone/term_spot_upgrade.tres
 # res://glossary/terms/standalone/term_stage.tres
@@ -3225,6 +3258,8 @@
 # res://relics/common/crystal_twig/relic_crystal_twig.tres
 # res://relics/common/curious_stone/relic_curious_stone.gd
 # res://relics/common/curious_stone/relic_curious_stone.tres
+# res://relics/common/daikon_radish/relic_daikon_radish.gd
+# res://relics/common/daikon_radish/relic_daikon_radish.tres
 # res://relics/common/dark_feather/relic_dark_feather.gd
 # res://relics/common/dark_feather/relic_dark_feather.tres
 # res://relics/common/dead_branch/relic_dead_branch.gd
@@ -3241,6 +3276,7 @@
 # res://relics/common/flavorful_stone/relic_flavorful_stone.tres
 # res://relics/common/forester_staff/relic_forester_staff.gd
 # res://relics/common/forester_staff/relic_forester_staff.tres
+# res://relics/common/full_canteen/relic_full_canteen.tres
 # res://relics/common/glass_pebble/relic_glass_pebble.gd
 # res://relics/common/glass_pebble/relic_glass_pebble.tres
 # res://relics/common/golden_persimmon/golden_persimmon.gd
@@ -3293,6 +3329,8 @@
 # res://relics/common/oracle_bone/relic_oracle_bone.tres
 # res://relics/common/overflow_jar/relic_overflow_jar.gd
 # res://relics/common/overflow_jar/relic_overflow_jar.tres
+# res://relics/common/paddle_fan/relic_paddle_fan.gd
+# res://relics/common/paddle_fan/relic_paddle_fan.tres
 # res://relics/common/paw_print/relic_paw_print.gd
 # res://relics/common/paw_print/relic_paw_print.tres
 # res://relics/common/plum_wine/relic_plum_wine.gd
@@ -3318,6 +3356,8 @@
 # res://relics/common/shimenawa/relic_shimenawa.tres
 # res://relics/common/silk_loop/relic_silk_loop.gd
 # res://relics/common/silk_loop/relic_silk_loop.tres
+# res://relics/common/slit_goggles/relic_slit_goggles.gd
+# res://relics/common/slit_goggles/relic_slit_goggles.tres
 # res://relics/common/sobagara_pillow/relic_sobagara_pillow.gd
 # res://relics/common/sobagara_pillow/relic_sobagara_pillow.tres
 # res://relics/common/soggy_acorn/relic_soggy_acorn.gd
@@ -3350,6 +3390,8 @@
 # res://relics/common/tuft_of_horsehair/relic_tuft_of_horsehair.tres
 # res://relics/common/twinned_seed/relic_twinned_seed.gd
 # res://relics/common/twinned_seed/relic_twinned_seed.tres
+# res://relics/common/uncarved_block/relic_uncarved_block.gd
+# res://relics/common/uncarved_block/relic_uncarved_block.tres
 # res://relics/common/unfamiliar_coin/relic_unfamiliar_coin.tres
 # res://relics/common/waterlogged_dice/relic_waterlogged_dice.gd
 # res://relics/common/waterlogged_dice/relic_waterlogged_dice.tres
@@ -3359,6 +3401,8 @@
 # res://relics/common/white_city_tale/relic_white_city_tale.tres
 # res://relics/common/wicker_gear/relic_wicker_gear.gd
 # res://relics/common/wicker_gear/relic_wicker_gear.tres
+# res://relics/common/worn_rosary/relic_worn_rosary.gd
+# res://relics/common/worn_rosary/relic_worn_rosary.tres
 # res://relics/common/yuzu/relic_yuzu.gd
 # res://relics/common/yuzu/relic_yuzu.tres
 # res://relics/phase_reward/commemorative_tapestry/relic_commemorative_tapestry.tres
@@ -3463,6 +3507,8 @@
 # res://run/scaling/run_scaling.gd
 # res://run/scaling/run_scaling.tres
 # res://run/scaling/run_scaling_tutorial.tres
+# res://run/season_config.gd
+# res://run/season_manager.gd
 # res://run/types/resourcegroup_run_types.tres
 # res://run/types/run_type.gd
 # res://run/types/run_type_standard.tres
@@ -3746,6 +3792,7 @@
 # res://stage/hauntings/types/uwabami/haunting_uwabami.tres
 # res://stage/hauntings/types/uwan/haunting_uwan.tres
 # res://stage/hauntings/types/yamabiko/haunting_yamabiko.tres
+# res://stage/hauntings/types/yuki_onna/haunting_yuki_onna.tres
 # res://stage/hauntings/types/yume_no_seirei/haunting_yume_no_seirei.tres
 # res://stage/recipe.gd
 # res://stage/selector/event_list_entry.gd
@@ -4016,6 +4063,8 @@
 # res://stage/stage_goal.gd
 # res://stage/stage_goal_tracker.gd
 # res://stage/stage_goal_tracker.tscn
+# res://stage/stage_plan.gd
+# res://stage/stage_plan.tscn
 # res://stage/stage_satisfiability.gd
 # res://stage/survey/episodes/episode_abandoned_gate.tres
 # res://stage/survey/episodes/episode_bamboo_grove.tres
@@ -4031,6 +4080,7 @@
 # res://stage/survey/episodes/episode_cart.tres
 # res://stage/survey/episodes/episode_cliff_shrine.tres
 # res://stage/survey/episodes/episode_cloud_shapes.tres
+# res://stage/survey/episodes/episode_damp_wood.tres
 # res://stage/survey/episodes/episode_deep_forest.tres
 # res://stage/survey/episodes/episode_desert_edge.tres
 # res://stage/survey/episodes/episode_empty_desert.tres
@@ -4038,6 +4088,7 @@
 # res://stage/survey/episodes/episode_foggy_highlands.tres
 # res://stage/survey/episodes/episode_fork.tres
 # res://stage/survey/episodes/episode_frozen_pack.tres
+# res://stage/survey/episodes/episode_frozen_river.tres
 # res://stage/survey/episodes/episode_fruits.tres
 # res://stage/survey/episodes/episode_glass_beach.tres
 # res://stage/survey/episodes/episode_glum_swamp.tres
@@ -4049,11 +4100,13 @@
 # res://stage/survey/episodes/episode_many_birds.tres
 # res://stage/survey/episodes/episode_missing_rations.tres
 # res://stage/survey/episodes/episode_misty_lake.tres
+# res://stage/survey/episodes/episode_monkey_thieves.tres
 # res://stage/survey/episodes/episode_mudslide.tres
 # res://stage/survey/episodes/episode_ocean_cliff.tres
 # res://stage/survey/episodes/episode_pace_setter.tres
 # res://stage/survey/episodes/episode_path_ahead.tres
 # res://stage/survey/episodes/episode_rain_shelter.tres
+# res://stage/survey/episodes/episode_repurposed_shrine.tres
 # res://stage/survey/episodes/episode_rest_hill.tres
 # res://stage/survey/episodes/episode_river_bridge.tres
 # res://stage/survey/episodes/episode_ruined_castle.tres
@@ -4068,7 +4121,10 @@
 # res://stage/survey/episodes/episode_shard_edge_fog.tres
 # res://stage/survey/episodes/episode_slippery_hill.tres
 # res://stage/survey/episodes/episode_snowy_castle.tres
+# res://stage/survey/episodes/episode_snowy_peak.tres
+# res://stage/survey/episodes/episode_snow_blindness.tres
 # res://stage/survey/episodes/episode_statued_ledges.tres
+# res://stage/survey/episodes/episode_steaming_pool.tres
 # res://stage/survey/episodes/episode_stream_crossing.tres
 # res://stage/survey/episodes/episode_swamp_boat.tres
 # res://stage/survey/episodes/episode_swamp_bridge.tres
@@ -4202,6 +4258,7 @@
 # res://tutorial/steps/stage/tutorial_haunting_scaling.gd
 # res://tutorial/steps/stage/tutorial_negative_cards.gd
 # res://tutorial/steps/stage/tutorial_spots_scroller.gd
+# res://tutorial/steps/stage/tutorial_stage_plan.gd
 # res://tutorial/steps/stage/tutorial_universal_slots.gd
 # res://tutorial/tutorial_arrow.gd
 # res://tutorial/tutorial_arrow.tscn
@@ -4740,6 +4797,21 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: name
+#: art/artists/artist_kounen.tres
+msgid "Uehara Kōnen"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/artists/artist_kounen.tres
+msgid ""
+"Uehara Kōnen was a painter and print designer from Tōkyo, known for tranquil landscapes.\n"
+"\n"
+"He studied under Kajita Hanko and Matsumoto Fūko in the Yōsai tradition, and was active in organizing exhibitions.\n"
+"\n"
+"He is reported to have been prolific, although most of his prints have been lost in the 1923 Great Kantō earthquake."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: name
 #: art/artists/artist_kunichika.tres
 msgid "Toyohara Kunichika"
 msgstr ""
@@ -5036,6 +5108,21 @@ msgstr ""
 #. TRANSLATORS: Category: ART_WIKI; Property: custom_date
 #: art/artists/artist_souzan.tres
 msgid "late 19th century - early 20th century"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: name
+#: art/artists/artist_takashi.tres
+msgid "Itō Takashi"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/artists/artist_takashi.tres
+msgid ""
+"Itō Takashi was a painter, illustrator, and print artist. He studied both Japanese and Western painting, and produced illustrations, notably for the children's magazine Kodomo no Kuni.\n"
+"\n"
+"In 1922 he began designing landscape prints for [url=artist:Watanabe Shōzaburō]Watanabe Shōzaburō[/url] as part of the [url=art_style:shin-hanga]shin-hanga[/url] movement.\n"
+"\n"
+"He continued to design shin-hanga and self-carved landscapes into the 1970s, creating a total of about eighty-five prints."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: name
@@ -5949,7 +6036,9 @@ msgid "Depicts Yamawarō (\"mountain child\"), a yōkai from the mountains in th
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#. Category: GAMEPLAY; Property: name
 #: art/pieces/piece_bakemono_yuki_onna.tres
+#: stage/hauntings/types/yuki_onna/haunting_yuki_onna.tres
 msgid "Yuki Onna"
 msgstr ""
 
@@ -6322,7 +6411,9 @@ msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: edits_description
 #: art/pieces/piece_eishou_owl.tres
+#: art/pieces/piece_gekkou_monkeys.tres
 #: art/pieces/piece_hasui_irises.tres
+#: art/pieces/piece_hasui_kayagafuchi.tres
 #: art/pieces/piece_hasui_lotus.tres
 #: art/pieces/piece_hasui_sanpoji_pond.tres
 #: art/pieces/piece_hasui_yuhi_waterfall.tres
@@ -6340,6 +6431,7 @@ msgstr ""
 #: art/pieces/piece_hokusai_mishima.tres
 #: art/pieces/piece_hokusai_sanjo.tres
 #: art/pieces/piece_hokusai_sazai_hall.tres
+#: art/pieces/piece_hokusai_snow_clad_landscape.tres
 #: art/pieces/piece_hokusai_tenji.tres
 #: art/pieces/piece_koson_fox.tres
 #: art/pieces/piece_koson_monkey_moon.tres
@@ -6349,6 +6441,7 @@ msgstr ""
 #: art/pieces/piece_toshikata_hanawa_hokiichi.tres
 #: art/pieces/piece_unknown_sea_bream.tres
 #: art/pieces/piece_yoshida_gingko.tres
+#: art/pieces/piece_yoshida_lake_kawaguchi.tres
 msgid "The image was cropped."
 msgstr ""
 
@@ -6595,6 +6688,16 @@ msgid "Depicts Momotarō (\"peach son\"), a popular hero of Japanese folklore. H
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_gekkou_monkeys.tres
+msgid "Monkeys"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_gekkou_monkeys.tres
+msgid "Depicts a troop of monkeys hanging off the gnarled branches of a pine tree framing Mount Fuji in the background."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_gekkou_morning_glory.tres
 msgid "Morning Glory"
 msgstr ""
@@ -6777,6 +6880,26 @@ msgid "Depicts a female samurai dragging a man who is begging for mercy. I was u
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_goyou_mount_ibuki.tres
+msgid "Mount Ibuki In Snow"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: edits_description
+#: art/pieces/piece_goyou_mount_ibuki.tres
+msgid "Only the copse of trees on the right was used."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_goyou_mount_ibuki.tres
+msgid ""
+"Depicts a river zig-zagging through a snowy landscape. Mount Ibuki appears as a silhouette against a gray sky in the background.\n"
+"\n"
+"The scene was sketched from a halted train between Kōbe and Tōkyo in December, 1919.\n"
+"\n"
+"Although it is a [url=art_style:shin-hanga]shin-hanga[/url] print, the style is very reminiscent of traditional Edo-period prints."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_goyou_yabakei_rain.tres
 msgid "Rain at Yabakei"
 msgstr ""
@@ -6827,6 +6950,21 @@ msgid ""
 "Depicts a young woman falling through the air holding an umbrella. The origin of her jump is a platform in the Kiyomizu Dera, one of the main Buddhist temples in Kyōto, established in 778. The temple is still active today, serving as a major tourist destination, but given the crowds, I can't recommend it unless you go in the off-season.\n"
 "\n"
 "The expression \"to jump off the stage at Kiyomizu\" is the Japanese equivalent of the English expression \"to take the plunge\". This refers to an Edo-period tradition that held that if one survived a 13-meter jump from the stage, one's wish would be granted. During the Edo period, 234 jumps were recorded, and of the jumpers, 85% survived. The practice was banned in 1872."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_harunobu_snow_bamboo.tres
+msgid "Woman Digging Bamboo Shoots in the Snow"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_harunobu_snow_bamboo.tres
+msgid ""
+"Depicts a young woman using a mattock to dig up bamboo shoots in a snowy setting.\n"
+"\n"
+"This was a New Year's calendar print based on the Chinese tale of Meng Zong, from the collection Twenty-Four Paragons of Filial Piety. In the tale, a young man is asked by his sick mother for a bamboo shoot soup, and finding no shoots in the middle of winter, breaks down crying, only for bamboo shoots to miraculously sprout from the frozen ground.\n"
+"\n"
+"The Mōsō bamboo species is named after this tale."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -6977,6 +7115,21 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_hasui_inokashira.tres
+msgid "Snow at Inokashira"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_hasui_inokashira.tres
+msgid ""
+"Depicts a shrine to Benzaiten on a small island in Inokashira Pond in western Tokyo.\n"
+"\n"
+"Benzaiten is the Japanese version of the Hindu goddess Saraswati adopted into both Buddhism and Shinto. She is associated with everything that flows, including water, music, speech, and the arts.\n"
+"\n"
+"The shrine is still open to visitors."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_hasui_ioridani.tres
 msgid "Ioridani Pass, Etchū"
 msgstr ""
@@ -7022,6 +7175,19 @@ msgstr ""
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/pieces/piece_hasui_karatsu_ruins.tres
 msgid "Depicts a ruined rice warehouse in the coastal town of Karatsu in Saga prefecture."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_hasui_kayagafuchi.tres
+msgid "The Kayagafuchi Rapids in Nagato Gorge"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_hasui_kayagafuchi.tres
+msgid ""
+"Depicts a pool of water, inexplicably still despite being part of rushing whitewater rapids, surrounded by fiery autumn foliage.\n"
+"\n"
+"The Kayaga Ravine in Yamaguchi prefecture remains well-maintained and easily accessible to tourists today."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -7262,6 +7428,24 @@ msgid ""
 "Mitsuuji's distinctive ebi-chasen-mage (\"shrimp tea whisk topknot\") hairstyle was popular in Edo-period Genji-related art.\n"
 "\n"
 "Several museums incorrectly attribute this print to the original Hiroshige."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_hiroshige_2_fishing_lake_suwa.tres
+msgid "Catching Lamprey Eel and Rockfish on Lake Suwa in Shinano Province"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: edits_description
+#: art/pieces/piece_hiroshige_2_fishing_lake_suwa.tres
+msgid "The fishermen and the fishing hole were edited out."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_hiroshige_2_fishing_lake_suwa.tres
+msgid ""
+"Depicts men fishing for lamprey eels and rockfish through an ice fishing hole in a frozen lake, while their companions tend a large smoky fire.\n"
+"\n"
+"The scene is set at Lake Suwa in Shinana province (present-day Nagano prefecture)."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -9020,6 +9204,19 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_hiroshige_wada.tres
+msgid "Wada"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_hiroshige_wada.tres
+msgid ""
+"Depicts travelers climbing a snowy mountain pass near the Wada station of the Kisokaidō in Shinano province (present-day Nagawa, Nagano prefecture). The mountain in the background is Mount Ontake.\n"
+"\n"
+"This stretch of the route was considered one of the most difficultdue to its steepness."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_hiroshige_yase.tres
 msgid "Yase Village"
 msgstr ""
@@ -9034,7 +9231,7 @@ msgstr ""
 msgid ""
 "Depicts village women carrying kindling, tools and a ladder. The location is yase village in Kyōto, still standing at the foot of Mount Hiei today.\n"
 "\n"
-"The women are [url=https://www.japan-experience.com/all-about-japan/kyoto/temples-shrines/oharame-the-peddler-maidens-of-ohara-kyoto]\"ōharame\"[/url], female peddlers of kindling from the nearby village of Ōhara. They had elaborate hairstyles around which they wrapped towels, placing the kindling on top of it to make the trek to Kyōto. They blackened their teeth and wore tight-sleeved kimonos with white leggings underneath.\n"
+"The women are [url=https://www.mlit.go.jp/tagengo-db/en/R1-01648.html]\"ōharame\"[/url], female peddlers of kindling from the nearby village of Ōhara. They had elaborate hairstyles around which they wrapped towels, placing the kindling on top of it to make the trek to Kyōto. They blackened their teeth and wore tight-sleeved kimonos with white leggings underneath.\n"
 "\n"
 "Tourists today can visit the village's visitor center to dress up as ōharame, and there's an annual Ōharame Festival as well."
 msgstr ""
@@ -9466,6 +9663,19 @@ msgid "Depicts a village surrounded by a landscape of hilly fields, with Mount F
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_hokusai_snow_clad_landscape.tres
+msgid "A Snow–clad Landscape with Gray Clouds"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_hokusai_snow_clad_landscape.tres
+msgid ""
+"Depicts a snowy scene featuring a hut next to a stream with a bridge over it, with fog obscuring much of the surrounding landscape.\n"
+"\n"
+"This print is signed Sōri Aratame, which is a name Hokusai used around 1800."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_hokusai_south_wind_clear_sky.tres
 msgid "Fine Wind, Clear Morning"
 msgstr ""
@@ -9853,6 +10063,21 @@ msgid "Depicts a monkey reaching with a long arm towards the reflection of the m
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_koson_nanten.tres
+msgid "Nanten Bush and Fly-catchers in Snow"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_koson_nanten.tres
+msgid ""
+"Depicts flycatchers perched among bunches of nandina berries covered with a layer of snow.\n"
+"\n"
+"Nandina, also known as heavenly bamboo despite being unrelated to bamboo, is a traditional symbol of winter in Japan, used in wintertime ikebana arrangements. It also symbolizes fortune, as its Japanese name, nanten, is a homophone for \"turning difficulty around\".\n"
+"\n"
+"The berries are toxic due to cyanide content, especially when unripe."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_koson_nest.tres
 msgid "Japanese Common Crane on Branch of Pine"
 msgstr ""
@@ -10025,6 +10250,21 @@ msgid "Depicts a priest ringing a temple bell at night, with several roofs and a
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_kounen_towing_boat.tres
+msgid "Towing Boats in Winter"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: edits_description
+#: art/pieces/piece_kounen_towing_boat.tres
+msgid "The houses were turned into snowdrifts and the image was cropped."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_kounen_towing_boat.tres
+msgid "Depicts figures in snow-covered straw coats plodding through a grey, snowy landscape. They stoop forward pulling on lines attached to a boat outside the frame."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_kunichika_pirate_chief.tres
 msgid "Kezori Kuemon"
 msgstr ""
@@ -10079,6 +10319,28 @@ msgid ""
 "iridescent.\n"
 "In the hazy shadow,\n"
 "Lovers embrace.[/i]"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_kunisada_ishiyama_temple.tres
+msgid "Ishiyama Temple in Omi Province, No. 13 on the Saikoku Pilgrimage Route"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: edits_description
+#: art/pieces/piece_kunisada_ishiyama_temple.tres
+msgid "Only the sitting monk was used."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_kunisada_ishiyama_temple.tres
+msgid ""
+"Depicts the 8th-century monk Rōben meeting a mysterious old man who confirms that their meeting place is an appropriate site for a temple to Nyoirin Kannon.\n"
+"\n"
+"The top part depicts [url=https://en.wikipedia.org/wiki/Ishiyama-dera]Ishiyama temple[/url] in Ōmi province (present-day Ōtsu, Shiga prefecture), which was built as a result. The temple is the 13th stop on the Saigoku Kannon Pilgrimage route.\n"
+"\n"
+"The text tells the story of Rōben praying on Emperor Shōmu's behalf to the wrathful deity Zaō Gongen for gold to gilt a Buddha statue. The deity refuses, but directs the monk to Ōmi province to pray to Kannon instead. When Rōben does so, gold is first discovered in Japan.\n"
+"\n"
+"This print was a collaboration with [url=artist:Utagawa Hiroshige II]Utagawa Hiroshige II[/url]. Kunisada did the human figures, while Hiroshige II did the landscape insets."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -10138,6 +10400,24 @@ msgid ""
 "Depicts the fictional Ashikaga Mitsuuji on a picnic, with attendants bringing mushrooms for the meal.\n"
 "\n"
 "Mitsuuji is the protagonist of a 19th-century serial novel A Fraudulent Murasaki's Rustic Genji by Ryūtei Tanehiko, a swashbuckling adaptation of the 11th-century novel, The Tale of Genji."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_kunisada_snow_garden.tres
+msgid "Eastern Genji: Garden in Snow"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: edits_description
+#: art/pieces/piece_kunisada_snow_garden.tres
+msgid "Only the right panel was used."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_kunisada_snow_garden.tres
+msgid ""
+"Depicts three ladies putting the finishing touches to a snow rabbit in a wintertime garden. The figure on the left is Ashikaga Mitsuuji, the Genji stand-in from the Edo-period adaptation of the Tale of Genji called A Rustic Genji.\n"
+"\n"
+"The center panel has a [url=artist:Utagawa Hiroshige]Hiroshige[/url] seal, while the side panels have Kunisada ones. Is it like that Kunisada was responsible for the figures while Hiroshige designed the landscape. This collaboration aim for a broader appeal by capturing both artists' audiences."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -10677,6 +10957,19 @@ msgid "This surimono (commissioned prints) depicts a takarabune (\"treasure ship
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_shousou_firewood.tres
+msgid "Selling Firewood"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_shousou_firewood.tres
+msgid ""
+"Depicts a woman carrying bundles of brushwood on her back and a string of persimmons in her hand. Such firewood sellers were a staple of Edo-period villages, and often sold the wood on roadsides or brought it to town.\n"
+"\n"
+"This print served as the frontispiece for the magazine Bungei Kurabu, vol. 14 no. 15."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_shousou_tigers.tres
 msgid "The Qing Army's Foolish Plan of Using Tigers as Weapons"
 msgstr ""
@@ -10820,6 +11113,16 @@ msgstr ""
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_souzan_tanuki.tres
 msgid "Tanuki in Grass"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_takashi_lake_shibayama.tres
+msgid "Lake Shibayama in Kaga"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_takashi_lake_shibayama.tres
+msgid "Depicts a lone figure bundled in a straw coat hauling a wooden sled along the snowy shores of Lake Shibayama, passing a tiny vermillion shrine. The Kaga mountains fill the background."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -11217,6 +11520,31 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_yoshida_lake_kawaguchi.tres
+msgid "Mount Fuji from Lake Kawaguchi"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_yoshida_lake_kawaguchi.tres
+msgid "Depicts the northern side of Mount Fuji as seen from the shores of Lake Kawaguchi, one of the Fuji Five Lakes that were created by past eruptions."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
+#: art/pieces/piece_yoshida_musashino.tres
+msgid "Mount Fuji from Musashino"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: edits_description
+#: art/pieces/piece_yoshida_musashino.tres
+msgid "EDIT: The image was recolored and cropped."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/pieces/piece_yoshida_musashino.tres
+msgid "Depicts fields on the Musashino plateau near Tokyo, stretching to the horizon. A small snow-capped Fuji rises in the far distance."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_yoshida_nigatsudo_temple.tres
 msgid "Nigatsudo Temple"
 msgstr ""
@@ -11252,18 +11580,16 @@ msgid "The head of the Sphinx, outside Cairo, Egypt, before it had been fully ex
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
-#: art/pieces/piece_yoshida_stupa.tres
-msgid "A Gate to the Stupa of Sanchi"
-msgstr ""
-
-#. TRANSLATORS: Category: ART_WIKI; Property: edits_description
-#: art/pieces/piece_yoshida_stupa.tres
-msgid "Only the gate was cut out, simplified, and used in a composition."
+#: art/pieces/piece_yoshimune_holy_law.tres
+msgid "Auspicious Sign of the Wonderful Dharma"
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
-#: art/pieces/piece_yoshida_stupa.tres
-msgid "Depicts the gate to the Buddhist stupa in Sanchi, India, built in the 3rd century BCE. The monument still stands."
+#: art/pieces/piece_yoshimune_holy_law.tres
+msgid ""
+"Depicts the famous 13th-century priest Nichiren seated in a snow-covered hut, presumably reciting the Lotus Sutra.\n"
+"\n"
+"It is unclear which specific episode of Nichiren's life this prints illustrates. Some online sources cite a miraculously averted assassination attempt, but that does not match any recorded stories."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -11766,7 +12092,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/series/series_gekkou_fuji.tres
-msgid "This set of 95 known prints continues the long ukiyo-e tradition of depicting mount Fuji from various scenic and interesting locations. The mountain is usually not the focus of the image, but rather a small background detail."
+msgid "This set of 95 known prints continues the long ukiyo-e tradition of depicting Mount Fuji from various scenic and interesting locations. The mountain is usually not the focus of the image, but rather a small background detail."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: name
@@ -11807,6 +12133,16 @@ msgstr ""
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/series/series_gekkou_women_flowers.tres
 msgid "This set of 24 depicts women together with flowers associated with each person. Some prints use metallic overprinting."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: name
+#: art/series/series_hasui_selected_views.tres
+msgid "Selected Views of Japan"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/series/series_hasui_selected_views.tres
+msgid "This series depicts various landscapes throughout Japan, including both famous places ([url=art_style:meisho-e]meisho-e[/url]) and unknown rural and wilderness scenes."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: name
@@ -12232,6 +12568,16 @@ msgid "A set of 58 prints by [url=artist:Utagawa Kuniyoshi]Kuniyoshi[/url], [url
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: name
+#: art/series/series_yoshida_fuji.tres
+msgid "10 Views of Mount Fuji"
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: blurb
+#: art/series/series_yoshida_fuji.tres
+msgid "This set of 10 prints revisits the classic subject of Fuji from a variety of perspectives atmospheric conditions, including unusual viewpoints such as from above a sea of clouds."
+msgstr ""
+
+#. TRANSLATORS: Category: ART_WIKI; Property: name
 #: art/series/series_yoshida_south_alps.tres
 msgid "Southern Japan Alps"
 msgstr ""
@@ -12444,7 +12790,7 @@ msgstr ""
 #: relics/selector/relic_icon.gd:80
 #: relics/uncommon/cicada_shell/relic_cicada_shell.gd:35
 #: relics/uncommon/mended_teacup/relic_mended_teacup.gd:59
-#: run/inspiration_display.gd:110
+#: run/inspiration_display.gd:111
 #: run/run_end/discovery_event.gd:41
 #: run/run_end/discovery_event.gd:45
 #: run/run_end/discovery_event.gd:49
@@ -12468,10 +12814,10 @@ msgstr ""
 #: stage/selector/haunting_list_entry.gd:57
 #: stage/selector/haunting_list_entry.gd:61
 #: stage/selector/survey_preview_entry.gd:72
-#: stage/spots/spot.gd:195
-#: stage/spots/spot.gd:198
-#: stage/spots/spot.gd:200
-#: stage/spots/spot.gd:202
+#: stage/spots/spot.gd:206
+#: stage/spots/spot.gd:209
+#: stage/spots/spot.gd:211
+#: stage/spots/spot.gd:213
 #: stage/stage_goal_tracker.gd:198
 #: stage/stage_goal_tracker.gd:215
 #: stage/survey/survey_recipe.gd:210
@@ -12492,7 +12838,7 @@ msgstr ""
 
 #: art/viewer/artist_details.gd:41
 #: stage/selector/survey_preview_entry.gd:62
-#: stage/spots/spot.gd:204
+#: stage/spots/spot.gd:215
 msgid "[ul]\n"
 msgstr ""
 
@@ -12505,7 +12851,7 @@ msgstr ""
 #: quests/settler/goals/settler_quest_goal_global_upgrades.gd:73
 #: quests/settler/goals/settler_quest_goal_settlement_upgrades.gd:60
 #: stage/selector/survey_preview_entry.gd:66
-#: stage/spots/spot.gd:211
+#: stage/spots/spot.gd:222
 msgid "[/ul]"
 msgstr ""
 
@@ -13192,8 +13538,8 @@ msgstr ""
 #: stage/hauntings/haunting_base.gd:138
 #: stage/selector/haunting_list_entry.gd:51
 #: stage/selector/haunting_list_entry.gd:53
-#: stage/spots/spot.gd:254
 #: stage/spots/spot.gd:265
+#: stage/spots/spot.gd:276
 msgid "“%s”"
 msgstr ""
 
@@ -14919,15 +15265,15 @@ msgid "<term:card_ability>s: "
 msgstr ""
 
 #: cards/card_type.gd:219
-#: events/system/event.gd:105
-#: events/system/event.gd:107
-#: events/system/event.gd:109
-#: events/system/event.gd:111
+#: events/system/event.gd:108
+#: events/system/event.gd:110
 #: events/system/event.gd:112
-#: events/system/event.gd:130
-#: events/system/event.gd:132
-#: events/system/event.gd:134
+#: events/system/event.gd:114
+#: events/system/event.gd:115
+#: events/system/event.gd:133
+#: events/system/event.gd:135
 #: events/system/event.gd:137
+#: events/system/event.gd:140
 #: events/system/outcomes/all/event_outcome_all.gd:29
 #: events/system/outcomes/choose_card/event_outcome_choose_card.gd:25
 #: events/system/requirements/event_requirement_all.gd:31
@@ -152888,7 +153234,7 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: card_name
 #: cards/tier2/card_sky.tres
 #: map/map.gd:77
-#: stage/survey/survey_episode.gd:87
+#: stage/survey/survey_episode.gd:91
 msgid "Sky"
 msgstr ""
 
@@ -154284,6 +154630,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: card_name
 #: cards/tier2/card_spring.tres
+#: run/season_manager.gd:22
 msgid "Spring"
 msgstr ""
 
@@ -188586,7 +188933,7 @@ msgstr ""
 #: companions/tai/companion_recipe_tai.gd:40
 #: companions/tanuki/companion_recipe_tanuki.gd:48
 #: companions/tiger/companion_recipe_tiger.gd:22
-#: hub/run_setup/run_setup.gd:306
+#: hub/run_setup/run_setup.gd:322
 #: run/run_end/run_end.gd:433
 msgid ""
 "<header_font_size>[b]%s <term:companion> Ability[/b][/font_size]\n"
@@ -196785,6 +197132,75 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: event_name
+#: events/generic/bird_berries/event_bird_berries.tres
+msgid "Bird Food"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/bird_berries/event_bird_berries.tres
+msgid ""
+"It has been a harsh winter, and the caretakers of the wildlife sanctuary are concerned. Food has been scarce for many of the animals in their care.\n"
+"\n"
+"They become especially worried after seeing birds relying on the bright red nandina berries for nourishment. Despite their beauty, the berries are toxic if they are the birds' only food source. Several have already fallen ill."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/bird_berries/event_bird_berries.tres
+msgid "Give the birds seeds from the granaries."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/bird_berries/event_bird_berries.tres
+msgid ""
+"The caretakers scatter an assortment of dried grains and seeds on the fresh snow by the berry bushes.\n"
+"\n"
+"The birds flock to the offering, eating hungrily. \n"
+"\n"
+"This will save some from perishing before spring, but by then they will all learn to rely on the caregivers."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/bird_berries/event_bird_berries.tres
+msgid "Remove the berries."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/bird_berries/event_bird_berries.tres
+msgid ""
+"Unwilling to risk any more birds dying, the caretakers cut the clusters of berries off the bushes.\n"
+"\n"
+"The birds, unable to find other food sources, soon leave the reserve. Who knows how this will affect the rest of the wildlife."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/bird_berries/event_bird_berries.tres
+msgid "Transplant other fruiting plants."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/bird_berries/event_bird_berries.tres
+msgid ""
+"After a thorough search, the caretakers realize that some settlers grow roses as decorations. By winter their flowers are long gone, but the rose hips could serve as food for the birds.\n"
+"\n"
+"The caretakers recruit help and spend weeks transplanting the roses into the forest, close to the nandina bushes.\n"
+"\n"
+"Their plan proves successful, and soon the birds learn to augment their diet, making it through the winter successfully."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/bird_berries/event_bird_berries.tres
+msgid "Leave them be."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/bird_berries/event_bird_berries.tres
+msgid ""
+"The caretakers decide to allow nature to take its course.\n"
+"\n"
+"Some birds do not survive the winter, but in time the flock learns to be more discerning of their food sources."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: event_name
 #: events/generic/bird_man/event_bird_man.tres
 msgid "The Bird Man"
 msgstr ""
@@ -197143,6 +197559,71 @@ msgid ""
 "The young woman gives in to the social pressure and stops wandering among the ancient bones.\n"
 "\n"
 "She resolves to take up more acceptable pastimes, like cooking and mending clothes."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: event_name
+#: events/generic/bonfire_party/event_bonfire_party.tres
+msgid "The Bonfire Party"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/bonfire_party/event_bonfire_party.tres
+msgid ""
+"A large group of pilgrims has arrived to spend the night at the rest stop. Some of them head to the town for water and food, while the rest are to gather firewood.\n"
+"\n"
+"When the town group returns, they find their companions drinking rice wine and singing merrily around a huge bonfire. A bonfire that has used up all the firewood meant to keep them warm for the night."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/bonfire_party/event_bonfire_party.tres
+msgid "Ask locals for firewood."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/bonfire_party/event_bonfire_party.tres
+msgid ""
+"The sober pilgrims head to the nearby farms to ask for firewood. After several refusal, a farmer finally takes pity on them - she has no wood to spare, but she does offer an alternative.\n"
+"\n"
+"The group returns with baskets of dried dung. Enough to keep the fire burning, but it is now considerably less fragrant."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/bonfire_party/event_bonfire_party.tres
+msgid "Continue moving to stay warm."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/bonfire_party/event_bonfire_party.tres
+msgid ""
+"The pilgrims stay warm until the fire dies, then set off into the night, hoping that the movement will keep them from freezing.\n"
+"\n"
+"When dawn comes and the cold eases, they discover that they had been turned around and spent much of the night walking in the wrong direction."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/bonfire_party/event_bonfire_party.tres
+msgid "Huddle together."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/bonfire_party/event_bonfire_party.tres
+msgid ""
+"Without a fire to keep them warm, the pilgrims reach for the only other source of heat in the vicinity: their fellow travelers.\n"
+"\n"
+"They overlap all their mats and sleep huddled in a pile. It isn't as warm as a fire, but in the morning they already feel closer."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/bonfire_party/event_bonfire_party.tres
+msgid "Join the festivities."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/bonfire_party/event_bonfire_party.tres
+msgid ""
+"The sober pilgrims sigh. It has been a long journey, and they could use some revelry. \n"
+"\n"
+"The party continues late into the night, but by morning everyone wakes up shivering."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: event_name
@@ -197769,6 +198250,71 @@ msgid "Do not engage with the madman."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: event_name
+#: events/generic/dead_husband/event_dead_husband.tres
+msgid "Dealing with Grief"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/dead_husband/event_dead_husband.tres
+msgid ""
+"The snowfall is heavy this winter, and the lake shrine hasn't seen many visitors in recent times. Today the priest notices a lone woman approaching beneath a snow-covered umbrella. \n"
+"\n"
+"He recognizes her as a widow whose husband drowned in a recent storm. In her grief, she rages against the heavens. She demands to know why the Enlightened One has allowed her loved one to die."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/dead_husband/event_dead_husband.tres
+msgid "The will of the heavens is beyond comprehension."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/dead_husband/event_dead_husband.tres
+msgid ""
+"The priest explains that mortals can't always comprehend the ways of the Enlightened One. Her husband's death may have been in service of a greater purpose, beyond human understanding.\n"
+"\n"
+"The widow can't find much comfort in his words. It will probably be her last visit to a shrine."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/dead_husband/event_dead_husband.tres
+msgid "Her husband lives on as the lake's spirit."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/dead_husband/event_dead_husband.tres
+msgid ""
+"The priest suggests that perhaps her husband's spirit now dwells within the lake, protecting others from the fate he suffered. Though she can no longer see him, part of him remains, watching over them all.\n"
+"\n"
+"He helps her burn an offering, and together they watch as the smoke drifts across the lake. The gesture allows her to feel a moment of closeness to the one she loved so dearly."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/dead_husband/event_dead_husband.tres
+msgid "The settlement angered the lake spirit."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/dead_husband/event_dead_husband.tres
+msgid ""
+"The priest suggests that the settlers may have offended the spirit of the lake, and her husband was the unfortunate victim of that anger.\n"
+"\n"
+"Within days, word spreads throughout the settlement, and few dare to approach the lake without first making an offering and receiving a protective talisman."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/dead_husband/event_dead_husband.tres
+msgid "Death and grief are part of nature."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/dead_husband/event_dead_husband.tres
+msgid ""
+"The priest explains that sooner or later, death is inevitable. If the heavens decided who would live or die, he suggests, then we wouldn't all be mortal. Grief is likewise a natural consequence of the love they shared, and the pain will subside in time.\n"
+"\n"
+"The widow takes little comfort in these words."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: event_name
 #: events/generic/desert_archive/event_desert_archive.tres
 msgid "Beneath the Sands"
 msgstr ""
@@ -198310,6 +198856,71 @@ msgid ""
 "The logs are split and laid with care. By morning, there's a dry, clear path from the settlement to the grove.\n"
 "\n"
 "It may be mundane, but it gets people where they need to go."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: event_name
+#: events/generic/firewood_persimmon/event_firewood_persimmon.tres
+msgid "A Sweet Treat"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/firewood_persimmon/event_firewood_persimmon.tres
+msgid ""
+"A firewood gatherer took a different route back to the settlement today. As she passed a copse of trees, she noticed a branch hanging heavy with ripe red persimmons.\n"
+"\n"
+"As she is carrying the unexpected bounty back, she is considering what to do with it. Her family could use the treat, but the winter has been hard for everyone, and other households are struggling to make their provisions last until spring."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/firewood_persimmon/event_firewood_persimmon.tres
+msgid "Distribute the fruit freely."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/firewood_persimmon/event_firewood_persimmon.tres
+msgid ""
+"The woman offers a persimmon to each person she passes.\n"
+"\n"
+"She quickly runs out of fruit, but many get a chance to taste the sweet treat, and she earns many a smile in return."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/firewood_persimmon/event_firewood_persimmon.tres
+msgid "Give the fruit to the neediest."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/firewood_persimmon/event_firewood_persimmon.tres
+msgid ""
+"The woman chooses her neighbor, an elderly widow with a house full of hungry grandchildren, to be the lucky recipient.\n"
+"\n"
+"When she leaves the fruit at the woman's doorstep, she is overcome with an impulse for generosity and ends up leaving a bundle of firewood as well."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/firewood_persimmon/event_firewood_persimmon.tres
+msgid "Offer the fruit to the shrine."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/firewood_persimmon/event_firewood_persimmon.tres
+msgid ""
+"Feeling guilty for wanting to keep the fruit, the woman decides to leave it as an offering at the little community shrine.\n"
+"\n"
+"She hopes that the spirits will appreciate the rare treat."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/firewood_persimmon/event_firewood_persimmon.tres
+msgid "Keep the fruit."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/firewood_persimmon/event_firewood_persimmon.tres
+msgid ""
+"Thinking of her sweet-tooth son and her own empty belly, the woman hides the fruit in her sleeves before reaching the settlement.\n"
+"\n"
+"Her family is delighted by the unusual addition to their dinner, but the woman can't help thinking of her hungry neighbors as she watches the smile on her son's face."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: event_name
@@ -201598,6 +202209,154 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: event_name
+#: events/generic/snow_hermit/event_snow_hermit.tres
+msgid "The Hermit"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/snow_hermit/event_snow_hermit.tres
+msgid ""
+"Loggers out in the woods are astounded to come across a tiny hut, nearly buried under a thick canopy of snow.\n"
+"\n"
+"Inside they find an old hermit, who wasn't part of the expedition. Frail and worn, he is too overwhelmed at seeing people to even speak.\n"
+"\n"
+"When he finally opens his mouth, the words tumble out in an avalanche, as he admits to fleeing his shard and leaving his family behind to escape a plague that had consumed his town. He seems to believe it had been a punishment for his sins, and considers his exile a repentance."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/snow_hermit/event_snow_hermit.tres
+msgid "Bring him back to the settlement."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/snow_hermit/event_snow_hermit.tres
+msgid ""
+"Concerned for the old man's health, the loggers bring him back to the settlement and assign him a house and a food ration.\n"
+"\n"
+"The hermit gains strength in time, but years of solitude and shame have left him ill-equipped to live among other people.\n"
+"\n"
+"He spends his days clutching his rosary and gazing longingly towards the woods."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/snow_hermit/event_snow_hermit.tres
+msgid "Establish regular visits."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/snow_hermit/event_snow_hermit.tres
+msgid ""
+"The settlers respect the hermit's desire to remain in the wilderness, but send someone out every few days to bring food and share news.\n"
+"\n"
+"It takes a while for the hermit to warm up to this connection to the community, but soon he greets his visitors with bundles of wild herbs and baskets of mushrooms in thanks."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/snow_hermit/event_snow_hermit.tres
+msgid "Assign him a helper."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/snow_hermit/event_snow_hermit.tres
+msgid ""
+"The settlers fear for the hermit's wellbeing, and send a young orphan girl to live with him and help him around his hut.\n"
+"\n"
+"The old man refuses help, but lets the girl stay. In time, he starts teaching her the ways of the forest, pointing out medicinal herbs and teaching her to identify edible mushrooms.\n"
+"\n"
+"Before long, she will be the town's expert on wilderness survival."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/snow_hermit/event_snow_hermit.tres
+msgid "Leave him be."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/snow_hermit/event_snow_hermit.tres
+msgid ""
+"The settlers respect the old man's desire for solitude, and leave him alone.\n"
+"\n"
+"As the blizzards grow harsher, they watch smoke continue to rise from his hut for a time.\n"
+"\n"
+"When the snows melt, a passing forager will find the hut grown cold, the hermit peacefully seated inside, his rosary still clasped in his hands."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: event_name
+#: events/generic/snow_rabbit/event_snow_rabbit.tres
+msgid "The Snow Rabbit"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/snow_rabbit/event_snow_rabbit.tres
+msgid ""
+"Three friends have spent all afternoon making an enormous snow rabbit.\n"
+"\n"
+"Now they are putting on the finishing touches. One woman carefully sculpts the rabbit's long ears with a knife. Another sticks a pair of clay bowls sideways into the rabbit's head to make eyes.\n"
+"\n"
+"The third woman has the hardest task: she has to decide what the statue is supposed to symbolize."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/snow_rabbit/event_snow_rabbit.tres
+msgid "It symbolizes joy and freedom."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/snow_rabbit/event_snow_rabbit.tres
+msgid ""
+"The woman decides that the statue stands for joy and freedom.\n"
+"\n"
+"\"Let us be free to play and frolic, like a rabbit loose in the wilderness!\" she says.\n"
+"\n"
+"Her companions decide not to bring up the long list of predators which hunt rabbits."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/snow_rabbit/event_snow_rabbit.tres
+msgid "It symbolizes enduring the cold."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/snow_rabbit/event_snow_rabbit.tres
+msgid ""
+"The woman decides that the statue stands for resilience against the cold.\n"
+"\n"
+"\"Let us endure the cold winter like the hare, who grows thick fur and spends the winter eating twigs!\" she says.\n"
+"\n"
+"The joy of the activity seems to drain a little as a result."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/snow_rabbit/event_snow_rabbit.tres
+msgid "It symbolizes innocence."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/snow_rabbit/event_snow_rabbit.tres
+msgid ""
+"The woman decides that the statue stands for innocence and purity.\n"
+"\n"
+"\"Let us be pure and clean, like the snow-white fur of the hare's winter coat!\" she says.\n"
+"\n"
+"Her companions decide not to bring up the fact that for the rest of the year, the hares aren't white at all."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/snow_rabbit/event_snow_rabbit.tres
+msgid "It symbolizes fertility."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/snow_rabbit/event_snow_rabbit.tres
+msgid ""
+"The woman decides that the statue stands for fertility.\n"
+"\n"
+"\"Let us be fertile and multiply, like hares in a winter burrow!\" she says.\n"
+"\n"
+"Her companions find it hard to suppress laughter."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: event_name
 #: events/generic/soggy_mill/event_soggy_mill.tres
 msgid "Soggy Mill"
 msgstr ""
@@ -201928,6 +202687,7 @@ msgstr ""
 #. Category: EVENTS; Property: label
 #: events/generic/swamp_fortress/event_swamp_fortress.tres
 #: stage/survey/episodes/episode_canyon_shrine.tres
+#: stage/survey/episodes/episode_repurposed_shrine.tres
 #: stage/survey/episodes/episode_tranquil_bay.tres
 msgid "Leave an offering."
 msgstr ""
@@ -203517,6 +204277,215 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: event_name
+#: events/generic/winter_bamboo/event_winter_bamboo.tres
+msgid "The Unseasonal Shoots"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_bamboo/event_winter_bamboo.tres
+msgid ""
+"The grove keeper is clearing debris from a recent storm, swinging her mattock and humming to herself, when she notices something strange: a reddish-brown shoot poking through the white snow.\n"
+"\n"
+"As she clears the snow further, she manages to uncover more shoots breaking through the ground nearby. To find bamboo sprouting in the middle of winter is surely a miracle."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_bamboo/event_winter_bamboo.tres
+msgid "Cook the bamboo shoots into a feast."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_bamboo/event_winter_bamboo.tres
+msgid ""
+"The grove keeper gathers the tender shoots and prepares them into a feast, frying the most tender tips, and braising the rest in a savory miso broth.\n"
+"\n"
+"Perhaps there was more to this miracle, but a delicious dinner in lean times is its own kind of magic."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_bamboo/event_winter_bamboo.tres
+msgid "Find out the reason for the unseasonal appearance."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_bamboo/event_winter_bamboo.tres
+msgid ""
+"The grove keeper recruits farmers to examine the shoots.\n"
+"\n"
+"As they dig through the snow and layers of decayed bamboo leaves, they find a thriving colony of earthworms and beetle larvae thriving underneath.\n"
+"\n"
+"It seems that the decay helped keep the soil from freezing, while the worms turned the soil fertile enough for bamboo to grow even in winter."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_bamboo/event_winter_bamboo.tres
+msgid "Declare the site sacred."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_bamboo/event_winter_bamboo.tres
+msgid ""
+"The grove keeper summons the local priest and demonstrates the miraculous shoots.\n"
+"\n"
+"Together, they pound stakes into the ground surrounding the shoots, and hang between them heavy ropes festooned with paper streamers.\n"
+"\n"
+"The shoots do not survive the winter, but the settlers continue to come, offering prayers to the spirits of the grove."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_bamboo/event_winter_bamboo.tres
+msgid "Leave the shoots undisturbed."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_bamboo/event_winter_bamboo.tres
+msgid ""
+"The grove keeper, in awe of the miracle, decides to leave the shoots undisturbed, but clears the snow from the area each day.\n"
+"\n"
+"By spring the shoots are already fully grown, enough to provide an extra harvest."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: event_name
+#: events/generic/winter_carpenters/event_winter_carpenters.tres
+msgid "The Shape of Wood"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_carpenters/event_winter_carpenters.tres
+msgid ""
+"The sawyers are finishing up their orders for the winter, and decide to dedicate the rest of the season to learning.\n"
+"\n"
+"Today, they invite a master wood carver to share his insight. Rather than giving a lecture, he takes a block of wood and sets it down, solemnly.\n"
+"\n"
+"\"What is the perfect shape for this block?\" he asks."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_carpenters/event_winter_carpenters.tres
+msgid "It should be a fan."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_carpenters/event_winter_carpenters.tres
+msgid ""
+"\"It should be a fan,\" argues one of the attendees.\n"
+"\n"
+"He explains that one must look beyond the present. Although the weather is cold now, when summer comes, there may only be enough wood for essentials, and carving a fan now will bring comfort in the future.\n"
+"\n"
+"The master nods, but does not seem convinced."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_carpenters/event_winter_carpenters.tres
+msgid "It should be a pair of chopsticks."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_carpenters/event_winter_carpenters.tres
+msgid ""
+"\"It should be a pair of chopsticks,\" argues one of the attendees.\n"
+"\n"
+"Eating is the most essential of human needs, she explains, and people will always need chopsticks, so the work will never go to waste.\n"
+"\n"
+"The master nods, but does not seem convinced."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_carpenters/event_winter_carpenters.tres
+msgid "It should be a wheel."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_carpenters/event_winter_carpenters.tres
+msgid ""
+"\"It should be a wheel,\" argues one of the attendees.\n"
+"\n"
+"One must always seek the highest challenge to improve, he explains, and a wheel requires the most precise balance of accuracy, sturdiness, and lightness.\n"
+"\n"
+"The master nods, but does not seem convinced."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_carpenters/event_winter_carpenters.tres
+msgid "It should remain uncarved."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_carpenters/event_winter_carpenters.tres
+msgid ""
+"\"It should remain uncarved,\" argues one of the attendees.\n"
+"\n"
+"Once carved, the block will only ever serve one purpose, she explains. By keeping the wood untouched, it maintains unlimited potential to adapt to whatever needs may arise in the future.\n"
+"\n"
+"The master only smiles in response."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: event_name
+#: events/generic/winter_fields/event_winter_field.tres
+msgid "The Winter Crop"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_fields/event_winter_field.tres
+msgid ""
+"The buckwheat has long been harvested, and the fields tilled. Now they lie empty, awaiting their snow blanket.\n"
+"\n"
+"The farmers, however, are restless. They want to try planting a winter crop, but they disagree on what to plant."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_fields/event_winter_field.tres
+msgid "Plant daikon radishes."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_fields/event_winter_field.tres
+msgid ""
+"The farmers plant the fields with daikon radishes.\n"
+"\n"
+"When the roots are harvested, they prove to be an instant success among the settlers. For a month, no meal is eaten without radish playing a role."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_fields/event_winter_field.tres
+msgid "Plant barley."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_fields/event_winter_field.tres
+msgid ""
+"The farmers plant the fields with barley.\n"
+"\n"
+"It will survive the cold, and will help feed the town, but when the next buckwheat season comes, the farmers will find that the soil has been depleted, and its fertility will suffer."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_fields/event_winter_field.tres
+msgid "Plant peas."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_fields/event_winter_field.tres
+msgid ""
+"The farmers plant the fields with peas. They grow well in the cold, their pods safe under the snow.\n"
+"\n"
+"When the next buckwheat season comes, the farmers will be surprised to find that this winter crop has enriched the soil."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_text
+#: events/generic/winter_fields/event_winter_field.tres
+msgid "Leave them fallow."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
+#: events/generic/winter_fields/event_winter_field.tres
+msgid ""
+"Unable to agree on a crop and afraid to impact future fertility, the farmers leave the fields fallow.\n"
+"\n"
+"Perhaps it is for the best."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: event_name
 #. Category: GAMEPLAY; Property: title
 #. Category: GAMEPLAY; Property: name
 #: events/landmark/communal_baths/event_communal_baths.tres
@@ -204826,14 +205795,14 @@ msgid "Leave the project for another shard."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
-#: events/system/event.gd:136
+#: events/system/event.gd:139
 #: events/system/scenes/event_choice_scene.gd:58
 #: hub/museum/museum_browser.gd:32
 #: hub/museum/museum_browser.gd:36
 #: hub/museum/museum_browser.gd:42
 #: hub/museum/museum_browser.gd:46
 #: hub/museum/museum_detail_companion.gd:33
-#: hub/museum/museum_detail_event.gd:85
+#: hub/museum/museum_detail_event.gd:97
 #: hub/museum/museum_detail_haunting.gd:76
 #: hub/museum/museum_detail_relic.gd:36
 #: hub/museum/museum_detail_settler_quest.gd:29
@@ -205559,6 +206528,16 @@ msgstr ""
 msgid "One of the four reflected <term:aspect>s: <term:aspect.craft>, <term:aspect.spirit>, <term:aspect.illumination>, and <term:aspect.connection>. Advanced <term:spot> <term:spot_upgrade>s require these."
 msgstr ""
 
+#. TRANSLATORS: Category: GAMEPLAY; Property: term_name
+#: glossary/terms/standalone/term_agricultural_spot_upgrade.tres
+msgid "Agricultural Development"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
+#: glossary/terms/standalone/term_agricultural_spot_upgrade.tres
+msgid "<term:spot_upgrade>s related to agriculture, such as farms or fruit groves."
+msgstr ""
+
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_aspect.tres
 msgid "The elemental force used to create <term:spot_upgrade>s in <term:spot>s, usually provided by <term:slot_card>ting <term_lower:glyph>s."
@@ -205850,6 +206829,16 @@ msgid "Your resting place between <term:run>s, where you prepare, reflect, and g
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: term_name
+#: glossary/terms/standalone/term_industrial_spot_upgrade.tres
+msgid "Industrial Development"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
+#: glossary/terms/standalone/term_industrial_spot_upgrade.tres
+msgid "<term:spot_upgrade>s that are focused on extraction or manufacturing, such as mines and workshops."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: term_name
 #: glossary/terms/standalone/term_inherit_card.tres
 msgid "Keep"
 msgstr ""
@@ -205929,6 +206918,16 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_location.tres
 msgid "A place on the <term:world_shard> waiting to be settled, chosen to begin a new <term:foray>."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: term_name
+#: glossary/terms/standalone/term_natural_spot_upgrade.tres
+msgid "Natural Development"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
+#: glossary/terms/standalone/term_natural_spot_upgrade.tres
+msgid "<term:spot_upgrade>s that are found in nature rather than created by people, such as waterfalls or volcanos."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: term_name
@@ -206201,6 +207200,16 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_slot_card.tres
 msgid "Using a <term_lower:glyph> for its <term:aspect> to <term_lower:fill> an <term:aspect_slot>."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: term_name
+#: glossary/terms/standalone/term_spiritual_spot_upgrade.tres
+msgid "Spiritual Development"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
+#: glossary/terms/standalone/term_spiritual_spot_upgrade.tres
+msgid "<term:spot_upgrade>s that have to do with beliefs and spiritual life, such as shrines and temples."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: term_name
@@ -206685,7 +207694,7 @@ msgid "⨯1"
 msgstr ""
 
 #: hub/hub.gd:203
-#: stage/stage.gd:696
+#: stage/stage.gd:700
 #: tutorial/starter/starter_tutorial.gd:184
 msgid "Start Expedition"
 msgstr ""
@@ -206828,7 +207837,7 @@ msgstr ""
 
 #: hub/museum/museum_browser.gd:38
 #: run/run_end/run_end.gd:84
-#: stage/selector/stage_selector.gd:275
+#: stage/selector/stage_selector.gd:276
 msgid "Challenges"
 msgstr ""
 
@@ -206836,7 +207845,7 @@ msgstr ""
 #: hub/museum/museum_browser.gd:38
 #: hub/museum/museum_browser.tscn
 #: run/run_end/run_end.tscn
-#: stage/selector/stage_selector.gd:277
+#: stage/selector/stage_selector.gd:278
 #: stage/selector/stage_selector.tscn
 msgid "Hauntings"
 msgstr ""
@@ -206956,54 +207965,84 @@ msgid ""
 "Unlocks Landmark: <shop:%s>"
 msgstr ""
 
-#: hub/museum/museum_detail_event.gd:75
+#: hub/museum/museum_detail_event.gd:77
+#: hub/museum/museum_detail_survey.gd:70
+msgctxt "SEASON"
+msgid "Spring"
+msgstr ""
+
+#: hub/museum/museum_detail_event.gd:79
+#: hub/museum/museum_detail_survey.gd:72
+msgctxt "SEASON"
+msgid "Summer"
+msgstr ""
+
+#: hub/museum/museum_detail_event.gd:81
+#: hub/museum/museum_detail_survey.gd:74
+msgctxt "SEASON"
+msgid "Autumn"
+msgstr ""
+
+#: hub/museum/museum_detail_event.gd:83
+#: hub/museum/museum_detail_survey.gd:76
+msgctxt "SEASON"
+msgid "Winter"
+msgstr ""
+
+#: hub/museum/museum_detail_event.gd:84
+msgid ""
+"\n"
+"Available in %s"
+msgstr ""
+
+#: hub/museum/museum_detail_event.gd:87
 msgid ""
 "\n"
 "Main Story Event"
 msgstr ""
 
-#: hub/museum/museum_detail_event.gd:77
+#: hub/museum/museum_detail_event.gd:89
 msgid ""
 "\n"
 "Companion Event"
 msgstr ""
 
-#: hub/museum/museum_detail_event.gd:79
+#: hub/museum/museum_detail_event.gd:91
 msgid ""
 "\n"
 "Part of a Chain"
 msgstr ""
 
-#: hub/museum/museum_detail_event.gd:91
+#: hub/museum/museum_detail_event.gd:103
 msgid "This event is part of the main story."
 msgstr ""
 
-#: hub/museum/museum_detail_event.gd:96
+#: hub/museum/museum_detail_event.gd:108
 msgid "This event can be encountered in <spot:%s> - <spot_upgrade:%s>."
 msgstr ""
 
-#: hub/museum/museum_detail_event.gd:98
+#: hub/museum/museum_detail_event.gd:110
 msgid ""
 "\n"
 "\n"
 "This event is rare."
 msgstr ""
 
-#: hub/museum/museum_detail_event.gd:100
+#: hub/museum/museum_detail_event.gd:112
 msgid ""
 "\n"
 "\n"
 "This event is very rare."
 msgstr ""
 
-#: hub/museum/museum_detail_event.gd:103
+#: hub/museum/museum_detail_event.gd:115
 msgid ""
 "\n"
 "\n"
 "This event is part of a chain."
 msgstr ""
 
-#: hub/museum/museum_detail_event.gd:108
+#: hub/museum/museum_detail_event.gd:120
 msgid ""
 "\n"
 "\n"
@@ -207247,9 +208286,9 @@ msgstr ""
 #: relics/relic.gd:102
 #: run/run_end/discovery_upgrade.gd:81
 #: stage/selector/spot_type_entry.gd:126
-#: stage/spots/spot.gd:196
-#: stage/spots/spot.gd:201
-#: stage/spots/spot_recipe.gd:238
+#: stage/spots/spot.gd:207
+#: stage/spots/spot.gd:212
+#: stage/spots/spot_recipe.gd:241
 msgid "[i]“%s”[/i]"
 msgstr ""
 
@@ -207300,16 +208339,20 @@ msgstr ""
 msgid "Development description goes here..."
 msgstr ""
 
-#: hub/museum/museum_detail_survey.gd:55
+#: hub/museum/museum_detail_survey.gd:56
 msgid "This <term_lower:encounter> can only occur near the %s."
 msgstr ""
 
-#: hub/museum/museum_detail_survey.gd:57
+#: hub/museum/museum_detail_survey.gd:58
 msgid "This <term_lower:encounter> can occur near:"
 msgstr ""
 
 #: hub/museum/museum_detail_survey.gd:65
 msgid "This <term_lower:encounter> can occur anywhere."
+msgstr ""
+
+#: hub/museum/museum_detail_survey.gd:77
+msgid " It can occur in %s."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -207329,11 +208372,11 @@ msgstr ""
 #. Category: GAMEPLAY; Property: text
 #: hub/museum/museum_tile.tscn
 #: hub/run_setup/run_setup.gd:121
-#: hub/run_setup/run_setup.gd:129
-#: hub/run_setup/run_setup.gd:142
-#: hub/run_setup/run_setup.gd:170
-#: hub/run_setup/run_setup.gd:191
-#: hub/run_setup/run_setup.gd:217
+#: hub/run_setup/run_setup.gd:137
+#: hub/run_setup/run_setup.gd:151
+#: hub/run_setup/run_setup.gd:186
+#: hub/run_setup/run_setup.gd:207
+#: hub/run_setup/run_setup.gd:233
 #: quests/settler/challenges/settler_quest_challenge_harm_on_aspect_cards.gd:43
 #: settings/settings_dialog.gd:200
 #: settings/settings_dialog.tscn
@@ -207375,15 +208418,15 @@ msgstr ""
 msgid "Choose a Haunting to Ward Against"
 msgstr ""
 
-#: hub/run_setup/run_setup.gd:139
+#: hub/run_setup/run_setup.gd:148
 msgid "Choose an Event to Guarantee"
 msgstr ""
 
-#: hub/run_setup/run_setup.gd:181
+#: hub/run_setup/run_setup.gd:197
 msgid "Choose a Companion"
 msgstr ""
 
-#: hub/run_setup/run_setup.gd:207
+#: hub/run_setup/run_setup.gd:223
 msgid "Choose a Starting Relic"
 msgstr ""
 
@@ -207475,7 +208518,7 @@ msgstr ""
 #: stage/selector/event_list_entry.gd:74
 #: stage/selector/haunting_list_entry.gd:58
 #: stage/selector/spot_type_entry.gd:131
-#: stage/spots/spot_recipe.gd:267
+#: stage/spots/spot_recipe.gd:270
 msgid "[i]%s to open museum entry.[/i]"
 msgstr ""
 
@@ -207503,13 +208546,13 @@ msgstr ""
 
 #: hub/run_setup/run_setup_event_button.gd:55
 #: stage/selector/event_list_entry.gd:58
-#: stage/spots/spot_recipe.gd:258
+#: stage/spots/spot_recipe.gd:261
 msgid "[b]May require[/b]: %s"
 msgstr ""
 
 #: hub/run_setup/run_setup_event_button.gd:58
 #: stage/selector/event_list_entry.gd:62
-#: stage/spots/spot_recipe.gd:262
+#: stage/spots/spot_recipe.gd:265
 msgid "[b]May grant[/b]: %s"
 msgstr ""
 
@@ -209138,7 +210181,7 @@ msgid "Retry Convergence"
 msgstr ""
 
 #: pause_menu/pause_menu.gd:136
-#: stage/selector/stage_selector.gd:488
+#: stage/selector/stage_selector.gd:489
 msgid "Are you sure you want to finish this expedition?"
 msgstr ""
 
@@ -209162,7 +210205,7 @@ msgid "You will gain %s in addition to the %s you earned for returning before in
 msgstr ""
 
 #: pause_menu/pause_menu.gd:157
-#: stage/selector/stage_selector.gd:499
+#: stage/selector/stage_selector.gd:500
 msgid "Finish Expedition?"
 msgstr ""
 
@@ -211423,7 +212466,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: intro_text
 #: quests/settler/quests/quest_settler_artisan.tres
-msgid "I feel true mastery is disappearing day by day. Modern craftspeople have no standards. They use whatever materials they have on hand and don't even bother checking their work. I yearn for the returen of real, traditional artisanship."
+msgid "I feel true mastery is disappearing day by day. Modern craftspeople have no standards. They use whatever materials they have on hand and don't even bother checking their work. I yearn for the return of real, traditional artisanship."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: description
@@ -212086,8 +213129,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/ancient_bark/relic_ancient_bark.tres
-#: relics/common/clean_veil/relic_clean_veil.tres
-msgid "Whenever you <term_lower:slot_card> a <term_lower:glyph> with %s <term_lower:aspect>, gain %d %s."
+msgid "In %s, gains of <term_lower:bonus>s which are part of the <term_lower:stage_goal> is increased by %d%%."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -212312,6 +213354,11 @@ msgstr ""
 msgid "Clean Veil"
 msgstr ""
 
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/common/clean_veil/relic_clean_veil.tres
+msgid "Whenever you <term_lower:slot_card> a <term_lower:glyph> with %s <term_lower:aspect>, gain %d %s."
+msgstr ""
+
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
 #: relics/common/clean_veil/relic_clean_veil.tres
 msgid "A protective charm against petty crime in the community. Now extra clean!"
@@ -212360,6 +213407,21 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
 #: relics/common/curious_stone/relic_curious_stone.tres
 msgid "Left behind in a cave too large for a typical beast."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/common/daikon_radish/relic_daikon_radish.tres
+msgid "Daikon Radish"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/common/daikon_radish/relic_daikon_radish.tres
+msgid "The first %d times a <term_lower:negative_glyph> is <term_lower:cast_card> in a <term_lower:foray>, gain %d points of a random unsatisfied <term_lower:stage_goal>."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/common/daikon_radish/relic_daikon_radish.tres
+msgid "The crunch is great, but the burn is the point."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_name
@@ -212480,6 +213542,21 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
 #: relics/common/forester_staff/relic_forester_staff.tres
 msgid "The forest is a friend to those who know how to listen to it."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/common/full_canteen/relic_full_canteen.tres
+msgid "Full Canteen"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/common/full_canteen/relic_full_canteen.tres
+msgid "Add 1 extra <term_lower:encounter> to each <term_lower:survey>."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/common/full_canteen/relic_full_canteen.tres
+msgid "Indispensible on a long journey."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_name
@@ -212889,6 +213966,21 @@ msgid "There's always a use for an extra jar."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/common/paddle_fan/relic_paddle_fan.tres
+msgid "Paddle Fan"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/common/paddle_fan/relic_paddle_fan.tres
+msgid "In summer, add a %s <term_lower:glyph> to your <term_lower:hand> at the start of each <term_lower:turn>."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/common/paddle_fan/relic_paddle_fan.tres
+msgid "More effective than the flimsy paper ones."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
 #: relics/common/paw_print/relic_paw_print.tres
 msgid "Muddy Print"
 msgstr ""
@@ -212985,12 +214077,12 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/roof_tile/relic_roof_tile.tres
-msgid "If you activate at least %d <term_lower:spot_upgrade>s in each <term_lower:spot> during a <term_lower:foray>, add one more <term_lower:glyph> choice when selecting a reward."
+msgid "In %s, lose %d%% less <term:inspiration>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
 #: relics/common/roof_tile/relic_roof_tile.tres
-msgid "A roof only holds when there are enough tiles."
+msgid "Take a moment to appreciate having a roof above your head."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_name
@@ -213069,6 +214161,21 @@ msgid "A fine thread returns what was lost, but only once."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/common/slit_goggles/relic_slit_goggles.tres
+msgid "Slit Goggles"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/common/slit_goggles/relic_slit_goggles.tres
+msgid "The first time you <term_lower:cast_card> <term:card_ability.divine> in a <term_lower:foray>, <term_lower:pacify> a random <term_lower:haunting>."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/common/slit_goggles/relic_slit_goggles.tres
+msgid "Always keep protective gear on hand."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
 #: relics/common/sobagara_pillow/relic_sobagara_pillow.tres
 msgid "Sobagara Pillow"
 msgstr ""
@@ -213120,7 +214227,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/spring_rune/relic_spring_rune.tres
-msgid "Whenever you <term_lower:fill> %d <term:aspect.life> <term_lower:aspect_slot>s in a row, restore %d <term:inspiration>."
+msgid "In %s, increase <term_lower:hand_size> by %d."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -213220,7 +214327,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/talisman_charcoal_bead/relic_talisman_charcoal_bead.tres
-msgid "Whenever an industrial <term_lower:spot_upgrade> is activated, restore %d <term:inspiration>."
+msgid "Whenever an <term_lower:industrial_spot_upgrade> is activated, restore %d <term:inspiration>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -213235,7 +214342,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/talisman_copper_ring/relic_talisman_copper_ring.tres
-msgid "Whenever a spiritual <term_lower:spot_upgrade> is activated, restore %d <term:inspiration>."
+msgid "Whenever a <term_lower:spiritual_spot_upgrade> is activated, restore %d <term:inspiration>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -213250,8 +214357,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/talisman_herbal_scent_bag/relic_talisman_herbal_scent_bag.tres
-#: relics/common/talisman_seed_pouch/relic_talisman_seed_pouch.tres
-msgid "Whenever a natural <term_lower:spot_upgrade> is activated, restore %d <term:inspiration>."
+msgid "Whenever a <term_lower:natural_spot_upgrade> is activated, restore %d <term:inspiration>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -213262,6 +214368,11 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_name
 #: relics/common/talisman_seed_pouch/relic_talisman_seed_pouch.tres
 msgid "Seed Pouch"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/common/talisman_seed_pouch/relic_talisman_seed_pouch.tres
+msgid "Whenever an <term_lower:agricutural_spot_upgrade> is activated, restore %d <term:inspiration>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -213322,6 +214433,21 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
 #: relics/common/twinned_seed/relic_twinned_seed.tres
 msgid "Two saplings always grow from this seed. Whether you want them or not."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/common/uncarved_block/relic_uncarved_block.tres
+msgid "Uncarved Block"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/common/uncarved_block/relic_uncarved_block.tres
+msgid "For each undeveloped <term_lower:spot> at the end of a <term_lower:foray>, restore %d <term:inspiration>."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/common/uncarved_block/relic_uncarved_block.tres
+msgid "Brimming with potential."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_name
@@ -213396,6 +214522,21 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
 #: relics/common/wicker_gear/relic_wicker_gear.tres
 msgid "Put together from leftover tools. Still turns."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_name
+#: relics/common/worn_rosary/relic_worn_rosary.tres
+msgid "Worn Rosary"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: default_description
+#: relics/common/worn_rosary/relic_worn_rosary.tres
+msgid "If you have no <term_lower:glyph> with a %s <term:aspect> in <term_lower:hand> at the start of a <term_lower:turn>, <term_lower:draw> one if available."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
+#: relics/common/worn_rosary/relic_worn_rosary.tres
+msgid "The beads are smoothed by decades of handling."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_name
@@ -214048,31 +215189,31 @@ msgstr ""
 msgid "Enough to stake down anything worth preserving."
 msgstr ""
 
-#: run/inspiration_display.gd:114
+#: run/inspiration_display.gd:115
 msgid "You have not satisfied all the <term:stage_goal>s yet."
 msgstr ""
 
-#: run/inspiration_display.gd:122
+#: run/inspiration_display.gd:123
 msgid " The shard also has a global shortage of %s, resulting in a penalty of %d."
 msgstr ""
 
-#: run/inspiration_display.gd:126
+#: run/inspiration_display.gd:127
 msgid "The shard has a global shortage of %s, resulting in a penalty of %d."
 msgstr ""
 
-#: run/inspiration_display.gd:129
+#: run/inspiration_display.gd:130
 msgid " If you finish the <term:foray> now, you will lose [b]%d[/b] <term:inspiration>."
 msgstr ""
 
-#: run/inspiration_display.gd:131
+#: run/inspiration_display.gd:132
 msgid "You have not <term_lower:satisfy_lack>ed all the <term:settlement> <term:lack>s yet."
 msgstr ""
 
-#: run/inspiration_display.gd:132
+#: run/inspiration_display.gd:133
 msgid " If you finish the <term:harmonization> now, you will lose [b]%d[/b] <term:inspiration>."
 msgstr ""
 
-#: run/run.gd:484
+#: run/run.gd:487
 msgid "Loading Settlements..."
 msgstr ""
 
@@ -214109,22 +215250,22 @@ msgid "New outcome discovered for <term_lower:survey> <term_lower:encounter> [b]
 msgstr ""
 
 #: run/run_end/discovery_upgrade.gd:57
-#: stage/spots/spot_recipe.gd:182
+#: stage/spots/spot_recipe.gd:185
 msgid " (Unique)"
 msgstr ""
 
 #: run/run_end/discovery_upgrade.gd:60
-#: stage/spots/spot_recipe.gd:185
+#: stage/spots/spot_recipe.gd:188
 msgid "Requires: "
 msgstr ""
 
 #: run/run_end/discovery_upgrade.gd:69
-#: stage/spots/spot_recipe.gd:194
+#: stage/spots/spot_recipe.gd:197
 msgid "Provides: "
 msgstr ""
 
 #: run/run_end/discovery_upgrade.gd:78
-#: stage/spots/spot_recipe.gd:235
+#: stage/spots/spot_recipe.gd:238
 msgid "[b]This <term_lower:spot_upgrade> can only be activated once per expedition.[/b]"
 msgstr ""
 
@@ -214222,6 +215363,22 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
 #: run/run_end/run_end.tscn
 msgid "Select Kept Glyph"
+msgstr ""
+
+#: run/season_manager.gd:16
+msgid "Summer"
+msgstr ""
+
+#: run/season_manager.gd:18
+msgid "Autumn"
+msgstr ""
+
+#: run/season_manager.gd:20
+msgid "Winter"
+msgstr ""
+
+#: run/season_manager.gd:24
+msgid "Any Season"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
@@ -217666,8 +218823,8 @@ msgstr ""
 msgid "Remove a Relic"
 msgstr ""
 
-#: shops/heal/shop_heal.gd:13
-msgid "Restore %d points of <term:inspiration>."
+#: shops/heal/shop_heal.gd:17
+msgid "Restore %d%% of maximum <term:inspiration> (%d points)."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: intro
@@ -217681,9 +218838,7 @@ msgid "Hold a poetry contest."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: action_button_label
-#. Category: GAMEPLAY; Property: text[]
 #: shops/heal/shop_heal.tres
-#: shops/heal/shop_heal.tscn
 msgid "Restore 10 Inspiration"
 msgstr ""
 
@@ -217710,6 +218865,11 @@ msgstr ""
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
 #: shops/heal/shop_heal.tscn
 msgid "Send artworks and memories to be enshrined here."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: text[]
+#: shops/heal/shop_heal.tscn
+msgid "Restore 25% Inspiration"
 msgstr ""
 
 #: shops/make_innate_cards/shop_make_innate_cards.gd:24
@@ -219527,7 +220687,7 @@ msgid ""
 "Some settlers still leave offerings of rice and water in the night, hoping the monsters will turn elsewhere, but they never do."
 msgstr ""
 
-#: stage/hauntings/types/haunting_type.gd:201
+#: stage/hauntings/types/haunting_type.gd:207
 msgid "When %s, %s."
 msgstr ""
 
@@ -220313,6 +221473,31 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: name_realistic
+#: stage/hauntings/types/yuki_onna/haunting_yuki_onna.tres
+msgid "Extreme Cold"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: name_translation
+#: stage/hauntings/types/yuki_onna/haunting_yuki_onna.tres
+msgid "Snow Woman"
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: description
+#: stage/hauntings/types/yuki_onna/haunting_yuki_onna.tres
+msgid "The snowstorms hide the Yuki Onna, beautiful pale maidens who lure travelers and suck the warmth from their breaths."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: description_realistic
+#: stage/hauntings/types/yuki_onna/haunting_yuki_onna.tres
+msgid "Extreme cold has all but stopped work here. People straying away from a fire or a warm shelter risk developing frostbite."
+msgstr ""
+
+#. TRANSLATORS: Category: NARRATIVE; Property: description_long
+#: stage/hauntings/types/yuki_onna/haunting_yuki_onna.tres
+msgid "Settlers wandering into the blizzard report meeting Yuki Onna, beautiful women with snow-white skin and long black hair. They lead people deeper and deeper into the snowstorm, then turn on them, freezing them in place with their embrace and sucking the warmth from their breath. The victims of a Yuki Onna are found turned into lifeless husks, with blackened flesh and blank, staring eyes."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: name_realistic
 #: stage/hauntings/types/yume_no_seirei/haunting_yume_no_seirei.tres
 msgid "Disenchantment"
 msgstr ""
@@ -220338,7 +221523,7 @@ msgid "Many settlers in this town have found their life force drained after a vi
 msgstr ""
 
 #: stage/selector/event_list_entry.gd:27
-#: stage/spots/spot_recipe.gd:301
+#: stage/spots/spot_recipe.gd:304
 msgid "The <term_lower:event> hasn't been discovered yet."
 msgstr ""
 
@@ -220362,7 +221547,7 @@ msgid "[b][color=#145b05]This event is part of a companion questline![/color][/b
 msgstr ""
 
 #: stage/selector/event_list_entry.gd:78
-#: stage/spots/spot_recipe.gd:271
+#: stage/spots/spot_recipe.gd:274
 msgid "[b]This event has not been discovered yet.[/b]"
 msgstr ""
 
@@ -220483,7 +221668,7 @@ msgstr ""
 
 #: stage/selector/stage_selector.gd:189
 #: stage/selector/stage_selector.gd:231
-#: stage/selector/stage_selector.gd:285
+#: stage/selector/stage_selector.gd:286
 msgid "Invalid Location"
 msgstr ""
 
@@ -220520,12 +221705,12 @@ msgid "Cannot select so close to another settlement."
 msgstr ""
 
 #: stage/selector/stage_selector.gd:231
-#: stage/selector/stage_selector.gd:285
+#: stage/selector/stage_selector.gd:286
 msgid "Must settle on dry land."
 msgstr ""
 
 #: stage/selector/stage_selector.gd:232
-#: stage/selector/stage_selector.gd:286
+#: stage/selector/stage_selector.gd:287
 msgid "Cannot select a location outside of dry land."
 msgstr ""
 
@@ -220533,36 +221718,36 @@ msgstr ""
 msgid "Potential Yields"
 msgstr ""
 
-#: stage/selector/stage_selector.gd:290
+#: stage/selector/stage_selector.gd:291
 msgid "Potential Capital"
 msgstr ""
 
-#: stage/selector/stage_selector.gd:298
-#: stage/selector/stage_selector.gd:307
+#: stage/selector/stage_selector.gd:299
+#: stage/selector/stage_selector.gd:308
 msgid "Invalid Survey Location"
 msgstr ""
 
-#: stage/selector/stage_selector.gd:298
+#: stage/selector/stage_selector.gd:299
 msgid "Must be on dry land."
 msgstr ""
 
-#: stage/selector/stage_selector.gd:299
+#: stage/selector/stage_selector.gd:300
 msgid "Surveys can only start on dry land."
 msgstr ""
 
-#: stage/selector/stage_selector.gd:307
+#: stage/selector/stage_selector.gd:308
 msgid "No survey encounters possible here."
 msgstr ""
 
-#: stage/selector/stage_selector.gd:308
+#: stage/selector/stage_selector.gd:309
 msgid "Must select a location with possble survey encounters."
 msgstr ""
 
-#: stage/selector/stage_selector.gd:312
+#: stage/selector/stage_selector.gd:313
 msgid "Survey Departure Point"
 msgstr ""
 
-#: stage/selector/stage_selector.gd:495
+#: stage/selector/stage_selector.gd:496
 msgid "You will gain %d bonus insight in addition to the %d you earned for returning before inspiration is exhausted."
 msgid_plural "You will gain %d bonus insights in addition to the %d you earned for returning before inspiration is exhausted."
 msgstr[0] ""
@@ -225535,11 +226720,11 @@ msgstr ""
 msgid "Priests summon the leviathans of the deep here, and meditate upon their songs."
 msgstr ""
 
-#: stage/spots/spot.gd:199
+#: stage/spots/spot.gd:210
 msgid "[b]Active <term:spot_upgrade>[/b]: "
 msgstr ""
 
-#: stage/spots/spot.gd:203
+#: stage/spots/spot.gd:214
 msgid "[b]Total <term:bonus>s:[/b]"
 msgstr ""
 
@@ -225548,43 +226733,43 @@ msgstr ""
 msgid "\"Flavor text goes here.\""
 msgstr ""
 
-#: stage/spots/spot_recipe.gd:208
+#: stage/spots/spot_recipe.gd:211
 msgid "Consumes: "
 msgstr ""
 
-#: stage/spots/spot_recipe.gd:225
+#: stage/spots/spot_recipe.gd:228
 msgid "This is a [b]natural[/b] <term_lower:spot_upgrade>."
 msgstr ""
 
-#: stage/spots/spot_recipe.gd:227
+#: stage/spots/spot_recipe.gd:230
 msgid "This is an [b]agricultural[/b] <term_lower:spot_upgrade>."
 msgstr ""
 
-#: stage/spots/spot_recipe.gd:229
+#: stage/spots/spot_recipe.gd:232
 msgid "This is an [b]industrial[/b] <term_lower:spot_upgrade>."
 msgstr ""
 
-#: stage/spots/spot_recipe.gd:231
+#: stage/spots/spot_recipe.gd:234
 msgid "This is a [b]spiritual[/b] <term_lower:spot_upgrade>."
 msgstr ""
 
-#: stage/spots/spot_recipe.gd:244
+#: stage/spots/spot_recipe.gd:247
 msgid "[center]──── [b]Landmark: %s[/b] ────[/center]"
 msgstr ""
 
-#: stage/spots/spot_recipe.gd:246
+#: stage/spots/spot_recipe.gd:249
 msgid "Activating this <term_lower:spot_upgrade> may allow you to establish this <term:shop>."
 msgstr ""
 
-#: stage/spots/spot_recipe.gd:249
+#: stage/spots/spot_recipe.gd:252
 msgid "[center]──── [b]Event: %s[/b] ────[/center]"
 msgstr ""
 
-#: stage/spots/spot_recipe.gd:251
+#: stage/spots/spot_recipe.gd:254
 msgid "Activating this <term_lower:spot_upgrade> will start this <term:event>."
 msgstr ""
 
-#: stage/spots/spot_recipe.gd:254
+#: stage/spots/spot_recipe.gd:257
 msgid "[b]This event is part of the main story.[/b]"
 msgstr ""
 
@@ -226009,37 +227194,37 @@ msgid "A stern fortress scarred by the storms, ramparts covered with lightning r
 msgstr ""
 
 #: stage/stage.gd:79
-#: stage/stage.gd:887
+#: stage/stage.gd:891
 msgid "Replan (%d)"
 msgstr ""
 
-#: stage/stage.gd:604
+#: stage/stage.gd:608
 msgid "This <term_lower:glyph> has no <term_lower:card_ability>s."
 msgstr ""
 
-#: stage/stage.gd:687
+#: stage/stage.gd:691
 msgid "Redraw Hand (%d left)"
 msgstr ""
 
-#: stage/stage.gd:689
+#: stage/stage.gd:693
 msgid "Redraw Hand"
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: text[]
-#: stage/stage.gd:692
+#: stage/stage.gd:696
 #: stage/stage.tscn
 msgid "End Foray"
 msgstr ""
 
-#: stage/stage.gd:694
+#: stage/stage.gd:698
 msgid "End Convergence"
 msgstr ""
 
-#: stage/stage.gd:698
+#: stage/stage.gd:702
 msgid "End Survey"
 msgstr ""
 
-#: stage/stage.gd:901
+#: stage/stage.gd:905
 msgid "Reshuffle your <term_lower:card_deck> and draw a new starting <term_lower:hand>. Can't be used after a <term_lower:glyph> is played."
 msgstr ""
 
@@ -226183,6 +227368,11 @@ msgstr ""
 
 #: stage/stage_goal_tracker.gd:216
 msgid "You did not reach enough excess <term_lower:bonus>s this <term_lower:foray>."
+msgstr ""
+
+#. TRANSLATORS: Category: GAMEPLAY; Property: text[]
+#: stage/stage_plan.tscn
+msgid "Plan"
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: title
@@ -226815,11 +228005,13 @@ msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: preview_description
 #: stage/survey/episodes/episode_canyon_shrine.tres
+#: stage/survey/episodes/episode_frozen_river.tres
 msgid "Gain 1 maximum <term:inspiration>"
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: outcome_description
 #: stage/survey/episodes/episode_canyon_shrine.tres
+#: stage/survey/episodes/episode_frozen_river.tres
 msgid "Gained 1 maximum <term:inspiration>."
 msgstr ""
 
@@ -227001,6 +228193,73 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: outcome_text
 #: stage/survey/episodes/episode_cloud_shapes.tres
 msgid "The scouts fail to agree and give up, deciding that these are random shapes not worth pay attention to."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: title
+#: stage/survey/episodes/episode_damp_wood.tres
+msgid "The Damp Wood"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: text
+#: stage/survey/episodes/episode_damp_wood.tres
+msgid ""
+"A sudden snowmelt has left the team's supplies waterlogged.\n"
+"\n"
+"They manage to save the food, but all their kindling is soggy, and so is all the wood they can find nearby.\n"
+"\n"
+"The scouts still need to find a way to light a fire."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_damp_wood.tres
+msgid "Carve sodden logs."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_damp_wood.tres
+msgid ""
+"The scouts split sodden logs and shave thin strips of dry wood from the inside.\n"
+"\n"
+"Those are enough to start a fire, and once it gets going, it proves sufficient to dry out the remaining, waterlogged wood and get a blaze going."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_damp_wood.tres
+msgid "Find resin."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_damp_wood.tres
+msgid ""
+"The scouts collect hardened resin from nearby trees and bushes.\n"
+"\n"
+"It takes a while to collect enough resin to start a fire, but once it gets going, they manage to dry out the waterlogged wood and get a blaze going."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_damp_wood.tres
+msgid "Burn clothes."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_damp_wood.tres
+msgid ""
+"Desperate, the scouts tear strips from their clothes and use them to start a fire.\n"
+"\n"
+"They are successful, but they pay for it the next day, when the wind bites into their newly-uncovered parts of their body."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_damp_wood.tres
+msgid "Wait for wood to dry."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_damp_wood.tres
+msgid ""
+"The scouts decide to forego the fire tonight and wait for their kindling to dry.\n"
+"\n"
+"They spend the night shivering, but perhaps tomorrow they'll be more lucky."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: title
@@ -227445,6 +228704,82 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: outcome_text
 #: stage/survey/episodes/episode_frozen_pack.tres
 msgid "The survey team decides not to waste time on forgotten luggage, and moves on."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: title
+#: stage/survey/episodes/episode_frozen_river.tres
+msgid "The Frozen River"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: text
+#: stage/survey/episodes/episode_frozen_river.tres
+msgid ""
+"The scouts are walking along the bank of a frozen river when a blizzard hits, biting at their limbs and slowing their progress to a crawl.\n"
+"\n"
+"On the other bank is a copse of trees, enough to provide a bit of shelter from the freezing winds. The explorers could try crossing the ice, or keep going in hope of reaching the ancient bridge visible on the horizon."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_frozen_river.tres
+msgid "Cross the ice."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_frozen_river.tres
+msgid ""
+"The scouts decide to take their chances and walk across the ice.\n"
+"\n"
+"They eventually make it across, but the winds slide them back up the river, resulting in the team being scattered all along the bank."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_frozen_river.tres
+msgid "Set up camp here."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_frozen_river.tres
+msgid ""
+"The scouts huddle together and manage to get a small fire going.\n"
+"\n"
+"It's barely enough warmth to keep away frostbite, but it proves sufficient to survive the blizzard."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_frozen_river.tres
+msgid "Make a shelter out of snow."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: preview_description
+#: stage/survey/episodes/episode_frozen_river.tres
+#: stage/survey/episodes/episode_many_birds.tres
+#: stage/survey/episodes/episode_seashore_pines.tres
+msgid "Gain 2 maximum <term:inspiration>"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_description
+#: stage/survey/episodes/episode_frozen_river.tres
+#: stage/survey/episodes/episode_many_birds.tres
+#: stage/survey/episodes/episode_seashore_pines.tres
+msgid "Gained 2 maximum <term:inspiration>."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_frozen_river.tres
+msgid ""
+"The scouts find a large snowdrift, pile even more snow onto it, and dig a hollow to hide from the wind.\n"
+"\n"
+"It's a temporary solution, but it's surprisingly cozy, and more than enough to survive the blizzard."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_frozen_river.tres
+msgid "Continue to the bridge."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_frozen_river.tres
+msgid "The scouts keep walking against the wind, but by the time they reach the bridge, their toes are showing clear signs of frostbite."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: title
@@ -228003,18 +229338,6 @@ msgstr ""
 msgid "Identify the birds."
 msgstr ""
 
-#. TRANSLATORS: Category: EVENTS; Property: preview_description
-#: stage/survey/episodes/episode_many_birds.tres
-#: stage/survey/episodes/episode_seashore_pines.tres
-msgid "Gain 2 maximum <term:inspiration>"
-msgstr ""
-
-#. TRANSLATORS: Category: EVENTS; Property: outcome_description
-#: stage/survey/episodes/episode_many_birds.tres
-#: stage/survey/episodes/episode_seashore_pines.tres
-msgid "Gained 2 maximum <term:inspiration>."
-msgstr ""
-
 #. TRANSLATORS: Category: EVENTS; Property: outcome_text
 #: stage/survey/episodes/episode_many_birds.tres
 msgid ""
@@ -228168,6 +229491,72 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: outcome_text
 #: stage/survey/episodes/episode_misty_lake.tres
 msgid "The scouts decide to wait out the fog. They spend the night in the boat, and by noon the next day find the fog has lifted, letting them row safely to the distant shore."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: title
+#: stage/survey/episodes/episode_monkey_thieves.tres
+msgid "Monkey Thieves"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: text
+#: stage/survey/episodes/episode_monkey_thieves.tres
+msgid ""
+"The explorers wake up to find a good deal of their rations missing.\n"
+"\n"
+"Before their argument gets too heated, they notice their supplies stuffed into a hollow in a nearby tree.\n"
+"\n"
+"The hollow is surrounded by a troop of monkeys guarding their loot.\n"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_monkey_thieves.tres
+msgid "Take the supplies by force."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_monkey_thieves.tres
+msgid ""
+"The scouts scramble up the tree towards the hollow, intent on taking back their stolen goods.\n"
+"\n"
+"Unfortunately, they are met with a shower of twigs and snowballs. After several failed attempts, they cut their losses and walk away."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_monkey_thieves.tres
+msgid "Lure the monkeys away."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_monkey_thieves.tres
+msgid ""
+"The team leaves one of the scouts not far from the tree, while the rest move away and set up a campfire. They scatter a handful of rice nearby and throw their most fragrant miso into a boiling pot.\n"
+"\n"
+"Soon, the monkeys, unable to restrain their curiosity, come down from the tree and approach the campfire, giving the waiting scout the opening she needs to climb up and retrieve the supplies."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_monkey_thieves.tres
+msgid "Trade for the supplies."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_monkey_thieves.tres
+msgid ""
+"Recognizing the folly in facing the monkeys on their home turf, the scouts leave an offering of shiny pebbles and beads by the tree, hoping to trade for the stolen supplies.\n"
+"\n"
+"One monkey comes down, snatches away the offering, and retreats back up the branches.\n"
+"\n"
+"It seems this troop is yet unfamiliar with commerce."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_monkey_thieves.tres
+msgid "Leave the supplies."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_monkey_thieves.tres
+msgid "The scouts are uneasy about climbing the bare, ice-slicked trunk and leave the supplies behind."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: title
@@ -228431,6 +229820,65 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: outcome_text
 #: stage/survey/episodes/episode_rain_shelter.tres
 msgid "The scouts press on through the miserable weather. At least they are safe from the wildlife."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: title
+#: stage/survey/episodes/episode_repurposed_shrine.tres
+msgid "A Repurposed Shrine"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: text
+#: stage/survey/episodes/episode_repurposed_shrine.tres
+msgid ""
+"The scouts pass by a tiny old shrine on the bank of a stream, its paint still crimson under layers of snow.\n"
+"\n"
+"The leader of the group wants to break it down to make another sled for carrying supplies, but the rest of the scouts are aghast at the idea."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_repurposed_shrine.tres
+msgid "Make the sled."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_repurposed_shrine.tres
+msgid ""
+"The scouts are unhappy, but they obey their leader.\n"
+"\n"
+"The shrine is swiftly broken down into planks and reassembled into a sled.\n"
+"\n"
+"Despite their talk of ill omens, spiritual vengeance fails to come down, and the journey continues uneventfully."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_repurposed_shrine.tres
+msgid ""
+"All the scouts object to their leader's plan, and instead leave a cup of sake as an offering.\n"
+"\n"
+"They are convinced that the spirits' favor is bound to be worth more than an extra sled."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_repurposed_shrine.tres
+msgid "Use alternative materials."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_repurposed_shrine.tres
+msgid ""
+"Seeing that there's no dissuading the leader from his idea of making another sled, the scouts offer to find alternative materials instead of destroying the shrine.\n"
+"\n"
+"They spend the rest of the day chopping down branches and shaping them into planks. The shrine is saved, but valuable time is lost."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_repurposed_shrine.tres
+msgid "Leave it undisturbed."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_repurposed_shrine.tres
+msgid "The scouts manage to convince their leader to leave the shrine alone, but he's clearly unhappy about their disobedience."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: title
@@ -229083,6 +230531,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: label
 #: stage/survey/episodes/episode_sea_sunrise.tres
+#: stage/survey/episodes/episode_steaming_pool.tres
 msgid "Move on."
 msgstr ""
 
@@ -229393,6 +230842,137 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: title
+#: stage/survey/episodes/episode_snowy_peak.tres
+msgid "The Stair To Nowhere"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: text
+#: stage/survey/episodes/episode_snowy_peak.tres
+msgid ""
+"The scouts have been climbing an ancient stair through a mountain pass all day. Now that they are at the top, they are greeted with an unwelcome sight.\n"
+"\n"
+"Ahead is nothing but an expanse of white snow carpeting the slope. Some among the group argue that the slope is gentle enough to descend using sleds, while the others consider it far too dangerous."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_snowy_peak.tres
+msgid "Sled down."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_snowy_peak.tres
+msgid ""
+"The scouts assemble sleds and mount them.\n"
+"\n"
+"In twos and threes they launch themselves down the slope, immediately gaining incredible speed.\n"
+"\n"
+"By the time everyone arrives at the foot of the slope, they've collected a wide variety of scrapes and bruises, but no one is seriously hurt, and they save a great deal of time."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_snowy_peak.tres
+msgid "Walk down slowly."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_snowy_peak.tres
+msgid ""
+"The scouts lash extra bamboo strips around their boots and slowly, carefully walk through the deep snow.\n"
+"\n"
+"The descent takes all day, and they have to rest and refuel several times, but they get to the bottom safely."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_snowy_peak.tres
+msgid "Descend with a rope."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_snowy_peak.tres
+msgid ""
+"The explorers tie a rope around the frozen shrubbery at the top of the slope and walk down holding onto it, then repeat this again and again with more rope.\n"
+"\n"
+"They arrive safely, but all of their rope has been left behind."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_snowy_peak.tres
+msgid "Turn back."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_snowy_peak.tres
+msgid ""
+"The scouts decide to turn back and trudge back down the stairs.\n"
+"\n"
+"They eventually find a roundabout path through, but this aborted climb can't be good for their morale."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: title
+#: stage/survey/episodes/episode_snow_blindness.tres
+msgid "The Blinding Snow"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: text
+#: stage/survey/episodes/episode_snow_blindness.tres
+msgid ""
+"The scouts wake up to find the landscape covered with a fresh layer of shiny snow.\n"
+"\n"
+"Every surface around them is sparkling, making their eyes water with the unbearable brightness.\n"
+"\n"
+"Despite the beauty, they are nearly blinded, and find it challenging to look anywhere but down."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_snow_blindness.tres
+msgid "Follow shaded paths."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_snow_blindness.tres
+msgid ""
+"The scouts choose a path leading them from one copse of trees to another, resting their eyes for a few minutes each time before continuing.\n"
+"\n"
+"It makes for very slow progress, but at least their vision remains undamaged."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_snow_blindness.tres
+msgid "Darken faces with charcoal."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_snow_blindness.tres
+msgid ""
+"The scouts smear charcoal over their noses and under their eyes, hoping to reduce the blinding glare.\n"
+"\n"
+"Although it does help a little, the effect seems marginal, and by sunset their eyes are sore and their vision is full of afterimages."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_snow_blindness.tres
+msgid "Craft goggles."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_snow_blindness.tres
+msgid ""
+"The scouts craft simple wooden goggles, with a slit for each eye carved to let just enough light through to see ahead.\n"
+"\n"
+"They hold these goggles up to their eyes whenever they have to look up from the ground, shielding their eyes from the blinding reflections off the snow."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_snow_blindness.tres
+msgid "Ignore the issue."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_snow_blindness.tres
+msgid "The scouts decide to bear the pain, but by sunset their eyes are sore and their vision is full of afterimages."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: title
 #: stage/survey/episodes/episode_statued_ledges.tres
 msgid "The Statued Ledges"
 msgstr ""
@@ -229459,6 +231039,62 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: outcome_text
 #: stage/survey/episodes/episode_statued_ledges.tres
 msgid "The team spends days finding a path that bypasses the cliff, dipping dangerously low into their supplies."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: title
+#: stage/survey/episodes/episode_steaming_pool.tres
+msgid "The Steaming Pool"
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: text
+#: stage/survey/episodes/episode_steaming_pool.tres
+msgid ""
+"The team comes upon a little steaming pool nestled among the snowy landscape.\n"
+"\n"
+"The crystal-clear water is pleasantly warm, and the surrounding rocks are covered with vibrant orange moss."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_steaming_pool.tres
+msgid "Take a bath."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_steaming_pool.tres
+msgid ""
+"The scouts leave their clothes on the rocks and wade into the pool.\n"
+"\n"
+"The water is warm, healing to the body and nourishing to the spirit.\n"
+"\n"
+"After their bath, they laze around a campfire, taking in the snow-covered landscape surrounding them. They agree that it's important to dry out before venturing forth, but it's mostly an excuse."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_steaming_pool.tres
+msgid "Examine the moss."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_steaming_pool.tres
+msgid ""
+"The scouts cut off tufts from the moss, wash it in the warm pool, and take tentative nibbles. The moss has little taste, but it emits a wonderful, earthy aroma that could rival the best of teas.\n"
+"\n"
+"Having ascertained no ill effects, they harvest a bundle's worth off the moss and pack it up to brew at their campsites."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: label
+#: stage/survey/episodes/episode_steaming_pool.tres
+msgid "Refill canteens."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_steaming_pool.tres
+msgid "The scouts are too afraid to soak their clothes, so rather than wading in, they refill their canteens and move on."
+msgstr ""
+
+#. TRANSLATORS: Category: EVENTS; Property: outcome_text
+#: stage/survey/episodes/episode_steaming_pool.tres
+msgid "The scouts decide that they have no time to rest and continue their journey, throwing longing glances at the puffs of steam retreating into the distance behind them."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: title
@@ -230344,7 +231980,7 @@ msgid ""
 "They stay until the embers turn to ash."
 msgstr ""
 
-#: stage/survey/survey.gd:275
+#: stage/survey/survey.gd:277
 msgid "[b]You have run out of inspiration, so the expedition is finished.[/b]"
 msgstr ""
 
@@ -230480,7 +232116,7 @@ msgstr ""
 msgid "[b]The survey is finished.[/b]"
 msgstr ""
 
-#: stage/survey/survey_episode.gd:88
+#: stage/survey/survey_episode.gd:92
 msgid "Shard Edge"
 msgstr ""
 
@@ -231103,6 +232739,16 @@ msgid ""
 "There are more <term_lower:spot>s than can fit on one screen in this <term_lower:foray>.\n"
 "\n"
 "You can scroll this list using the %s.\n"
+msgstr ""
+
+#: tutorial/steps/stage/tutorial_stage_plan.gd:26
+msgid ""
+"\n"
+"When there are many <term_lower:spot>s available, it's easy to lose track of your plans.\n"
+"\n"
+"To deal with that, you can mark <term_lower:spot_upgrade>s as planned using the %s.\n"
+"\n"
+"This will show an arrow next to them, and add up their <term_lower:bonus>s in the bottom left corner.\n"
 msgstr ""
 
 #: tutorial/steps/stage/tutorial_universal_slots.gd:32
