@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Relic_DaikonRadish" format=3 uid="uid://oywm6pqdoef7"]
+
+[ext_resource type="Texture2D" uid="uid://c3f5tyudkvvbm" path="res://relics/common/daikon_radish/daikon_radish.png" id="1_2gm3g"]
+[ext_resource type="Script" uid="uid://1y8yt0bi5we3" path="res://relics/common/daikon_radish/relic_daikon_radish.gd" id="1_scsi8"]
+[ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="2_2gm3g"]
+[ext_resource type="Resource" uid="uid://5q63svcbmx37" path="res://glossary/categories/termcategory_relic.tres" id="3_laqky"]
+
+[resource]
+script = ExtResource("1_scsi8")
+max_triggers = 4
+satisfy_amount = 5
+relic_id = "daikon_radish"
+default_name = "Daikon Radish"
+default_description = "The first %d times a <term_lower:negative_glyph> is <term_lower:cast_card> in a <term_lower:foray>, gain %d points of a random unsatisfied <term_lower:stage_goal>."
+flavor_text = "The crunch is great, but the burn is the point."
+icon = ExtResource("1_2gm3g")
+default_starting_state = 1
+term_categories = Array[ExtResource("2_2gm3g")]([ExtResource("3_laqky")])
+metadata/_custom_type_script = "uid://1y8yt0bi5we3"
