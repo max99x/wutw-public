@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StandaloneTerm" format=3 uid="uid://dpel6tev6yxti"]
+
+[ext_resource type="Script" uid="uid://cwbqi1cl8ukh" path="res://glossary/terms/standalone_term.gd" id="1_csrk5"]
+[ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="2_7ts2o"]
+
+[resource]
+script = ExtResource("1_csrk5")
+term_id = "spiritual_spot_upgrade"
+term_name = "Spiritual Development"
+markedup_description = "<term:spot_upgrade>s that have to do with beliefs and spiritual life, such as shrines and temples."
+priority = -2
+metadata/_custom_type_script = "uid://cwbqi1cl8ukh"

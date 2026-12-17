@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StandaloneTerm" format=3 uid="uid://cuagkfdf6jm5t"]
+
+[ext_resource type="Script" uid="uid://cwbqi1cl8ukh" path="res://glossary/terms/standalone_term.gd" id="1_cbl5d"]
+[ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="2_yrj0i"]
+
+[resource]
+script = ExtResource("1_cbl5d")
+term_id = "agricutural_spot_upgrade"
+term_name = "Agricultural Development"
+markedup_description = "<term:spot_upgrade>s related to agriculture, such as farms or fruit groves."
+priority = -2
+metadata/_custom_type_script = "uid://cwbqi1cl8ukh"

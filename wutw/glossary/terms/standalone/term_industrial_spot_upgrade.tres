@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StandaloneTerm" format=3 uid="uid://n23b00qkcmed"]
+
+[ext_resource type="Script" uid="uid://cwbqi1cl8ukh" path="res://glossary/terms/standalone_term.gd" id="1_h3onv"]
+[ext_resource type="Script" uid="uid://bjwl7ojqhubsa" path="res://glossary/categories/termcategory_category.gd" id="2_8va31"]
+
+[resource]
+script = ExtResource("1_h3onv")
+term_id = "industrial_spot_upgrade"
+term_name = "Industrial Development"
+markedup_description = "<term:spot_upgrade>s that are focused on extraction or manufacturing, such as mines and workshops."
+priority = -2
+metadata/_custom_type_script = "uid://cwbqi1cl8ukh"

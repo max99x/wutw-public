@@ -9,7 +9,7 @@
 script = ExtResource("2_kbtfj")
 relic_id = "talisman_herbal_scent_bag"
 default_name = "Herbal Scent Bag"
-default_description = "Whenever a natural <term_lower:spot_upgrade> is activated, restore %d <term:inspiration>."
+default_description = "Whenever a <term_lower:natural_spot_upgrade> is activated, restore %d <term:inspiration>."
 flavor_text = "The Enlightened One said: Let the faithful smell of the wilds, not of the grand incense and decadence of the past."
 icon = ExtResource("1_6syi7")
 var_modifiers = Dictionary[int, int]({
