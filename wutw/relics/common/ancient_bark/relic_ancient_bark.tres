@@ -9,7 +9,7 @@
 script = ExtResource("4_4ncac")
 relic_id = "ancient_bark"
 default_name = "Timeworn Bark"
-default_description = "In %s, gains of <term_lower:bonus>s which are part of the <term_lower:stage_goal> is increased by %d%%."
+default_description = "In %s, gains of <term_lower:bonus>s which are part of the <term_lower:stage_goal> are increased by %d%%."
 flavor_text = "The memory of a giant, felled to make room for new life."
 icon = ExtResource("3_40ysb")
 default_starting_state = 1
