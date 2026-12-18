@@ -65,7 +65,7 @@ outcome_text = "Recognizing the folly in facing the monkeys on their home turf, 
 
 One monkey comes down, snatches away the offering, and retreats back up the branches.
 
-It seems this troop is yet unfamiliar with commerce."
+It seems this troop is still unfamiliar with commerce."
 
 [sub_resource type="Resource" id="Resource_qgs6d"]
 script = ExtResource("2_7tvxv")
@@ -83,8 +83,7 @@ text = "The explorers wake up to find a good deal of their rations missing.
 
 Before their argument gets too heated, they notice their supplies stuffed into a hollow in a nearby tree.
 
-The hollow is surrounded by a troop of monkeys guarding their loot.
-"
+The hollow is surrounded by a troop of monkeys guarding their loot."
 background_image = SubResource("Resource_2t0k8")
 background_credit = ExtResource("1_7tvxv")
 choices = Array[ExtResource("2_7tvxv")]([SubResource("Resource_dxej0"), SubResource("Resource_unljh"), SubResource("Resource_4w8im"), SubResource("Resource_qgs6d")])

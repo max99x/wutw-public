@@ -4804,11 +4804,11 @@ msgstr ""
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/artists/artist_kounen.tres
 msgid ""
-"Uehara Kōnen was a painter and print designer from Tōkyo, known for tranquil landscapes.\n"
+"Uehara Kōnen was a painter and print designer from Tōkyō, known for tranquil landscapes.\n"
 "\n"
 "He studied under Kajita Hanko and Matsumoto Fūko in the Yōsai tradition, and was active in organizing exhibitions.\n"
 "\n"
-"He is reported to have been prolific, although most of his prints have been lost in the 1923 Great Kantō earthquake."
+"He is reported to have been prolific, although most of his prints were lost in the 1923 Great Kantō earthquake."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: name
@@ -6881,7 +6881,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_goyou_mount_ibuki.tres
-msgid "Mount Ibuki In Snow"
+msgid "Mount Ibuki in Snow"
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: edits_description
@@ -6892,9 +6892,9 @@ msgstr ""
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/pieces/piece_goyou_mount_ibuki.tres
 msgid ""
-"Depicts a river zig-zagging through a snowy landscape. Mount Ibuki appears as a silhouette against a gray sky in the background.\n"
+"Depicts a river zigzagging through a snowy landscape. Mount Ibuki appears as a silhouette against a gray sky in the background.\n"
 "\n"
-"The scene was sketched from a halted train between Kōbe and Tōkyo in December, 1919.\n"
+"The scene was sketched from a halted train between Kōbe and Tōkyō in December 1919.\n"
 "\n"
 "Although it is a [url=art_style:shin-hanga]shin-hanga[/url] print, the style is very reminiscent of traditional Edo-period prints."
 msgstr ""
@@ -6962,7 +6962,7 @@ msgstr ""
 msgid ""
 "Depicts a young woman using a mattock to dig up bamboo shoots in a snowy setting.\n"
 "\n"
-"This was a New Year's calendar print based on the Chinese tale of Meng Zong, from the collection Twenty-Four Paragons of Filial Piety. In the tale, a young man is asked by his sick mother for a bamboo shoot soup, and finding no shoots in the middle of winter, breaks down crying, only for bamboo shoots to miraculously sprout from the frozen ground.\n"
+"This was a New Year's calendar print based on the Chinese tale of Meng Zong, from the collection Twenty-Four Paragons of Filial Piety. In the tale, a young man is asked by his sick mother for bamboo shoot soup and, finding no shoots in the middle of winter, breaks down crying, only for bamboo shoots to miraculously sprout from the frozen ground.\n"
 "\n"
 "The Mōsō bamboo species is named after this tale."
 msgstr ""
@@ -7122,7 +7122,7 @@ msgstr ""
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/pieces/piece_hasui_inokashira.tres
 msgid ""
-"Depicts a shrine to Benzaiten on a small island in Inokashira Pond in western Tokyo.\n"
+"Depicts a shrine to Benzaiten on a small island in Inokashira Pond in western Tōkyō.\n"
 "\n"
 "Benzaiten is the Japanese version of the Hindu goddess Saraswati adopted into both Buddhism and Shinto. She is associated with everything that flows, including water, music, speech, and the arts.\n"
 "\n"
@@ -7443,9 +7443,9 @@ msgstr ""
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/pieces/piece_hiroshige_2_fishing_lake_suwa.tres
 msgid ""
-"Depicts men fishing for lamprey eels and rockfish through an ice fishing hole in a frozen lake, while their companions tend a large smoky fire.\n"
+"Depicts men fishing for lamprey eels and rockfish through an ice fishing hole in a frozen lake, while their companions tend a large, smoky fire.\n"
 "\n"
-"The scene is set at Lake Suwa in Shinana province (present-day Nagano prefecture)."
+"The scene is set at Lake Suwa in Shinano province (present-day Nagano prefecture)."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -9213,7 +9213,7 @@ msgstr ""
 msgid ""
 "Depicts travelers climbing a snowy mountain pass near the Wada station of the Kisokaidō in Shinano province (present-day Nagawa, Nagano prefecture). The mountain in the background is Mount Ontake.\n"
 "\n"
-"This stretch of the route was considered one of the most difficultdue to its steepness."
+"This stretch of the route was considered one of the most difficult due to its steepness."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -9231,7 +9231,7 @@ msgstr ""
 msgid ""
 "Depicts village women carrying kindling, tools and a ladder. The location is yase village in Kyōto, still standing at the foot of Mount Hiei today.\n"
 "\n"
-"The women are [url=https://www.mlit.go.jp/tagengo-db/en/R1-01648.html]\"ōharame\"[/url], female peddlers of kindling from the nearby village of Ōhara. They had elaborate hairstyles around which they wrapped towels, placing the kindling on top of it to make the trek to Kyōto. They blackened their teeth and wore tight-sleeved kimonos with white leggings underneath.\n"
+"The women are [url=https://www.mlit.go.jp/tagengo-db/en/R1-01648.html]\"ōharame\"[/url], female peddlers of kindling from the nearby village of Ōhara. They had elaborate hairstyles around which they wrapped towels, placing the kindling on top, to make the trek to Kyōto. They blackened their teeth and wore tight-sleeved kimonos with white leggings underneath.\n"
 "\n"
 "Tourists today can visit the village's visitor center to dress up as ōharame, and there's an annual Ōharame Festival as well."
 msgstr ""
@@ -9664,7 +9664,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_hokusai_snow_clad_landscape.tres
-msgid "A Snow–clad Landscape with Gray Clouds"
+msgid "A Snow-clad Landscape with Gray Clouds"
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
@@ -10070,7 +10070,7 @@ msgstr ""
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/pieces/piece_koson_nanten.tres
 msgid ""
-"Depicts flycatchers perched among bunches of nandina berries covered with a layer of snow.\n"
+"Depicts fly-catchers perched among bunches of nandina berries covered with a layer of snow.\n"
 "\n"
 "Nandina, also known as heavenly bamboo despite being unrelated to bamboo, is a traditional symbol of winter in Japan, used in wintertime ikebana arrangements. It also symbolizes fortune, as its Japanese name, nanten, is a homophone for \"turning difficulty around\".\n"
 "\n"
@@ -10323,7 +10323,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
 #: art/pieces/piece_kunisada_ishiyama_temple.tres
-msgid "Ishiyama Temple in Omi Province, No. 13 on the Saikoku Pilgrimage Route"
+msgid "Ishiyama Temple in Ōmi Province, No. 13 on the Saigoku Pilgrimage Route"
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: edits_description
@@ -10336,9 +10336,9 @@ msgstr ""
 msgid ""
 "Depicts the 8th-century monk Rōben meeting a mysterious old man who confirms that their meeting place is an appropriate site for a temple to Nyoirin Kannon.\n"
 "\n"
-"The top part depicts [url=https://en.wikipedia.org/wiki/Ishiyama-dera]Ishiyama temple[/url] in Ōmi province (present-day Ōtsu, Shiga prefecture), which was built as a result. The temple is the 13th stop on the Saigoku Kannon Pilgrimage route.\n"
+"The top part depicts [url=https://en.wikipedia.org/wiki/Ishiyama-dera]Ishiyama Temple[/url] in Ōmi province (present-day Ōtsu, Shiga prefecture), which was built as a result. The temple is the 13th stop on the Saigoku Kannon Pilgrimage route.\n"
 "\n"
-"The text tells the story of Rōben praying on Emperor Shōmu's behalf to the wrathful deity Zaō Gongen for gold to gilt a Buddha statue. The deity refuses, but directs the monk to Ōmi province to pray to Kannon instead. When Rōben does so, gold is first discovered in Japan.\n"
+"The text tells the story of Rōben praying on Emperor Shōmu's behalf to the wrathful deity Zaō Gongen for gold to gild a Buddha statue. The deity refuses, but directs the monk to Ōmi province to pray to Kannon instead. When Rōben does so, gold is first discovered in Japan.\n"
 "\n"
 "This print was a collaboration with [url=artist:Utagawa Hiroshige II]Utagawa Hiroshige II[/url]. Kunisada did the human figures, while Hiroshige II did the landscape insets."
 msgstr ""
@@ -10417,7 +10417,7 @@ msgstr ""
 msgid ""
 "Depicts three ladies putting the finishing touches to a snow rabbit in a wintertime garden. The figure on the left is Ashikaga Mitsuuji, the Genji stand-in from the Edo-period adaptation of the Tale of Genji called A Rustic Genji.\n"
 "\n"
-"The center panel has a [url=artist:Utagawa Hiroshige]Hiroshige[/url] seal, while the side panels have Kunisada ones. Is it like that Kunisada was responsible for the figures while Hiroshige designed the landscape. This collaboration aim for a broader appeal by capturing both artists' audiences."
+"The center panel has a [url=artist:Utagawa Hiroshige]Hiroshige[/url] seal, while the side panels have Kunisada ones. It is likely that Kunisada was responsible for the figures while Hiroshige designed the landscape. This collaboration aimed for a broader appeal by capturing both artists' audiences."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -10966,7 +10966,7 @@ msgstr ""
 msgid ""
 "Depicts a woman carrying bundles of brushwood on her back and a string of persimmons in her hand. Such firewood sellers were a staple of Edo-period villages, and often sold the wood on roadsides or brought it to town.\n"
 "\n"
-"This print served as the frontispiece for the magazine Bungei Kurabu, vol. 14 no. 15."
+"This print served as the frontispiece for the magazine Bungei Kurabu, vol. 14, no. 15."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -11122,7 +11122,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/pieces/piece_takashi_lake_shibayama.tres
-msgid "Depicts a lone figure bundled in a straw coat hauling a wooden sled along the snowy shores of Lake Shibayama, passing a tiny vermillion shrine. The Kaga mountains fill the background."
+msgid "Depicts a lone figure bundled in a straw coat hauling a wooden sled along the snowy shores of Lake Shibayama, passing a tiny vermilion shrine. The Kaga mountains fill the background."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -11536,12 +11536,12 @@ msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: edits_description
 #: art/pieces/piece_yoshida_musashino.tres
-msgid "EDIT: The image was recolored and cropped."
+msgid "The image was recolored and cropped."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/pieces/piece_yoshida_musashino.tres
-msgid "Depicts fields on the Musashino plateau near Tokyo, stretching to the horizon. A small snow-capped Fuji rises in the far distance."
+msgid "Depicts fields on the Musashino plateau near Tōkyō, stretching to the horizon. A small snow-capped Fuji rises in the far distance."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -11589,7 +11589,7 @@ msgstr ""
 msgid ""
 "Depicts the famous 13th-century priest Nichiren seated in a snow-covered hut, presumably reciting the Lotus Sutra.\n"
 "\n"
-"It is unclear which specific episode of Nichiren's life this prints illustrates. Some online sources cite a miraculously averted assassination attempt, but that does not match any recorded stories."
+"It is unclear which specific episode of Nichiren's life this print illustrates. Some online sources cite a miraculously averted assassination attempt, but that does not match any recorded stories."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: piece_name
@@ -12574,7 +12574,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: blurb
 #: art/series/series_yoshida_fuji.tres
-msgid "This set of 10 prints revisits the classic subject of Fuji from a variety of perspectives atmospheric conditions, including unusual viewpoints such as from above a sea of clouds."
+msgid "This set of 10 prints revisits the classic subject of Fuji from a variety of perspectives and atmospheric conditions, including unusual viewpoints such as from above a sea of clouds."
 msgstr ""
 
 #. TRANSLATORS: Category: ART_WIKI; Property: name
@@ -197154,9 +197154,9 @@ msgstr ""
 msgid ""
 "The caretakers scatter an assortment of dried grains and seeds on the fresh snow by the berry bushes.\n"
 "\n"
-"The birds flock to the offering, eating hungrily. \n"
+"The birds flock to the offering, eating hungrily.\n"
 "\n"
-"This will save some from perishing before spring, but by then they will all learn to rely on the caregivers."
+"This will save some from perishing before spring, but by then they will all have learned to rely on the caretakers."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: markedup_text
@@ -197184,7 +197184,7 @@ msgid ""
 "\n"
 "The caretakers recruit help and spend weeks transplanting the roses into the forest, close to the nandina bushes.\n"
 "\n"
-"Their plan proves successful, and soon the birds learn to augment their diet, making it through the winter successfully."
+"Their plan proves successful, and soon the birds learn to augment their diet, safely making it through the winter."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: markedup_text
@@ -197582,7 +197582,7 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
 #: events/generic/bonfire_party/event_bonfire_party.tres
 msgid ""
-"The sober pilgrims head to the nearby farms to ask for firewood. After several refusal, a farmer finally takes pity on them - she has no wood to spare, but she does offer an alternative.\n"
+"The sober pilgrims head to the nearby farms to ask for firewood. After several refusals, a farmer finally takes pity on them. She has no wood to spare, but she does offer an alternative.\n"
 "\n"
 "The group returns with baskets of dried dung. Enough to keep the fire burning, but it is now considerably less fragrant."
 msgstr ""
@@ -197621,7 +197621,7 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
 #: events/generic/bonfire_party/event_bonfire_party.tres
 msgid ""
-"The sober pilgrims sigh. It has been a long journey, and they could use some revelry. \n"
+"The sober pilgrims sigh. It has been a long journey, and they could use some revelry.\n"
 "\n"
 "The party continues late into the night, but by morning everyone wakes up shivering."
 msgstr ""
@@ -198257,7 +198257,7 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: markedup_text
 #: events/generic/dead_husband/event_dead_husband.tres
 msgid ""
-"The snowfall is heavy this winter, and the lake shrine hasn't seen many visitors in recent times. Today the priest notices a lone woman approaching beneath a snow-covered umbrella. \n"
+"The snowfall is heavy this winter, and the lake shrine hasn't seen many visitors in recent times. Today the priest notices a lone woman approaching beneath a snow-covered umbrella.\n"
 "\n"
 "He recognizes her as a widow whose husband drowned in a recent storm. In her grief, she rages against the heavens. She demands to know why the Enlightened One has allowed her loved one to die."
 msgstr ""
@@ -198894,7 +198894,7 @@ msgstr ""
 msgid ""
 "The woman chooses her neighbor, an elderly widow with a house full of hungry grandchildren, to be the lucky recipient.\n"
 "\n"
-"When she leaves the fruit at the woman's doorstep, she is overcome with an impulse for generosity and ends up leaving a bundle of firewood as well."
+"When she leaves the fruit at the widow's doorstep, she is overcome with an impulse of generosity and ends up leaving a bundle of firewood as well."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: markedup_text
@@ -198918,7 +198918,7 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
 #: events/generic/firewood_persimmon/event_firewood_persimmon.tres
 msgid ""
-"Thinking of her sweet-tooth son and her own empty belly, the woman hides the fruit in her sleeves before reaching the settlement.\n"
+"Thinking of her sweet-toothed son and her own empty belly, the woman hides the fruit in her sleeves before reaching the settlement.\n"
 "\n"
 "Her family is delighted by the unusual addition to their dinner, but the woman can't help thinking of her hungry neighbors as she watches the smile on her son's face."
 msgstr ""
@@ -202220,7 +202220,7 @@ msgid ""
 "\n"
 "Inside they find an old hermit, who wasn't part of the expedition. Frail and worn, he is too overwhelmed at seeing people to even speak.\n"
 "\n"
-"When he finally opens his mouth, the words tumble out in an avalanche, as he admits to fleeing his shard and leaving his family behind to escape a plague that had consumed his town. He seems to believe it had been a punishment for his sins, and considers his exile a repentance."
+"When he finally opens his mouth, the words tumble out in an avalanche, as he admits to fleeing his shard and leaving his family behind to escape a plague that had consumed his town. He seems to believe it had been a punishment for his sins, and considers his exile a penance."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: markedup_text
@@ -202261,7 +202261,7 @@ msgstr ""
 msgid ""
 "The settlers fear for the hermit's wellbeing, and send a young orphan girl to live with him and help him around his hut.\n"
 "\n"
-"The old man refuses help, but lets the girl stay. In time, he starts teaching her the ways of the forest, pointing out medicinal herbs and teaching her to identify edible mushrooms.\n"
+"The old man refuses help, but lets the girl stay. In time, he starts teaching her the ways of the forest, pointing out medicinal herbs and showing her how to identify edible mushrooms.\n"
 "\n"
 "Before long, she will be the town's expert on wilderness survival."
 msgstr ""
@@ -204297,7 +204297,7 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: markedup_result_text
 #: events/generic/winter_bamboo/event_winter_bamboo.tres
 msgid ""
-"The grove keeper gathers the tender shoots and prepares them into a feast, frying the most tender tips, and braising the rest in a savory miso broth.\n"
+"The grove keeper gathers the shoots and prepares them into a feast, frying the most tender tips and braising the rest in a savory miso broth.\n"
 "\n"
 "Perhaps there was more to this miracle, but a delicious dinner in lean times is its own kind of magic."
 msgstr ""
@@ -204312,7 +204312,7 @@ msgstr ""
 msgid ""
 "The grove keeper recruits farmers to examine the shoots.\n"
 "\n"
-"As they dig through the snow and layers of decayed bamboo leaves, they find a thriving colony of earthworms and beetle larvae thriving underneath.\n"
+"As they dig through the snow and layers of decayed bamboo leaves, they find a thriving colony of earthworms and beetle larvae underneath.\n"
 "\n"
 "It seems that the decay helped keep the soil from freezing, while the worms turned the soil fertile enough for bamboo to grow even in winter."
 msgstr ""
@@ -206927,7 +206927,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: markedup_description
 #: glossary/terms/standalone/term_natural_spot_upgrade.tres
-msgid "<term:spot_upgrade>s that are found in nature rather than created by people, such as waterfalls or volcanos."
+msgid "<term:spot_upgrade>s that are found in nature rather than created by people, such as waterfalls or volcanoes."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: term_name
@@ -213129,7 +213129,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/ancient_bark/relic_ancient_bark.tres
-msgid "In %s, gains of <term_lower:bonus>s which are part of the <term_lower:stage_goal> is increased by %d%%."
+msgid "In %s, gains of <term_lower:bonus>s which are part of the <term_lower:stage_goal> are increased by %d%%."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -213556,7 +213556,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
 #: relics/common/full_canteen/relic_full_canteen.tres
-msgid "Indispensible on a long journey."
+msgid "Indispensable on a long journey."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_name
@@ -214372,7 +214372,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/talisman_seed_pouch/relic_talisman_seed_pouch.tres
-msgid "Whenever an <term_lower:agricutural_spot_upgrade> is activated, restore %d <term:inspiration>."
+msgid "Whenever an <term_lower:agricultural_spot_upgrade> is activated, restore %d <term:inspiration>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -214531,7 +214531,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/worn_rosary/relic_worn_rosary.tres
-msgid "If you have no <term_lower:glyph> with a %s <term:aspect> in <term_lower:hand> at the start of a <term_lower:turn>, <term_lower:draw> one if available."
+msgid "If you have no <term_lower:glyph> with a %s <term:aspect> in your <term_lower:hand> at the start of a <term_lower:turn>, <term_lower:draw> one if available."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -221484,7 +221484,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: description
 #: stage/hauntings/types/yuki_onna/haunting_yuki_onna.tres
-msgid "The snowstorms hide the Yuki Onna, beautiful pale maidens who lure travelers and suck the warmth from their breaths."
+msgid "The snowstorms hide the Yuki Onna, beautiful pale maidens who lure travelers and suck the warmth from their breath."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: description_realistic
@@ -228220,7 +228220,7 @@ msgstr ""
 msgid ""
 "The scouts split sodden logs and shave thin strips of dry wood from the inside.\n"
 "\n"
-"Those are enough to start a fire, and once it gets going, it proves sufficient to dry out the remaining, waterlogged wood and get a blaze going."
+"Those are enough to light a fire, and once it gets started, it proves sufficient to dry out the remaining, waterlogged wood and get a blaze going."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: label
@@ -228233,7 +228233,7 @@ msgstr ""
 msgid ""
 "The scouts collect hardened resin from nearby trees and bushes.\n"
 "\n"
-"It takes a while to collect enough resin to start a fire, but once it gets going, they manage to dry out the waterlogged wood and get a blaze going."
+"It takes a while to collect enough resin to light a fire, but once it gets started, they manage to dry out the waterlogged wood and get a blaze going."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: label
@@ -228246,7 +228246,7 @@ msgstr ""
 msgid ""
 "Desperate, the scouts tear strips from their clothes and use them to start a fire.\n"
 "\n"
-"They are successful, but they pay for it the next day, when the wind bites into their newly-uncovered parts of their body."
+"They are successful, but they pay for it the next day, when the wind bites into the newly uncovered parts of their bodies."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: label
@@ -228257,9 +228257,9 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: outcome_text
 #: stage/survey/episodes/episode_damp_wood.tres
 msgid ""
-"The scouts decide to forego the fire tonight and wait for their kindling to dry.\n"
+"The scouts decide to forgo the fire tonight and wait for their kindling to dry.\n"
 "\n"
-"They spend the night shivering, but perhaps tomorrow they'll be more lucky."
+"They spend the night shivering, but perhaps tomorrow they'll be luckier."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: title
@@ -228716,7 +228716,7 @@ msgstr ""
 msgid ""
 "The scouts are walking along the bank of a frozen river when a blizzard hits, biting at their limbs and slowing their progress to a crawl.\n"
 "\n"
-"On the other bank is a copse of trees, enough to provide a bit of shelter from the freezing winds. The explorers could try crossing the ice, or keep going in hope of reaching the ancient bridge visible on the horizon."
+"On the other bank is a copse of trees, enough to provide a bit of shelter from the freezing winds. The explorers could try crossing the ice, or keep going in the hope of reaching the ancient bridge visible on the horizon."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: label
@@ -228729,7 +228729,7 @@ msgstr ""
 msgid ""
 "The scouts decide to take their chances and walk across the ice.\n"
 "\n"
-"They eventually make it across, but the winds slide them back up the river, resulting in the team being scattered all along the bank."
+"They eventually make it across, but the winds push them sliding back up the river, resulting in the team being scattered all along the bank."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: label
@@ -229505,7 +229505,7 @@ msgid ""
 "\n"
 "Before their argument gets too heated, they notice their supplies stuffed into a hollow in a nearby tree.\n"
 "\n"
-"The hollow is surrounded by a troop of monkeys guarding their loot.\n"
+"The hollow is surrounded by a troop of monkeys guarding their loot."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: label
@@ -229546,7 +229546,7 @@ msgid ""
 "\n"
 "One monkey comes down, snatches away the offering, and retreats back up the branches.\n"
 "\n"
-"It seems this troop is yet unfamiliar with commerce."
+"It seems this troop is still unfamiliar with commerce."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: label
@@ -229847,7 +229847,7 @@ msgid ""
 "\n"
 "The shrine is swiftly broken down into planks and reassembled into a sled.\n"
 "\n"
-"Despite their talk of ill omens, spiritual vengeance fails to come down, and the journey continues uneventfully."
+"Despite their talk of ill omens, spiritual vengeance fails to come down upon them, and the journey continues uneventfully."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: outcome_text
@@ -230843,7 +230843,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: title
 #: stage/survey/episodes/episode_snowy_peak.tres
-msgid "The Stair To Nowhere"
+msgid "The Stair to Nowhere"
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: text
@@ -230903,7 +230903,7 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: outcome_text
 #: stage/survey/episodes/episode_snowy_peak.tres
 msgid ""
-"The scouts decide to turn back and trudge back down the stairs.\n"
+"The scouts decide to turn back and trudge down the stairs.\n"
 "\n"
 "They eventually find a roundabout path through, but this aborted climb can't be good for their morale."
 msgstr ""
@@ -231049,7 +231049,7 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: text
 #: stage/survey/episodes/episode_steaming_pool.tres
 msgid ""
-"The team comes upon a little steaming pool nestled among the snowy landscape.\n"
+"The team comes upon a little steaming pool nestled amid the snowy landscape.\n"
 "\n"
 "The crystal-clear water is pleasantly warm, and the surrounding rocks are covered with vibrant orange moss."
 msgstr ""
@@ -231077,9 +231077,9 @@ msgstr ""
 #. TRANSLATORS: Category: EVENTS; Property: outcome_text
 #: stage/survey/episodes/episode_steaming_pool.tres
 msgid ""
-"The scouts cut off tufts from the moss, wash it in the warm pool, and take tentative nibbles. The moss has little taste, but it emits a wonderful, earthy aroma that could rival the best of teas.\n"
+"The scouts cut off tufts from the moss, wash them in the warm pool, and take tentative nibbles. The moss has little taste, but it emits a wonderful, earthy aroma that could rival the best of teas.\n"
 "\n"
-"Having ascertained no ill effects, they harvest a bundle's worth off the moss and pack it up to brew at their campsites."
+"Having ascertained no ill effects, they harvest a bundle's worth of the moss and pack it up to brew at their campsites."
 msgstr ""
 
 #. TRANSLATORS: Category: EVENTS; Property: label
@@ -232748,7 +232748,7 @@ msgid ""
 "\n"
 "To deal with that, you can mark <term_lower:spot_upgrade>s as planned using the %s.\n"
 "\n"
-"This will show an arrow next to them, and add up their <term_lower:bonus>s in the bottom left corner.\n"
+"This will show an arrow next to them, and add up their <term_lower:bonus>s in the bottom-left corner.\n"
 msgstr ""
 
 #: tutorial/steps/stage/tutorial_universal_slots.gd:32

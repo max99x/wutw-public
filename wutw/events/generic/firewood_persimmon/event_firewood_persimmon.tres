@@ -62,7 +62,7 @@ requirement = SubResource("Resource_qoxmu")
 outcome = SubResource("Resource_eogi7")
 markedup_result_text = "The woman chooses her neighbor, an elderly widow with a house full of hungry grandchildren, to be the lucky recipient.
 
-When she leaves the fruit at the woman's doorstep, she is overcome with an impulse for generosity and ends up leaving a bundle of firewood as well."
+When she leaves the fruit at the widow's doorstep, she is overcome with an impulse of generosity and ends up leaving a bundle of firewood as well."
 
 [sub_resource type="Resource" id="Resource_iehmg"]
 script = ExtResource("7_uxpn4")
@@ -95,7 +95,7 @@ metadata/_custom_type_script = "uid://dkas1jvkeluf4"
 script = ExtResource("5_hmjs1")
 markedup_text = "Keep the fruit."
 outcome = SubResource("Resource_51nsu")
-markedup_result_text = "Thinking of her sweet-tooth son and her own empty belly, the woman hides the fruit in her sleeves before reaching the settlement.
+markedup_result_text = "Thinking of her sweet-toothed son and her own empty belly, the woman hides the fruit in her sleeves before reaching the settlement.
 
 Her family is delighted by the unusual addition to their dinner, but the woman can't help thinking of her hungry neighbors as she watches the smile on her son's face."
 

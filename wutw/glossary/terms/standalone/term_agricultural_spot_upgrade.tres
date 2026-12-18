@@ -5,7 +5,7 @@
 
 [resource]
 script = ExtResource("1_cbl5d")
-term_id = "agricutural_spot_upgrade"
+term_id = "agricultural_spot_upgrade"
 term_name = "Agricultural Development"
 markedup_description = "<term:spot_upgrade>s related to agriculture, such as farms or fruit groves."
 priority = -2

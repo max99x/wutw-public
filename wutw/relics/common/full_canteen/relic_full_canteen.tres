@@ -10,7 +10,7 @@ script = ExtResource("1_7ehi3")
 relic_id = "full_canteen"
 default_name = "Full Canteen"
 default_description = "Add 1 extra <term_lower:encounter> to each <term_lower:survey>."
-flavor_text = "Indispensible on a long journey."
+flavor_text = "Indispensable on a long journey."
 icon = ExtResource("1_854ht")
 var_modifiers = Dictionary[int, int]({
 61: 1

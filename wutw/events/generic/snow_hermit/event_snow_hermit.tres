@@ -95,7 +95,7 @@ requirement = SubResource("Resource_qhwlh")
 outcome = SubResource("Resource_loayu")
 markedup_result_text = "The settlers fear for the hermit's wellbeing, and send a young orphan girl to live with him and help him around his hut.
 
-The old man refuses help, but lets the girl stay. In time, he starts teaching her the ways of the forest, pointing out medicinal herbs and teaching her to identify edible mushrooms.
+The old man refuses help, but lets the girl stay. In time, he starts teaching her the ways of the forest, pointing out medicinal herbs and showing her how to identify edible mushrooms.
 
 Before long, she will be the town's expert on wilderness survival."
 
@@ -132,7 +132,7 @@ markedup_text = "Loggers out in the woods are astounded to come across a tiny hu
 
 Inside they find an old hermit, who wasn't part of the expedition. Frail and worn, he is too overwhelmed at seeing people to even speak.
 
-When he finally opens his mouth, the words tumble out in an avalanche, as he admits to fleeing his shard and leaving his family behind to escape a plague that had consumed his town. He seems to believe it had been a punishment for his sins, and considers his exile a repentance."
+When he finally opens his mouth, the words tumble out in an avalanche, as he admits to fleeing his shard and leaving his family behind to escape a plague that had consumed his town. He seems to believe it had been a punishment for his sins, and considers his exile a penance."
 background_image = SubResource("Resource_mvpvm")
 background_credit = ExtResource("5_tcpas")
 choices = Array[ExtResource("5_jq568")]([SubResource("Resource_5d4g2"), SubResource("Resource_hjvko"), SubResource("Resource_2vbg7")])

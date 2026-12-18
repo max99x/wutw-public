@@ -43,9 +43,9 @@ requirement = SubResource("Resource_d7ql4")
 outcome = SubResource("Resource_nd44d")
 markedup_result_text = "The caretakers scatter an assortment of dried grains and seeds on the fresh snow by the berry bushes.
 
-The birds flock to the offering, eating hungrily. 
+The birds flock to the offering, eating hungrily.
 
-This will save some from perishing before spring, but by then they will all learn to rely on the caregivers."
+This will save some from perishing before spring, but by then they will all have learned to rely on the caretakers."
 
 [sub_resource type="Resource" id="Resource_tm7ei"]
 script = ExtResource("10_m1vfy")
@@ -87,7 +87,7 @@ markedup_result_text = "After a thorough search, the caretakers realize that som
 
 The caretakers recruit help and spend weeks transplanting the roses into the forest, close to the nandina bushes.
 
-Their plan proves successful, and soon the birds learn to augment their diet, making it through the winter successfully."
+Their plan proves successful, and soon the birds learn to augment their diet, safely making it through the winter."
 
 [sub_resource type="Resource" id="Resource_7r458"]
 script = ExtResource("10_m1vfy")

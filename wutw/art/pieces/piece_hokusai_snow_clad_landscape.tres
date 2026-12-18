@@ -19,7 +19,7 @@ metadata/_custom_type_script = "uid://c7u2t141hgkj5"
 [resource]
 script = ExtResource("3_shibc")
 original_image = SubResource("Resource_bcsnl")
-piece_name = "A Snow–clad Landscape with Gray Clouds"
+piece_name = "A Snow-clad Landscape with Gray Clouds"
 artist = ExtResource("1_qi6ky")
 actual_start_year = 1799
 actual_end_year = 1801

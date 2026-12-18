@@ -31,7 +31,7 @@ aspects = Array[ExtResource("3_x5wqn")]([ExtResource("4_s3tda")])
 outcome = SubResource("Resource_7fgbd")
 outcome_text = "The scouts split sodden logs and shave thin strips of dry wood from the inside.
 
-Those are enough to start a fire, and once it gets going, it proves sufficient to dry out the remaining, waterlogged wood and get a blaze going."
+Those are enough to light a fire, and once it gets started, it proves sufficient to dry out the remaining, waterlogged wood and get a blaze going."
 
 [sub_resource type="Resource" id="Resource_dskii"]
 script = ExtResource("2_6xy7k")
@@ -40,7 +40,7 @@ aspects = Array[ExtResource("3_x5wqn")]([ExtResource("7_05xq6")])
 outcome = SubResource("Resource_7fgbd")
 outcome_text = "The scouts collect hardened resin from nearby trees and bushes.
 
-It takes a while to collect enough resin to start a fire, but once it gets going, they manage to dry out the waterlogged wood and get a blaze going."
+It takes a while to collect enough resin to light a fire, but once it gets started, they manage to dry out the waterlogged wood and get a blaze going."
 
 [sub_resource type="Resource" id="Resource_p0qck"]
 script = ExtResource("6_oabjb")
@@ -54,7 +54,7 @@ aspects = Array[ExtResource("3_x5wqn")]([ExtResource("8_pnew1")])
 outcome = SubResource("Resource_p0qck")
 outcome_text = "Desperate, the scouts tear strips from their clothes and use them to start a fire.
 
-They are successful, but they pay for it the next day, when the wind bites into their newly-uncovered parts of their body."
+They are successful, but they pay for it the next day, when the wind bites into the newly uncovered parts of their bodies."
 
 [sub_resource type="Resource" id="Resource_82brc"]
 script = ExtResource("10_f4xwj")
@@ -66,9 +66,9 @@ script = ExtResource("2_6xy7k")
 label = "Wait for wood to dry."
 aspects = Array[ExtResource("3_x5wqn")]([null])
 outcome = SubResource("Resource_82brc")
-outcome_text = "The scouts decide to forego the fire tonight and wait for their kindling to dry.
+outcome_text = "The scouts decide to forgo the fire tonight and wait for their kindling to dry.
 
-They spend the night shivering, but perhaps tomorrow they'll be more lucky."
+They spend the night shivering, but perhaps tomorrow they'll be luckier."
 
 [resource]
 script = ExtResource("11_uswtb")

@@ -20,7 +20,7 @@ metadata/_custom_type_script = "uid://c7u2t141hgkj5"
 [resource]
 script = ExtResource("3_4687w")
 original_image = SubResource("Resource_bcsnl")
-piece_name = "Ishiyama Temple in Omi Province, No. 13 on the Saikoku Pilgrimage Route"
+piece_name = "Ishiyama Temple in Ōmi Province, No. 13 on the Saigoku Pilgrimage Route"
 artist = ExtResource("1_2wf8p")
 styles = Array[ExtResource("4_l1uer")]([ExtResource("5_o3vbn")])
 actual_start_year = 1858
@@ -31,9 +31,9 @@ final_image_tex = SubResource("Resource_h6dpt")
 province = 54
 blurb = "Depicts the 8th-century monk Rōben meeting a mysterious old man who confirms that their meeting place is an appropriate site for a temple to Nyoirin Kannon.
 
-The top part depicts [url=https://en.wikipedia.org/wiki/Ishiyama-dera]Ishiyama temple[/url] in Ōmi province (present-day Ōtsu, Shiga prefecture), which was built as a result. The temple is the 13th stop on the Saigoku Kannon Pilgrimage route.
+The top part depicts [url=https://en.wikipedia.org/wiki/Ishiyama-dera]Ishiyama Temple[/url] in Ōmi province (present-day Ōtsu, Shiga prefecture), which was built as a result. The temple is the 13th stop on the Saigoku Kannon Pilgrimage route.
 
-The text tells the story of Rōben praying on Emperor Shōmu's behalf to the wrathful deity Zaō Gongen for gold to gilt a Buddha statue. The deity refuses, but directs the monk to Ōmi province to pray to Kannon instead. When Rōben does so, gold is first discovered in Japan.
+The text tells the story of Rōben praying on Emperor Shōmu's behalf to the wrathful deity Zaō Gongen for gold to gild a Buddha statue. The deity refuses, but directs the monk to Ōmi province to pray to Kannon instead. When Rōben does so, gold is first discovered in Japan.
 
 This print was a collaboration with [url=artist:Utagawa Hiroshige II]Utagawa Hiroshige II[/url]. Kunisada did the human figures, while Hiroshige II did the landscape insets."
 metadata/_custom_type_script = "uid://6kpsqyb2pk7a"

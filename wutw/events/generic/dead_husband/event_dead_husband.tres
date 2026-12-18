@@ -72,7 +72,7 @@ The widow takes little comfort in these words."
 
 [sub_resource type="Resource" id="Resource_3gc7x"]
 script = ExtResource("3_aw0am")
-markedup_text = "The snowfall is heavy this winter, and the lake shrine hasn't seen many visitors in recent times. Today the priest notices a lone woman approaching beneath a snow-covered umbrella. 
+markedup_text = "The snowfall is heavy this winter, and the lake shrine hasn't seen many visitors in recent times. Today the priest notices a lone woman approaching beneath a snow-covered umbrella.
 
 He recognizes her as a widow whose husband drowned in a recent storm. In her grief, she rages against the heavens. She demands to know why the Enlightened One has allowed her loved one to die."
 background_image = SubResource("Resource_xmgqx")

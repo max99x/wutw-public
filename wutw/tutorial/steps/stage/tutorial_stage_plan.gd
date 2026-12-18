@@ -28,7 +28,7 @@ When there are many <term_lower:spot>s available, it's easy to lose track of you
 
 To deal with that, you can mark <term_lower:spot_upgrade>s as planned using the %s.
 
-This will show an arrow next to them, and add up their <term_lower:bonus>s in the bottom left corner.
+This will show an arrow next to them, and add up their <term_lower:bonus>s in the bottom-left corner.
 ''').strip_edges() % InputPrompts.get_input_markup(InputPrompts.InputType.MIDDLE_CLICK)
 
 	_outline_controls([], false, [])

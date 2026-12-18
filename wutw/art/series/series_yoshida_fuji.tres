@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("2_mje7r")
 name = "10 Views of Mount Fuji"
-blurb = "This set of 10 prints revisits the classic subject of Fuji from a variety of perspectives atmospheric conditions, including unusual viewpoints such as from above a sea of clouds."
+blurb = "This set of 10 prints revisits the classic subject of Fuji from a variety of perspectives and atmospheric conditions, including unusual viewpoints such as from above a sea of clouds."
 start_year = 1926
 end_year = 1928
 artist = ExtResource("1_orxxe")

@@ -43,7 +43,7 @@ script = ExtResource("5_i88ca")
 markedup_text = "Cook the bamboo shoots into a feast."
 requirement = SubResource("Resource_cwnw3")
 outcome = SubResource("Resource_lyk3o")
-markedup_result_text = "The grove keeper gathers the tender shoots and prepares them into a feast, frying the most tender tips, and braising the rest in a savory miso broth.
+markedup_result_text = "The grove keeper gathers the shoots and prepares them into a feast, frying the most tender tips and braising the rest in a savory miso broth.
 
 Perhaps there was more to this miracle, but a delicious dinner in lean times is its own kind of magic."
 
@@ -65,7 +65,7 @@ requirement = SubResource("Resource_t1mf0")
 outcome = SubResource("Resource_3c781")
 markedup_result_text = "The grove keeper recruits farmers to examine the shoots.
 
-As they dig through the snow and layers of decayed bamboo leaves, they find a thriving colony of earthworms and beetle larvae thriving underneath.
+As they dig through the snow and layers of decayed bamboo leaves, they find a thriving colony of earthworms and beetle larvae underneath.
 
 It seems that the decay helped keep the soil from freezing, while the worms turned the soil fertile enough for bamboo to grow even in winter."
 

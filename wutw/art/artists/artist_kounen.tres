@@ -6,11 +6,11 @@
 [resource]
 script = ExtResource("2_drgsi")
 name = "Uehara Kōnen"
-blurb = "Uehara Kōnen was a painter and print designer from Tōkyo, known for tranquil landscapes.
+blurb = "Uehara Kōnen was a painter and print designer from Tōkyō, known for tranquil landscapes.
 
 He studied under Kajita Hanko and Matsumoto Fūko in the Yōsai tradition, and was active in organizing exhibitions.
 
-He is reported to have been prolific, although most of his prints have been lost in the 1923 Great Kantō earthquake."
+He is reported to have been prolific, although most of his prints were lost in the 1923 Great Kantō earthquake."
 birth_year = 1877
 death_year = 1940
 link = "https://printjapan.com/artists/uehara-konen"

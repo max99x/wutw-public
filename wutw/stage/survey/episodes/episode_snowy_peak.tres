@@ -96,14 +96,14 @@ label = "Turn back."
 aspects = Array[ExtResource("3_vt7iq")]([null])
 aspects_per_phase = Array[ExtResource("3_vt7iq")]([null])
 outcome = SubResource("Resource_kd355")
-outcome_text = "The scouts decide to turn back and trudge back down the stairs.
+outcome_text = "The scouts decide to turn back and trudge down the stairs.
 
 They eventually find a roundabout path through, but this aborted climb can't be good for their morale."
 
 [resource]
 script = ExtResource("17_ndbwf")
 episode_id = "snowy_peak"
-title = "The Stair To Nowhere"
+title = "The Stair to Nowhere"
 biome_types = Array[int]([7])
 spot_types = Array[ExtResource("18_1dkvw")]([ExtResource("19_d2a5b"), ExtResource("20_2csc5")])
 season_filter = 4

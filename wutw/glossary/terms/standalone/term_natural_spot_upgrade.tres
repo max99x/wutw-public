@@ -7,6 +7,6 @@
 script = ExtResource("1_2mkx7")
 term_id = "natural_spot_upgrade"
 term_name = "Natural Development"
-markedup_description = "<term:spot_upgrade>s that are found in nature rather than created by people, such as waterfalls or volcanos."
+markedup_description = "<term:spot_upgrade>s that are found in nature rather than created by people, such as waterfalls or volcanoes."
 priority = -2
 metadata/_custom_type_script = "uid://cwbqi1cl8ukh"

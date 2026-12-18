@@ -33,7 +33,7 @@ aspects_per_phase = Array[ExtResource("3_rf3mp")]([null])
 outcome = SubResource("Resource_c6o5w")
 outcome_text = "The scouts decide to take their chances and walk across the ice.
 
-They eventually make it across, but the winds slide them back up the river, resulting in the team being scattered all along the bank."
+They eventually make it across, but the winds push them sliding back up the river, resulting in the team being scattered all along the bank."
 
 [sub_resource type="Resource" id="Resource_dre5m"]
 script = ExtResource("7_erwnx")
@@ -91,7 +91,7 @@ spot_types = Array[ExtResource("12_d1gva")]([ExtResource("13_e2vm5")])
 season_filter = 4
 text = "The scouts are walking along the bank of a frozen river when a blizzard hits, biting at their limbs and slowing their progress to a crawl.
 
-On the other bank is a copse of trees, enough to provide a bit of shelter from the freezing winds. The explorers could try crossing the ice, or keep going in hope of reaching the ancient bridge visible on the horizon."
+On the other bank is a copse of trees, enough to provide a bit of shelter from the freezing winds. The explorers could try crossing the ice, or keep going in the hope of reaching the ancient bridge visible on the horizon."
 background_image = SubResource("Resource_08dhh")
 background_credit = ExtResource("1_4d0oe")
 choices = Array[ExtResource("2_4d0oe")]([SubResource("Resource_cc1q6"), SubResource("Resource_h7vqp"), SubResource("Resource_1vipy"), SubResource("Resource_5gs0s")])

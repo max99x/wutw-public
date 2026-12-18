@@ -53,9 +53,9 @@ label = "Examine the moss."
 aspects = Array[ExtResource("3_kp4fx")]([ExtResource("7_pspot")])
 aspects_per_phase = Array[ExtResource("3_kp4fx")]([null])
 outcome = SubResource("Resource_0eiya")
-outcome_text = "The scouts cut off tufts from the moss, wash it in the warm pool, and take tentative nibbles. The moss has little taste, but it emits a wonderful, earthy aroma that could rival the best of teas.
+outcome_text = "The scouts cut off tufts from the moss, wash them in the warm pool, and take tentative nibbles. The moss has little taste, but it emits a wonderful, earthy aroma that could rival the best of teas.
 
-Having ascertained no ill effects, they harvest a bundle's worth off the moss and pack it up to brew at their campsites."
+Having ascertained no ill effects, they harvest a bundle's worth of the moss and pack it up to brew at their campsites."
 
 [sub_resource type="Resource" id="Resource_d174p"]
 script = ExtResource("12_txxre")
@@ -83,7 +83,7 @@ title = "The Steaming Pool"
 biome_types = Array[int]([7])
 spot_types = Array[ExtResource("14_18nif")]([ExtResource("15_50dow"), ExtResource("16_41cal")])
 season_filter = 4
-text = "The team comes upon a little steaming pool nestled among the snowy landscape.
+text = "The team comes upon a little steaming pool nestled amid the snowy landscape.
 
 The crystal-clear water is pleasantly warm, and the surrounding rocks are covered with vibrant orange moss."
 background_image = SubResource("Resource_6kyn1")

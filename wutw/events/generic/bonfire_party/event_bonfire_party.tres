@@ -46,7 +46,7 @@ script = ExtResource("6_saktg")
 markedup_text = "Ask locals for firewood."
 requirement = SubResource("Resource_ae3cc")
 outcome = SubResource("Resource_bgisj")
-markedup_result_text = "The sober pilgrims head to the nearby farms to ask for firewood. After several refusal, a farmer finally takes pity on them - she has no wood to spare, but she does offer an alternative.
+markedup_result_text = "The sober pilgrims head to the nearby farms to ask for firewood. After several refusals, a farmer finally takes pity on them. She has no wood to spare, but she does offer an alternative.
 
 The group returns with baskets of dried dung. Enough to keep the fire burning, but it is now considerably less fragrant."
 
@@ -111,7 +111,7 @@ metadata/_custom_type_script = "uid://us3vhbuc1tdq"
 script = ExtResource("6_saktg")
 markedup_text = "Join the festivities."
 outcome = SubResource("Resource_agcm7")
-markedup_result_text = "The sober pilgrims sigh. It has been a long journey, and they could use some revelry. 
+markedup_result_text = "The sober pilgrims sigh. It has been a long journey, and they could use some revelry.
 
 The party continues late into the night, but by morning everyone wakes up shivering."
 

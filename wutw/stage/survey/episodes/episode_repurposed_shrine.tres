@@ -37,7 +37,7 @@ outcome_text = "The scouts are unhappy, but they obey their leader.
 
 The shrine is swiftly broken down into planks and reassembled into a sled.
 
-Despite their talk of ill omens, spiritual vengeance fails to come down, and the journey continues uneventfully."
+Despite their talk of ill omens, spiritual vengeance fails to come down upon them, and the journey continues uneventfully."
 
 [sub_resource type="Resource" id="Resource_bjrl3"]
 script = ExtResource("7_m2iik")
