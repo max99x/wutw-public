@@ -98,6 +98,6 @@ func _add_arrow(recipe: SpotRecipe, direction: TutorialArrow.RelativeDirection) 
 	arrow.arrowhead_size = 30
 	arrow.offset_transform_enabled = true
 	arrow.offset_transform_scale = Vector2(1.0, 0.5)
-	arrow.z_index = Utils.get_absolute_z_index(recipe) + UI.LAYER_SPACING - 1
+	arrow.z_index = Utils.get_absolute_z_index(recipe) + UI.LAYER_SPACING - 2
 	recipe.get_tree().root.add_child(arrow)
 	return arrow
