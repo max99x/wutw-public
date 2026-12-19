@@ -42,7 +42,7 @@ func cast(_card: Card) -> void:
 	else:
 		stage.queue_action(func() -> void:
 			if aspect_type:
-				GlobalUI.show_error(tr('Your hand has no <term_lower:glyph>s with %s <term_lower:aspect>.') % aspect_type.get_term_tag(true))
+				GlobalUI.show_error(tr('Your hand has no <term_lower:glyph>s with %s <term_lower:aspect>.') % aspect_type.get_term_tag())
 			else:
 				GlobalUI.show_error(tr('Your hand has no <term_lower:glyph>s in your <term_lower:hand>.'))
 			await deck.get_tree().create_timer(Utils.anim_duration(0.3)).timeout

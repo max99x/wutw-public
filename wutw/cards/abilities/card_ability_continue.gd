@@ -51,9 +51,9 @@ func cast(_card: Card) -> void:
 			else:
 				if not error_shown[0]:
 					if slots_filled[0]:
-						GlobalUI.show_error('Ran out of <term_lower:aspect_slot>s to fill after %d.' % slots_filled[0])
+						GlobalUI.show_error(tr('Ran out of <term_lower:aspect_slot>s to fill after %d.') % slots_filled[0])
 					else:
-						GlobalUI.show_error('No valid <term_lower:aspect_slot>s to fill.')
+						GlobalUI.show_error(tr('No valid <term_lower:aspect_slot>s to fill.'))
 					error_shown[0] = true
 					await run.get_tree().create_timer(Utils.anim_duration(0.3)).timeout
 		)

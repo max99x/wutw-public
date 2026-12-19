@@ -31,5 +31,4 @@ func _on_pre_bonus_gained(gain: BonusGain) -> void:
 			gain.amount = roundi(gain.amount * (100.0 + gain_percent) / 100.0)
 
 func get_description() -> String:
-	return tr(default_description) % [
-		SeasonManager.get_season_name(required_season).to_lower(), gain_percent]
+	return tr(default_description) % gain_percent

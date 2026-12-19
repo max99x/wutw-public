@@ -475,7 +475,7 @@ func _make_tooltip_text() -> String:
 
 	text += '\n\n'
 	if _draw_pile.size() == 0:
-		text += 'There are currently [b]no[/b] <term_lower:glyph>s in your <term_lower:draw_pile>.'
+		text += tr('There are currently [b]no[/b] <term_lower:glyph>s in your <term_lower:draw_pile>.')
 	else:
 		text += tr_n(
 			'There is currently [b]%d[/b] <term_lower:glyph> in your <term_lower:draw_pile>.',
@@ -497,16 +497,9 @@ func _make_discards_tooltip_text() -> String:
 	var text := ('<header_font_size>[b]%s[/b][/font_size]\n\n%s' %
 			[term.get_term_name(true), term.get_markedup_description()])
 
-	var count_text: String = 'are currently [b]%d[/b] <term_lower:glyph>s' % _draw_pile.size()
-	if _discard_pile.size() == 0:
-		count_text = 'are currently [b]no[/b] <term_lower:glyph>s'
-	elif _discard_pile.size() == 1:
-		count_text = 'is currently [b]1[/b] <term_lower:glyph>'
-	text += '\n\nThere %s in your <term_lower:discard_pile>.' % count_text
-
 	text += '\n\n'
 	if _draw_pile.size() == 0:
-		text += 'There are currently [b]no[/b] <term_lower:glyph>s in your <term_lower:discard_pile>.'
+		text += tr('There are currently [b]no[/b] <term_lower:glyph>s in your <term_lower:discard_pile>.')
 	else:
 		text += tr_n(
 			'There is currently [b]%d[/b] <term_lower:glyph> in your <term_lower:discard_pile>.',

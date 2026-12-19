@@ -6,7 +6,7 @@ extends HauntingEffect
 
 func get_description(_mode: HauntingTrigger.Mode) -> String:
 	if aspect_type:
-		return tr('<term_lower:discard> a random <term_lower:glyph> with %s') % aspect_type.get_term_tag(true)
+		return tr('<term_lower:discard> a random <term_lower:glyph> with %s') % aspect_type.get_term_tag()
 	else:
 		return tr('<term_lower:discard> a random <term_lower:glyph>')
 

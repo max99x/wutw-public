@@ -12773,7 +12773,7 @@ msgstr ""
 #: art/viewer/art_piece_details.gd:139
 #: bonuses/bonus.gd:87
 #: cards/deck/card_deck.gd:476
-#: cards/deck/card_deck.gd:507
+#: cards/deck/card_deck.gd:500
 #: cards/detail/card_details.gd:174
 #: dialogue/dialogue_display.gd:102
 #: japanese/practice_blanks/blanks_practice.gd:231
@@ -13817,6 +13817,21 @@ msgstr ""
 msgid " with any filled <term_lower:aspect_slot>s."
 msgstr ""
 
+#: cards/abilities/card_ability_continue.gd:54
+#: cards/abilities/card_ability_fill.gd:48
+#: cards/abilities/card_ability_pacify.gd:39
+#: cards/abilities/card_ability_target.gd:54
+msgid "Ran out of <term_lower:aspect_slot>s to fill after %d."
+msgstr ""
+
+#: cards/abilities/card_ability_continue.gd:56
+#: cards/abilities/card_ability_fill.gd:50
+#: cards/abilities/card_ability_pacify.gd:41
+#: cards/abilities/card_ability_target.gd:56
+#: companions/deer/companion_recipe_deer.gd:50
+msgid "No valid <term_lower:aspect_slot>s to fill."
+msgstr ""
+
 #: cards/abilities/card_ability_discard.gd:14
 msgid "<term:discard>"
 msgstr ""
@@ -13970,19 +13985,6 @@ msgstr ""
 
 #: cards/abilities/card_ability_fill.gd:20
 msgid "<term:fill> %d random <term_lower:aspect_slot>s in <term:spot_upgrade>s"
-msgstr ""
-
-#: cards/abilities/card_ability_fill.gd:48
-#: cards/abilities/card_ability_pacify.gd:39
-#: cards/abilities/card_ability_target.gd:54
-msgid "Ran out of <term_lower:aspect_slot>s to fill after %d."
-msgstr ""
-
-#: cards/abilities/card_ability_fill.gd:50
-#: cards/abilities/card_ability_pacify.gd:41
-#: cards/abilities/card_ability_target.gd:56
-#: companions/deer/companion_recipe_deer.gd:50
-msgid "No valid <term_lower:aspect_slot>s to fill."
 msgstr ""
 
 #: cards/abilities/card_ability_gain.gd:12
@@ -15065,6 +15067,7 @@ msgid "Provides any <term:aspect>"
 msgstr ""
 
 #: cards/card.gd:389
+#: cards/card_type.gd:210
 #: cards/detail/card_details.gd:104
 msgid "Provides %s <term:aspect>"
 msgstr ""
@@ -15256,15 +15259,11 @@ msgstr ""
 msgid " Glyph (%s)"
 msgstr ""
 
-#: cards/card_type.gd:210
-msgid "Provides "
-msgstr ""
-
-#: cards/card_type.gd:215
+#: cards/card_type.gd:213
 msgid "<term:card_ability>s: "
 msgstr ""
 
-#: cards/card_type.gd:219
+#: cards/card_type.gd:217
 #: events/system/event.gd:108
 #: events/system/event.gd:110
 #: events/system/event.gd:112
@@ -15283,7 +15282,7 @@ msgid ", "
 msgstr ""
 
 #. TRANSLATORS: Category: LANGUAGE_LEARNING; Property: meanings[]
-#: cards/card_type.gd:266
+#: cards/card_type.gd:264
 #: cards/tier3/card_duty.tres
 msgid "any"
 msgstr ""
@@ -15336,17 +15335,17 @@ msgstr ""
 msgid "[i]%s to view the <term_lower:glyph>s in your <term_lower:draw_pile>.[/i]"
 msgstr ""
 
-#: cards/deck/card_deck.gd:509
+#: cards/deck/card_deck.gd:502
 msgid "There are currently [b]no[/b] <term_lower:glyph>s in your <term_lower:discard_pile>."
 msgstr ""
 
-#: cards/deck/card_deck.gd:511
+#: cards/deck/card_deck.gd:504
 msgid "There is currently [b]%d[/b] <term_lower:glyph> in your <term_lower:discard_pile>."
 msgid_plural "There are currently [b]%d[/b] <term_lower:glyph>s in your <term_lower:discard_pile>."
 msgstr[0] ""
 msgstr[1] ""
 
-#: cards/deck/card_deck.gd:516
+#: cards/deck/card_deck.gd:509
 msgid "[i]%s to view the <term_lower:glyph>s in your <term_lower:discard_pile>.[/i]"
 msgstr ""
 
@@ -213129,7 +213128,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/ancient_bark/relic_ancient_bark.tres
-msgid "In %s, gains of <term_lower:bonus>s which are part of the <term_lower:stage_goal> are increased by %d%%."
+msgid "In autumn, gains of <term_lower:bonus>s which are part of the <term_lower:stage_goal> are increased by %d%%."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -214077,7 +214076,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/roof_tile/relic_roof_tile.tres
-msgid "In %s, lose %d%% less <term:inspiration>."
+msgid "In winter, lose %d%% less <term:inspiration>."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -214227,7 +214226,7 @@ msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: default_description
 #: relics/common/spring_rune/relic_spring_rune.tres
-msgid "In %s, increase <term_lower:hand_size> by %d."
+msgid "In spring, increase <term_lower:hand_size> by %d."
 msgstr ""
 
 #. TRANSLATORS: Category: GAMEPLAY; Property: flavor_text
@@ -220430,6 +220429,22 @@ msgstr ""
 
 #: stage/hauntings/triggers/haunting_trigger_start.gd:9
 msgid "Stage Start"
+msgstr ""
+
+#: stage/hauntings/triggers/haunting_trigger_upgrade_activated.gd:12
+msgid "<term_lower:spot_upgrade>"
+msgstr ""
+
+#: stage/hauntings/triggers/haunting_trigger_upgrade_activated.gd:13
+msgid "<term_lower:spot>"
+msgstr ""
+
+#: stage/hauntings/triggers/haunting_trigger_upgrade_activated.gd:15
+msgid "<term_lower:task>"
+msgstr ""
+
+#: stage/hauntings/triggers/haunting_trigger_upgrade_activated.gd:16
+msgid "<term_lower:settlement>"
 msgstr ""
 
 #: stage/hauntings/triggers/haunting_trigger_upgrade_activated.gd:18

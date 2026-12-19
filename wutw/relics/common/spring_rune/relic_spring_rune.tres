@@ -9,7 +9,7 @@
 script = ExtResource("2_ryqu0")
 relic_id = "spring_rune"
 default_name = "Spring Rune"
-default_description = "In %s, increase <term_lower:hand_size> by %d."
+default_description = "In spring, increase <term_lower:hand_size> by %d."
 flavor_text = "Glows when life blooms across the lands."
 icon = ExtResource("1_w4qy5")
 term_categories = Array[ExtResource("3_ryqu0")]([ExtResource("5_xiwra")])

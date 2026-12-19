@@ -9,7 +9,7 @@
 script = ExtResource("3_4mgif")
 relic_id = "roof_tile"
 default_name = "Roof Tile"
-default_description = "In %s, lose %d%% less <term:inspiration>."
+default_description = "In winter, lose %d%% less <term:inspiration>."
 flavor_text = "Take a moment to appreciate having a roof above your head."
 icon = ExtResource("2_rwfqa")
 term_categories = Array[ExtResource("4_jb7ia")]([ExtResource("5_4mgif")])

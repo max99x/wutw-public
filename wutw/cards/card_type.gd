@@ -207,9 +207,7 @@ func get_markedup_description() -> String:
 
 	if aspects:
 		pieces.append('\n')
-		pieces.append(tr('Provides '))
-		pieces.append(format_aspects_list())
-		pieces.append(' <term:aspect>')
+		pieces.append(tr('Provides %s <term:aspect>') % format_aspects_list())
 	if abilities:
 		pieces.append('\n')
 		pieces.append(tr('<term:card_ability>s: '))

@@ -9,11 +9,11 @@ func get_description(mode: HauntingTrigger.Mode) -> String:
 	var container: String
 	match mode:
 		HauntingTrigger.Mode.SPOT:
-			recipe = '<term_lower:spot_upgrade>'
-			container = '<term_lower:spot>'
+			recipe = tr('<term_lower:spot_upgrade>')
+			container = tr('<term_lower:spot>')
 		HauntingTrigger.Mode.HARMONIZATION:
-			recipe = '<term_lower:task>'
-			container = '<term_lower:settlement>'
+			recipe = tr('<term_lower:task>')
+			container = tr('<term_lower:settlement>')
 		HauntingTrigger.Mode.UNIVERSAL:
 			recipe = tr('<term_lower:spot_upgrade> or <term_lower:task>')
 			container = tr('<term_lower:spot> or <term_lower:settlement>')

@@ -27,5 +27,4 @@ func _on_season_changed() -> void:
 		_state = State.PASSIVE
 
 func get_description() -> String:
-	return tr(default_description) % [
-		SeasonManager.get_season_name(required_season).to_lower(), hand_size_increase]
+	return tr(default_description) % hand_size_increase
